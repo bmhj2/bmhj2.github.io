@@ -1,0 +1,35 @@
+---
+author:
+  - ref: bj
+title: "[add]" # add
+subtitle: "[add]" # [add if needed]
+date: "YYYY-MM-DD"
+categories: # select from
+  - publication
+	- news
+  # - [add new]
+description: "[add]" # add
+# keywords: # add as needed
+#   - one
+#   - two
+#   - three
+image: "xxx.jpg" # add as appropriate
+lang: en-GB
+license: [add] # select, CC-BY-NC-SA 4.0 by _metadata.yml default
+copyright:
+  holder: [add]
+  year: [add]
+# toc: [true|false] # select, false by _metadata.yml default
+draft: [true|false] # select
+# bibliography: [citekey].bib # add if required
+---
+
+Opening announcing publication and its significance.
+
+## Key findings
+
+Brief overview of main results.
+
+## Availability
+
+Links to open-access version (on this site or elsewhere) and official publication.
