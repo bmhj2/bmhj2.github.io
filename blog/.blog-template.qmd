@@ -9,10 +9,10 @@
 # date: "YYYY-MM-DD"
 # date-modified: last-modified
 # categories: # select from
-# 	- news
-#	  - reading note
-#	  - research log
-#	  - [add new]
+  # - news
+  # - reading note
+  # - research log
+  # - [add new]
 # keywords:  
 #   - one
 #   - two
