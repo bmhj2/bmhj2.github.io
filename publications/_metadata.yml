@@ -60,7 +60,8 @@ format:
   html: default
   docx:
     reference-doc: ./phd-reference.docx
-  typst: 
+  typst:
+    brand: false
     number-sections: false
     columns: 1
     papersize: a4

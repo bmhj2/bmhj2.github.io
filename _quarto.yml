@@ -2,6 +2,8 @@ project:
   type: website
   output-dir: _site
 
+brand: _brand/_brand.yml
+
 website:
   # announcement: 
   #   icon: info-circle
@@ -12,7 +14,7 @@ website:
   image: profile.jpg
   title: "Ben Jarman"
   site-url: https://benjarman.uk
-  favicon: logo.png
+  favicon: _brand/favicon.png
   navbar:
     left:
     - href: index.qmd
@@ -60,8 +62,8 @@ date-format: iso
 format:
   html:
     theme:
-      light: [ flatly, _light.scss ]
-      dark: [ darkly, _dark.scss ]
+      light: [ flatly, brand, _light.scss ]
+      dark: [ darkly, brand, _dark.scss ]
     css: styles.css
     toc: true
     email-obfuscation: javascript

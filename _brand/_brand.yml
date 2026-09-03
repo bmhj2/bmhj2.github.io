@@ -1,0 +1,73 @@
+meta:
+  name: Ben Jarman
+  link: https://benjarman.uk
+
+color:
+  palette:
+    oxblood: "#6B1F2A"
+    oxblood-pale: "#B5616D"
+    ink: "#221C1A"
+    parchment: "#EFE7E2"
+    brass: "#B08D57"
+    brass-pale: "#C9A467"
+    slate: "#6B615B"
+    slate-pale: "#B7ADA6"
+  foreground:
+    light: ink
+    dark: parchment
+  background:
+    light: parchment
+    dark: ink
+  primary:
+    light: oxblood
+    dark: oxblood-pale
+  secondary:
+    light: slate
+    dark: slate-pale
+  tertiary:
+    light: brass
+    dark: brass-pale
+  link:
+    light: oxblood
+    dark: oxblood-pale
+
+typography:
+  fonts:
+    - family: Newsreader
+      source: google
+      weight: [500, 600]
+      style: [normal, italic]
+    - family: Source Sans Pro
+      source: google
+      weight: [400, 600]
+    - family: Source Code Pro
+      source: google
+      weight: [400, 600]
+  base:
+    family: Source Sans Pro
+  headings:
+    family: Newsreader
+    weight: 600
+  link:
+    decoration: underline
+  monospace:
+    family: Source Code Pro
+
+logo:
+  images:
+    wordmark-light:
+      path: logo-wordmark-light.svg
+      alt: "Ben Jarman"
+    wordmark-dark:
+      path: logo-wordmark-dark.svg
+      alt: "Ben Jarman"
+    mark:
+      path: favicon.svg
+      alt: "BJ"
+  small: mark
+  medium:
+    light: wordmark-light
+    dark: wordmark-dark
+  large:
+    light: wordmark-light
+    dark: wordmark-dark
