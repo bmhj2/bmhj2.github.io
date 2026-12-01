@@ -107,7 +107,7 @@ date: 2026-04-10
 categories:
   - journal article
 description: >-
-  A journal article accepted for publication in *Incarceration: An international
+  A journal article published in *Incarceration: An international
   journal of imprisonment, detention and coercive confinement*
 
 funding: >
