@@ -13,7 +13,7 @@ abstract: >
   legitimacy, and more generally add to our understanding of imprisonment.
   
 author:
-  - id: bmhj
+  - id: bj
     name:
       given: Ben
       family: Jarman

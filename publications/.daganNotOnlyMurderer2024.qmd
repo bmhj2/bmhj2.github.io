@@ -46,7 +46,7 @@ author:
       - resources
       - writing
     url: https://en.law.huji.ac.il/people/netanel-dagan
-  - id: bmhj
+  - id: bj
     name:
       given: Ben
       family: Jarman

@@ -40,17 +40,6 @@ affiliations:
     country: United Kingdom
     url: https://www.southampton.ac.uk
 
-author:
-  - id: bj
-    name:
-      given: Ben
-      family: Jarman
-      literal: Ben Jarman
-    email: ben@benjarman.uk
-    orcid: 0000-0003-3527-5437
-    url: https://benjarman.uk
-    affiliation:
-    - ref: soton
 
 lang: en-GB
 license: CC BY-NC-SA 4.0
