@@ -39,7 +39,7 @@ affiliations:
     url: https://prisonreformtrust.org.uk/
 
 author:
-  - id: bmhj
+  - id: bj
     name:
       given: Ben
       family: Jarman
