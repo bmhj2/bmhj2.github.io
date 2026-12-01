@@ -13,3 +13,12 @@ $callout-color-important: #6B1F2A;
 // $navbar-bg: #071178;
 // Code blocks
 
+/*-- scss:rules --*/
+// Lift callouts off the parchment background: a lighter panel with a faint
+// outline on the three sides that don't carry the coloured edge.
+.callout {
+  background-color: #FAF7F5;
+  border-top: 1px solid rgba(34, 28, 26, 0.14);
+  border-right: 1px solid rgba(34, 28, 26, 0.14);
+  border-bottom: 1px solid rgba(34, 28, 26, 0.14);
+}
