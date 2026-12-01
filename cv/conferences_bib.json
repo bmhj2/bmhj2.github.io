@@ -1,0 +1,128 @@
+[
+  {
+    "id": "jarmanRationingHope2026",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Jarman",
+        "given": "Ben"
+      }
+    ],
+    "title": "The rationing of hope: Risk, progression, and the experience of life imprisonment in England and Wales",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          11
+        ]
+      ]
+    },
+    "language": "en-GB",
+    "container-title": "European Society of Criminology Annual Conference",
+    "publisher-place": "University of Warsaw",
+    "event-title": "European Society of Criminology Annual Conference"
+  },
+  {
+    "id": "jarmanSufferingRetributionWorkshop2025",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Jarman",
+        "given": "Ben"
+      },
+      {
+        "family": "Crewe",
+        "given": "Ben"
+      }
+    ],
+    "title": "Suffering, retribution, and moral accountability in the contemporary life sentence",
+    "container-title": "Do we punish too much? Punishment theory meets punishment practice (workshop)",
+    "event-title": "Do we punish too much? Punishment theory meets punishment practice",
+    "publisher-place": "Cambridge",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          2
+        ]
+      ]
+    },
+    "language": "en-GB"
+  },
+  {
+    "id": "jarmanBeingAssessedBeing2025",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Jarman",
+        "given": "Ben"
+      }
+    ],
+    "title": "Being assessed, being processed: Life-sentenced prisoners’ experiences of parole decision-making",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          3
+        ]
+      ]
+    },
+    "URL": "https://benjarman.uk/publications/jarmanBeingAssessedBeing2025.html",
+    "language": "en-GB",
+    "container-title": "British Society of Criminology Conference 2025",
+    "publisher-place": "University of Portsmouth",
+    "event-title": "British Society of Criminology Conference 2025"
+  },
+  {
+    "id": "jarmanPartFurnitureNow2022",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Jarman",
+        "given": "Ben"
+      }
+    ],
+    "title": "“Part of the furniture now, innit?” Risk governance and moral thwarting among life-sentenced men in English prisons",
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          7,
+          6
+        ]
+      ]
+    },
+    "language": "en-GB",
+    "container-title": "Moral & Ethical Worlds of Confinement Workshop",
+    "publisher-place": "Westminster College, Cambridge",
+    "event-title": "Moral & Ethical Worlds of Confinement Workshop"
+  },
+  {
+    "id": "jarmanPenalTheoryPersonal2021",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Jarman",
+        "given": "Ben"
+      }
+    ],
+    "title": "Penal theory, personal ethics and the life sentence in empirical perspective",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          4,
+          14
+        ]
+      ]
+    },
+    "DOI": "10.17863/CAM.69984",
+    "language": "en",
+    "container-title": "Criminology Rising Stars webinar series",
+    "publisher-place": "University of Hull (online)",
+    "event-title": "Criminology Rising Stars series, University of Hull"
+  }
+]

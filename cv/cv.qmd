@@ -19,90 +19,115 @@ bibliography:
   reports: reports_bib.json
   thesis: thesis_bib.json
   keynotes: keynotes_bib.json
+  books: books_bib.json
+  other: other_bib.json
+  conferences: conferences_bib.json
 validate-yaml: false
 csl: "./harvard-cite-them-right.csl"
 ---
 
 # Education
 
-*University of Cambridge*&nbsp; &nbsp; &nbsp; &nbsp; PhD, Criminology (pass with no corrections) \hfill 2018-2024
+*University of Cambridge*&nbsp; &nbsp; &nbsp; &nbsp; PhD, Criminology (pass with no corrections) \hfill 2018--2024
 
-&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;MPhil, Criminological Research (pass with distinction) \hfill 2016-2017
+&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;MPhil, Criminological Research (pass with distinction) \hfill 2016--2017
 
-&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;BA (Hons), History & Religious Studies (II:1) \hfill 2000-2003
+&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;BA (Hons), History & Religious Studies (II:1) \hfill 2000--2003
 
-*UCL Institute of Education*&nbsp; &nbsp;Postgraduate Certificate in Education, Secondary History (pass) \hfill 2006-2007
+*UCL Institute of Education*&nbsp; &nbsp;Postgraduate Certificate in Education, Secondary History (pass) \hfill 2006--2007
 
 # Employment
 
-**University of Southampton** \hfill Dec 2024-present
+**University of Southampton** \hfill Dec 2026--present
+
+*Lecturer*&nbsp; &nbsp;
+Balanced research and education post in the Law School. Research on parole decision-making and long-term imprisonment; teaching on the undergraduate law programme; PhD admissions lead for the School.
+
+**University of Southampton** \hfill Dec 2024--Nov 2026
 
 *Anniversary Fellow*&nbsp; &nbsp;
-Postdoctoral research fellowship with two main objectives: converting my PhD research into a monograph and investigating parole decisions in England & Wales.
+Postdoctoral research fellowship. Secured a contract with Oxford University Press for a monograph based on my PhD research, and designed and led a mixed-methods study of parole decision-making in England & Wales. Negotiated research approval and a data sharing agreement with the Parole Board for access to confidential case documents; recruited and managed research assistants and a quantitative consultant.
 
-**Birkbeck University of London** \hfill Jul 2022-Nov 2024
+**Birkbeck University of London** \hfill Jul 2022--Nov 2024
 
 *Senior Research Associate*&nbsp; &nbsp;
 Overall responsibility for research on 'Unlocking potential', a comparative project on prison work and prison labour in three countries. Desk research and write-up, designed study, carried out remote and in-person research and fieldwork.
 
-**Prison Reform Trust** (London) \hfill Oct 2021-Apr 2022
+**Prison Reform Trust** (London) \hfill Oct 2021--Apr 2022
 
 *Knowledge Exchange Fellow*&nbsp; &nbsp;
 Collaboration: research and write-up of a prisoner policy consultation; roundtable events with senior practitioners and stakeholders; contributions to independent commission report on sentencing policy.
 
-**Institute of Criminology** (Cambridge) \hfill Nov 2017-Apr 2018
+**Prisons Research Centre** (Cambridge) \hfill 2018--2019
+
+*MQPL+ team member*&nbsp; &nbsp;
+Fieldwork for ethnographic evaluations of the quality of prison life, carried out under the Centre's contract with HM Prison & Probation Service.
+
+**Institute of Criminology** (Cambridge) \hfill Nov 2017--Apr 2018
 
 *Research assistant*&nbsp; &nbsp;
 Research assistance on two projects: archival research commissioned by HMPPS to inform its responses to a judicial inquiry; and analysis of qualitative interviews with senior prison leaders.
 
-**Clinks** (London) \hfill Oct 2015-Jul 2016
+**Clinks** (London) \hfill Oct 2015--Jul 2016
 
 *Valuing Volunteering Project Manager*&nbsp; &nbsp;
 Project manager for Valuing Volunteering in Prison. Conducted practitioner and prisoner interviews, analysis, write-up, commissioned and project-managed contributions from 14 partner organisations, on a very tight timescale amid evolving funder demands.
 
-**Fine Cell Work** (London) \hfill Oct 2012-Sep 2015
+**Fine Cell Work** (London) \hfill Oct 2012--Sep 2015
 
 *Volunteers & Programmes Manager*&nbsp; &nbsp;
 Programme manager. Led support, recruitment, training, and management of volunteers working in 25 prisons nationally. Project-managed rollout of new accredited qualifications built around the programme.
 
-**Clinks** (London) \hfill Oct 2011-Sep 2012
+**Clinks** (London) \hfill Oct 2011--Sep 2012
 
 *Volunteering Development Officer*&nbsp; &nbsp;
 Liaison with member organisations, research and write-up of case studies, good practice guidance and policy briefings.
-{{< pagebreak >}}
-**Quaker Council for European Affairs** (Brussels) \hfill Sep 2010-Oct 2011
+
+**Quaker Council for European Affairs** (Brussels) \hfill Sep 2010--Oct 2011
 
 *Programme Assistant*&nbsp; &nbsp;
 International comparative research on prisoner social reintegration policies in Council of Europe member states.
 
-**Immanuel College** (Bushey) \hfill Aug 2007-Jul 2010
+**Immanuel College** (Bushey) \hfill Aug 2007--Jul 2010
 
 *Teacher of History & Politics*&nbsp; &nbsp;
 Classroom teacher of pupils aged 11-18, professional mentor of trainee teachers, curriculum development specialist.
 
-**St Francis Xavier College** (London) \hfill Jan 2005-Jul 2006
+**St Francis Xavier College** (London) \hfill Jan 2005--Jul 2006
 
 *Teacher of Student Support*&nbsp; &nbsp;
 Classroom teacher and teaching assistant working with young people with specific learning difficulties in a 16-19 Further Education college.
 
-**Advertising Standards Authority** (London) \hfill Jul 2003-Nov 2004
+**Advertising Standards Authority** (London) \hfill Jul 2003--Nov 2004
 
 *Investigations Executive*&nbsp; &nbsp;
 Investigations into public and B2B complaints about advertising and marketing.
 
+# Teaching
+
+**2027** Tutor, Criminal Law and Constitutional & Administrative Law (LLB, first year)
+
+**2025--2026** Supervised an LLB dissertation. Guest lectures on the history of youth custody (youth justice module) and on how men serving life sentences distinguish between kinds of killing (*Crime in Law, Literature and Culture*)
+
+**2023--2024** Supervised two MPhil Criminology dissertations (Birkbeck, University of London)
+
+**2020--2021** Undergraduate supervisor, *Criminology, Sentencing and the Penal System* (Law Tripos Paper 34, University of Cambridge); organised research data management workshops for the MPhil and PhD programmes, Cambridge Institute of Criminology
+
+**2019** Facilitator, *The Good Life and the Good Society*, a Learning Together course at HMP Whitemoor in which Cambridge students and prisoners studied together
+
 # Grants, awards and professional memberships
 
-**2024-present** University of Southampton Anniversary Fellowship
+**2024--2026** University of Southampton Anniversary Fellowship
 
 **2021** ESRC Knowledge Exchange Fellowship
 
-**2018-2022** ESRC Studentship (co-funded by ESRC and Quakers in Britain)
+**2018--2022** ESRC Studentship (co-funded by ESRC and Quakers in Britain)
 
 **2017** Manuel López-Rey Graduate Prize, *Proxime accessit* (University of Cambridge, Criminology)
 
-**2017-present** Member: British Society of Criminology, European Society of Criminology
+**2017--present** Member: British Society of Criminology, European Society of Criminology
 
-**2013-2014** Successful £150k bid to the Tudor Trust to set up a new mentoring service at HMP Wandsworth
+**2013--2014** Successful £150k bid to the Tudor Trust to set up a new mentoring service at HMP Wandsworth
 
 **2008** General Teaching Council for England: Qualified Teacher Status (Secondary History)
 
@@ -110,9 +135,19 @@ Investigations into public and B2B complaints about advertising and marketing.
 
 # Selected publications^[Full list: <https://benjarman.uk/publications.html>]
 
+## Books
+
+::: {#refs-books}
+:::
+
 ## Peer-reviewed articles
 
 ::: {#refs-peer}
+:::
+
+## Other articles
+
+::: {#refs-other}
 :::
 
 ## Theses
@@ -130,25 +165,62 @@ Investigations into public and B2B complaints about advertising and marketing.
 ::: {#refs-keynotes}
 :::
 
+## Selected conference papers
+
+::: {#refs-conferences}
+:::
+
+The 2026 paper was part of an arranged panel, *What hope requires: Institutional conditions and the experience of life and long-term imprisonment*.
+
 # Selected knowledge exchange activities
 <!-- Could add something here titling this impact and brining in some of the evidence back that I got while at Birkbeck and add subsequent things -->
-**2022** Two roundtable events bringing together senior prison managers and civil servants to discuss the findings of PRT consultation on progression and parole for long-term prisoners in England & Wales
+**2026--present** Worked with the Prison Reform Trust to identify variables for analysing Parole Board decision letters, and to develop a joint impact proposal on parole decision-making
 
-**2021** Adviser to the Independent Commission on the Experiences of Victims and Long-Term Prisoners, attending meetings, writing briefings, and drafting report chapters
+**2025** Panel speaker on progression, *Thinking Long-Term*, Prison Reform Trust Building Futures conference, Manchester
+
+**2025** Written evidence to the Independent Sentencing Review and to the Law Commission's review of the law of homicide
+
+**2021--2022** Knowledge exchange fellowship with the Prison Reform Trust. Led a consultation with long-term prisoners on progression and parole (published as *Making progress?*), and convened two roundtables with senior prison managers and civil servants on its findings. Adviser to the Independent Commission on the Experiences of Victims and Long-Term Prisoners, writing briefings and drafting chapters of its report, *Making sense of sentencing*. PRT has since drawn on both reports in its advocacy on the Victims and Prisoners Act 2024 and the Sentencing Act 2026
 
 **2019** Led workshop on desistance and long-term prisoners for staff and volunteers working with the Community Chaplaincy Association
 
 **2018** Practitioner training for prison staff on findings of the Safeguarding in the Secure Estate project
 
+**2018** Represented the Friends World Committee for Consultation (the Quakers' UN observer body) at the UN Commission on Crime Prevention and Criminal Justice, Vienna; planned and delivered a side event on life imprisonment
+
+# Professional service and selected volunteering
+
+**2026--present** PhD admissions lead, Southampton Law School
+
+**2019--2024** Trustee (treasurer from 2021), Open Wing Trust, a grant-giving charity supporting people reorienting their lives towards service to others
+
+**2022** Member, Open Qualitative Research Working Group, University of Cambridge, and co-author of its report (Westbury et al., 2022); repository moderator, CrimRxiv
+
+**2020--present** Peer reviewer for *Theoretical Criminology*, *Incarceration*, *Social Sciences*, *Histories* and *Societies*
+
+**2020--2021** Cambridge Data Champion (departmental contact for research data management training and advice)
+
+**2018--2021** Organiser, Ethics and Criminal Justice reading group, an interdisciplinary group for postgraduate researchers in criminology, philosophy and anthropology
+
+**2012--2015** Steering group member, National Alliance for Arts in Criminal Justice
+
+**2012--2014** Founding trustee, Wandsworth Community Chaplaincy Trust, a through-the-gate mentoring charity
+
+**2006--2009** Trustee and treasurer, Young Friends General Meeting
+
 # Key research skills
 
-**Qualitative** Research methods training: Qualitative Research in Practice (University of Cambridge). Experienced in sensitive research topics; semi-structured interviews; focus groups; qualitative analysis with NVivo/Atlas.ti; historical/archival research; team research; research data management; AI transcription using open-source models.
+**Qualitative** Research methods training: Qualitative Research in Practice (University of Cambridge). Experienced in sensitive research topics; semi-structured interviews; focus groups; qualitative analysis with NVivo/ATLAS.ti, including developing and maintaining a shared codebook with team members; historical/archival research; team research; research data management; AI transcription using open-source models.
 
-**Quantitative** Research methods training: Introducing Quantitative Analysis and Factor Analysis (University of Cambridge). SPSS, SurveyMonkey.
+**Quantitative** Research methods training: Introducing Quantitative Analysis and Factor Analysis (University of Cambridge). With a collaborator, designed the sampling strategy, codebook and double-coded validation protocol for structured coding of a random sample of 300 Parole Board decision documents, used to benchmark automated extraction for statistical analysis; co-wrote the statistical analysis plan with a quantitative collaborator. SPSS, SurveyMonkey.
 
-**Publishing** Document publication systems (WordPress, Markdown, Typora, VSCode, Pandoc, Quarto, GitHub Pages, Typst); packages and platforms relating to Open Access publishing and version control (PubPub, Symplectic Elements, Git).
+**AI-assisted qualitative analysis** Built and tested a multi-stage pipeline for LLM-assisted thematic analysis of qualitative interview data, designed to run on the University of Southampton's secure in-house LLM endpoint (SotonGPT), with automated checks on output quality.
+
+**Publishing** Document publication systems (WordPress, Markdown, Typora, VSCode, Pandoc, Quarto, GitHub Pages, Typst); packages and platforms relating to Open Access publishing and version control (EPrints, Pure, PubPub, Symplectic Elements, Git).
 
 **Prison-specific** Negotiating access and recruiting participants in challenging environments; working with prison staff; building rapport; conducting research ethically in complex circumstances.
+
+**Languages** English (native); French (intermediate)
 
 # References
 

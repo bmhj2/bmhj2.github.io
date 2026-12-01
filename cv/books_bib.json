@@ -1,0 +1,36 @@
+[
+  {
+    "id": "jarmanGettingWhatWe2027",
+    "type": "book",
+    "author": [
+      {
+        "family": "Jarman",
+        "given": "Ben"
+      }
+    ],
+    "title": "Getting what we deserve? Imprisonment and the challenge of doing justice",
+    "collection-title": "Swarthmore Lecture",
+    "issued": {
+      "literal": "forthcoming, 2027"
+    },
+    "language": "en-GB"
+  },
+  {
+    "id": "jarmanAccountingMurderCensure",
+    "type": "book",
+    "author": [
+      {
+        "family": "Jarman",
+        "given": "Ben"
+      }
+    ],
+    "title": "Accounting for murder: Censure, prisons, and the meaning of lifelong punishment",
+    "collection-title": "Clarendon Studies in Criminology",
+    "publisher": "Oxford University Press",
+    "publisher-place": "Oxford",
+    "issued": {
+      "literal": "under contract"
+    },
+    "language": "en-GB"
+  }
+]
