@@ -83,7 +83,7 @@ license: CC BY 4.0
 toc: true
 # format-links: # select - "typst" per _metadata.yml default
 draft: true
-bibliography: jarmanSufferingRetributionMoral2026.yaml
+bibliography: jarmanSufferingRetributionMoral2027.yaml
 citation: true
 ---
 
