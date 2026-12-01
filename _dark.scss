@@ -4,6 +4,13 @@
 $navbar-bg: #4A1820;
 $navbar-fg: #EFE7E2;
 
+// Callout colours, lightened for the dark background
+$callout-color-note: #8FB3D1;
+$callout-color-tip: #93BE9A;
+$callout-color-warning: #C9A467;
+$callout-color-caution: #C98F5E;
+$callout-color-important: #C97884;
+
 // Base document colors
 // $body-bg: #212529;
 // $body-color: #dddddd;
@@ -12,3 +19,11 @@ $navbar-fg: #EFE7E2;
 // Code blocks
 $code-block-bg-alpha: -.8;
 
+/*-- scss:rules --*/
+// Give callouts their own slightly lighter panel and a faint outline
+.callout {
+  background-color: #2B2422;
+  border-top: 1px solid rgba(239, 231, 226, 0.12);
+  border-right: 1px solid rgba(239, 231, 226, 0.12);
+  border-bottom: 1px solid rgba(239, 231, 226, 0.12);
+}
