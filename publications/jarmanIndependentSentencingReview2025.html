@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -16,10 +16,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -57,23 +60,24 @@ div.csl-indent {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../logo.png" rel="icon" type="image/png">
+<link href="../_brand/favicon.png" rel="icon" type="image/png">
 <script src="../site_libs/cookie-consent/cookie-consent.js"></script>
 <link href="../site_libs/cookie-consent/cookie-consent.css" rel="stylesheet">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-5a8ea6506bd74de719dafad1d662b7b4.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-31f71cfee8fb6cb433a9ce015cec3520.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-5a8ea6506bd74de719dafad1d662b7b4.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6b423f165eeea3787de40cb4f8e821c3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-fd696e037b083c4ef7f91900b63d0ef0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6b423f165eeea3787de40cb4f8e821c3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-87185400eb66b24265d77df13de72fee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-2a08879757db88b8c7eb4df967c17029.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-87185400eb66b24265d77df13de72fee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": true,
@@ -130,9 +134,11 @@ cookieconsent.run({
 <link rel="stylesheet" href="../styles.css">
 <meta property="og:title" content="A response to the Independent Sentencing Review’s call for evidence – Ben Jarman">
 <meta property="og:description" content="Analysis of the management and progression of people serving long prison sentences, drawing on research to propose reforms to a review of sentencing policy">
-<meta property="og:image" content="https://benjarman.uk/publications/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg==">
+<meta property="og:image" content="https://benjarman.uk/profile.jpg">
 <meta property="og:site_name" content="Ben Jarman">
 <meta property="og:locale" content="en_GB">
+<meta property="og:image:height" content="1438">
+<meta property="og:image:width" content="1438">
 <meta name="citation_title" content="Call for evidence: independent sentencing review 2024 to 2025">
 <meta name="citation_abstract" content="This submission to the Independent Sentencing Review draws on empirical prison research to examine how sentences are experienced and managed in practice. It focuses particularly on sentence progression and individual assessment, arguing for more nuanced approaches to long-term imprisonment that better balance security needs with meaningful opportunities for progression. The response emphasises practical implementation challenges and offers concrete recommendations for reform based on direct research evidence.">
 <meta name="citation_keywords" content="criminal justice policy,sentencing">
@@ -145,21 +151,21 @@ cookieconsent.run({
 <meta name="citation_doi" content="10.5258/SOTON/PP0076">
 <meta name="citation_language" content="en-GB">
 <meta name="citation_publisher" content="University of Southampton">
-<meta name="citation_reference" content="citation_title=No life, no freedom, no future: The experiences of prisoners recalled under the sentence of Imprisonment for Public Protection;,citation_author=Kimmett Edgar;,citation_author=Mia Harris;,citation_author=Russell Webster;,citation_publication_date=2020-12;,citation_cover_date=2020-12;,citation_year=2020;,citation_language=en-GB;,citation_technical_report_institution=Prison Reform Trust;">
-<meta name="citation_reference" content="citation_title=Marginal gains or diminishing returns? Penal bifurcation, policy change and the administration of prisoner release in England and Wales;,citation_abstract=Prisoner release has emerged as a key site of penal policy contestation in England and Wales. A series of crises have undermined public confidence in the parole system and reopened longstanding debates over the confused normative basis of prisoner release policy and practice. This article attempts to locate current concerns within an ideational interpretation of penal policy change. It will argue that prisoner release has been fundamentally re-shaped by a bifurcated penal strategy that emerged as one possible response to the unique challenges of late-modern crime-control. Over time this strategy has provided an enduring guide to collective action and a political template for successive penal reform programmes. However, there are signs that we may now be reaching the conceptual limits of this strategy. While the logic(s) of bifurcation will continue to yield marginal political gains in the short-term, this article concludes that the long-term prognosis is one of diminishing returns with significant implications for the legitimacy, effectiveness and administrative coherence of prisoner release in this jurisdiction.;,citation_author=Thomas Guiney;,citation_publication_date=2019-12;,citation_cover_date=2019-12;,citation_year=2019;,citation_issue=3;,citation_doi=10.1177/2066220319895802;,citation_issn=2066-2203;,citation_volume=11;,citation_language=en-US;,citation_journal_title=European Journal of Probation;,citation_publisher=SAGE Publications;">
-<meta name="citation_reference" content="citation_title=Offender Management in Custody – pre-release: A joint inspection by HM Inspectorate of Probation and HM Inspectorate of Prisons;,citation_author=HM Inspectorate of Probation;,citation_author=HM Inspectorate of Prisons;,citation_publication_date=2022-11;,citation_cover_date=2022-11;,citation_year=2022;,citation_isbn=978-1-915468-10-9;,citation_language=en-GB;,citation_technical_report_institution=HM Inspectorate of Probation;">
-<meta name="citation_reference" content="citation_title=Making sense of sentencing: Doing justice to both victim and prisoner;,citation_author=Independent Commission into the Experience of Victims and Long-Term Prisoners;,citation_publication_date=2022-06;,citation_cover_date=2022-06;,citation_year=2022;,citation_language=en-GB;,citation_technical_report_institution=Independent Commission into the Experience of Victims and Long-Term Prisoners;">
-<meta name="citation_reference" content="citation_title=Making Progress? What progression means for people serving the longest sentences;,citation_author=Ben Jarman;,citation_author=Claudia Vince;,citation_publication_date=2022-10;,citation_cover_date=2022-10;,citation_year=2022;,citation_doi=10.17863/CAM.89107;,citation_isbn=978-1-908504-61-6;,citation_language=en-GB;,citation_technical_report_institution=Prison Reform Trust;">
-<meta name="citation_reference" content="citation_title=Dangerous offenders: Release and resettlement;,citation_author=Hazel Kemshall;,citation_editor=A Hucklesby;,citation_editor=L Hagley-Dickinson;,citation_publication_date=2013;,citation_cover_date=2013;,citation_year=2013;,citation_language=en-US;,citation_inbook_title=Prisoner Resettlement: Policy and Practice;">
-<meta name="citation_reference" content="citation_title=Story of the prison population 1993 to 2020;,citation_abstract=A summary of what happened to the prison population between 1993 and 2020 and the major factors contributing to the changes.;,citation_author=Ministry of Justice;,citation_publication_date=2020-10;,citation_cover_date=2020-10;,citation_year=2020;,citation_language=en-GB;,citation_publisher=Ministry of Justice;">
-<meta name="citation_reference" content="citation_title=Front Door and Backdoor Sentencing;,citation_author=Nicola Padfield;,citation_editor=Gerben Bruinsma;,citation_editor=David Weisburd;,citation_publication_date=2014;,citation_cover_date=2014;,citation_year=2014;,citation_doi=10.1007/978-1-4614-5690-2_492;,citation_isbn=978-1-4614-5689-6 978-1-4614-5690-2;,citation_language=en-US;,citation_inbook_title=Encyclopedia of Criminology and Criminal Justice;">
-<meta name="citation_reference" content="citation_title=Public knowledge of sentencing practice and trends;,citation_abstract=This report describes findings from a survey of the general public conducted in 2021. The research contributes to the well-established and still growing literature on public opinion and sentencing. Unlike most surveys, however, the primary focus here is upon what the public know about sentencing: the knowledge which underpins their attitudes. Specifically, public estimates of custody rates and average prison sentence lengths were compared to the latest sentencing statistics. In addition, several questions tested respondents’ knowledge of changes in the use of imprisonment over the period 1996-2021. Sentencing practices have become more severe in recent years, as reflected in increases in the use of imprisonment and in average custodial sentence lengths. One aim of the survey was to determine whether the public was aware of this trend. First, respondents were asked whether crime rates were higher, lower or about the same now, compared to 1996. Most respondents believed that crime rates are higher now than 25 years ago: 30% chose “a lot higher”, 32% “somewhat higher”. In fact, although rates have been stable over the past three years, they are still lower than in 1996. While the average prison sentence length has increased since 1996, most respondents were unaware of the increase in sentence lengths over this period. Over half (56%) endorsed the view that sentences are shorter now (19% “much shorter”; 37% “somewhat shorter”). Similarly, while the average minimum term for murder increased from around 12 to 20 years over the same period, only 2% of respondents chose the correct option. Over half the sample endorsed the view that the amount of time served by offenders convicted of murder was shorter today. In 2019, 96% of men aged 21 or over convicted of rape received terms of immediate imprisonment. The majority of the public under-estimated the custody rate for this offence, many by a considerable margin: 42% of the sample estimated the custody rate to be 25% or less. A significant minority of the public believe that at least three-quarters of adult men convicted of rape receive a sanction other than an immediate custodial sentence. Approximately 80% of men aged 21 or over convicted of domestic burglary were sentenced to immediate custody in 2019. The public also under-estimated the custody rate for this offence; three-quarters of the sample estimated the custody rate for burglary to be 50% or less. In addition to under-estimating custody rates, respondents also under-estimated the average prison sentence length for both offences. Although the average sentence for rape is currently over nine years, the average public estimate was 5.5 years. The average prison sentence for burglary is around 29 months; the average public estimate was 15 months. These findings are consistent with findings from previous surveys going back 40 years. For example, the 1996 British Crime Survey found that only approximately one-fifth of respondents provided a roughly accurate estimate of the custody rate for rape. Although the imprisonment rate for rape was around 95% at that time, over half the respondents estimated the rate to be under 60%. For residential burglary, 61% of offenders convicted of the crime were imprisoned at that time, but the vast majority of respondents (70%) estimated that the burglary imprisonment rate was less than 50%. Twenty-two per cent of respondents provided an “about right” answer. The 2021 survey asked respondents whether they believed sentencing was too severe, too lenient or about right. Approximately two thirds (65%) of respondents endorsed the view that sentencing was too lenient. The percentage choosing this opinion rises to 76% if we exclude “don’t know” responses – findings that differ very little from those in the 1996 British Crime Survey. Another YouGov survey in 2019 found that 70% of the sample endorsed the view that sentences were not harsh enough. The survey also asked if people thought that judges and magistrates were in touch with the public. More than half the sample, almost six in 10, believed that judges were out of touch with what the public think. Perceptions of magistrates were little different: approximately half of the respondents believed that magistrates were out of touch. A clear relationship emerged between attitudes to sentence severity and knowledge of key sentencing indicators. Respondents who believed that sentences were too lenient were significantly less accurate in their estimates of current sentencing practice. They were more likely to under-estimate the use of imprisonment. The trends documented in this report underscore the need for greater public education on sentencing. Reasonable people may well disagree about the appropriate sentencing response to crime. It is important, however, that views of sentencing rest upon an accurate understanding of current sentencing practices.;,citation_author=Julian V. Roberts;,citation_author=Jonathan Bild;,citation_author=Jose Pina-Sánchez;,citation_author=Mike Hough;,citation_publication_date=2022-01;,citation_cover_date=2022-01;,citation_year=2022;,citation_language=en-GB;,citation_technical_report_institution=Sentencing Academy;">
-<meta name="citation_reference" content="citation_title=Who’s in Prison and What’s the Purpose of Imprisonment? A Survey of Public Knowledge and Attitudes;,citation_author=Julian V. Roberts;,citation_author=Lily Crellin;,citation_author=Jonathan Bild;,citation_author=Jade Mouton;,citation_publication_date=2024-11;,citation_cover_date=2024-11;,citation_year=2024;,citation_language=en-US;,citation_technical_report_institution=Sentencing Academy;">
-<meta name="citation_reference" content="citation_title=The crisis in prisons;,citation_abstract=How to start fixing the problems at the heart of the criminal justice system.;,citation_author=Cassia Rowland;,citation_publication_date=2024-07;,citation_cover_date=2024-07;,citation_year=2024;,citation_language=en-US;,citation_technical_report_institution=Institute for Government;">
-<meta name="citation_reference" content="citation_title=The (In)stability of punishment preferences: Implications for empirical desert;,citation_abstract=Are public preferences for the type or amount of punishment stable? Instability over short periods would complicate empirical desert by undercutting the value of public preferences as policy guides. Using longitudinal, cross-national survey data from Central Europe, we examined within-person stability in punishment preferences along several dimensions: type, amount, and rank order. Individual-level instability was common; respondents frequently changed their punishment preferences across waves. In the aggregate, public opinion was more stable. Our findings support the “qualified public input” model of policy making—aggregate preferences should provide loose guidance for policymakers, with individual-level instability suggesting the “latitude of acceptance” or “zone of acquiescence”. Better-educated respondents exhibited more preference stability, thus greater weight should be given to informed public opinion.;,citation_author=Andrzej Uhl;,citation_author=Justin T Pickett;,citation_publication_date=2024-12;,citation_cover_date=2024-12;,citation_year=2024;,citation_doi=10.1093/bjc/azae088;,citation_issn=0007-0955;,citation_language=en-US;,citation_journal_title=British Journal of Criminology;">
+<meta name="citation_reference" content="citation_title=No life, no freedom, no future: The experiences of prisoners recalled under the sentence of Imprisonment for Public Protection; citation_author=Kimmett Edgar; citation_author=Mia Harris; citation_author=Russell Webster; citation_publication_date=2020-12; citation_cover_date=2020-12; citation_year=2020; citation_language=en-GB; citation_firstpage=80; citation_technical_report_institution=Prison Reform Trust;">
+<meta name="citation_reference" content="citation_title=Marginal gains or diminishing returns? Penal bifurcation, policy change and the administration of prisoner release in England and Wales; citation_abstract=Prisoner release has emerged as a key site of penal policy contestation in England and Wales. A series of crises have undermined public confidence in the parole system and reopened longstanding debates over the confused normative basis of prisoner release policy and practice. This article attempts to locate current concerns within an ideational interpretation of penal policy change. It will argue that prisoner release has been fundamentally re-shaped by a bifurcated penal strategy that emerged as one possible response to the unique challenges of late-modern crime-control. Over time this strategy has provided an enduring guide to collective action and a political template for successive penal reform programmes. However, there are signs that we may now be reaching the conceptual limits of this strategy. While the logic(s) of bifurcation will continue to yield marginal political gains in the short-term, this article concludes that the long-term prognosis is one of diminishing returns with significant implications for the legitimacy, effectiveness and administrative coherence of prisoner release in this jurisdiction.; citation_author=Thomas Guiney; citation_publication_date=2019-12; citation_cover_date=2019-12; citation_year=2019; citation_issue=3; citation_doi=10.1177/2066220319895802; citation_issn=2066-2203; citation_volume=11; citation_language=en-US; citation_firstpage=139; citation_lastpage=152; citation_journal_title=European Journal of Probation; citation_publisher=SAGE Publications;">
+<meta name="citation_reference" content="citation_title=Offender Management in Custody – pre-release: A joint inspection by HM Inspectorate of Probation and HM Inspectorate of Prisons; citation_author=HM Inspectorate of Probation; citation_author=HM Inspectorate of Prisons; citation_publication_date=2022-11; citation_cover_date=2022-11; citation_year=2022; citation_isbn=978-1-915468-10-9; citation_language=en-GB; citation_firstpage=54; citation_technical_report_institution=HM Inspectorate of Probation;">
+<meta name="citation_reference" content="citation_title=Making sense of sentencing: Doing justice to both victim and prisoner; citation_author=Independent Commission into the Experience of Victims and Long-Term Prisoners; citation_publication_date=2022-06; citation_cover_date=2022-06; citation_year=2022; citation_language=en-GB; citation_firstpage=92; citation_technical_report_institution=Independent Commission into the Experience of Victims and Long-Term Prisoners;">
+<meta name="citation_reference" content="citation_title=Making Progress? What progression means for people serving the longest sentences; citation_author=Ben Jarman; citation_author=Claudia Vince; citation_publication_date=2022-10; citation_cover_date=2022-10; citation_year=2022; citation_doi=10.17863/CAM.89107; citation_isbn=978-1-908504-61-6; citation_language=en-GB; citation_firstpage=76; citation_technical_report_institution=Prison Reform Trust;">
+<meta name="citation_reference" content="citation_title=Dangerous offenders: Release and resettlement; citation_author=Hazel Kemshall; citation_editor=A Hucklesby; citation_editor=L Hagley-Dickinson; citation_publication_date=2013; citation_cover_date=2013; citation_year=2013; citation_language=en-US; citation_firstpage=270; citation_lastpage=288; citation_inbook_title=Prisoner Resettlement: Policy and Practice;">
+<meta name="citation_reference" content="citation_title=Story of the prison population 1993 to 2020; citation_abstract=A summary of what happened to the prison population between 1993 and 2020 and the major factors contributing to the changes.; citation_author=Ministry of Justice; citation_publication_date=2020-10; citation_cover_date=2020-10; citation_year=2020; citation_language=en-GB; citation_publisher=Ministry of Justice;">
+<meta name="citation_reference" content="citation_title=Front Door and Backdoor Sentencing; citation_author=Nicola Padfield; citation_editor=Gerben Bruinsma; citation_editor=David Weisburd; citation_publication_date=2014; citation_cover_date=2014; citation_year=2014; citation_doi=10.1007/978-1-4614-5690-2_492; citation_isbn=978-1-4614-5689-6 978-1-4614-5690-2; citation_language=en-US; citation_firstpage=1846; citation_lastpage=1855; citation_inbook_title=Encyclopedia of Criminology and Criminal Justice;">
+<meta name="citation_reference" content="citation_title=Public knowledge of sentencing practice and trends; citation_abstract=This report describes findings from a survey of the general public conducted in 2021. The research contributes to the well-established and still growing literature on public opinion and sentencing. Unlike most surveys, however, the primary focus here is upon what the public know about sentencing: the knowledge which underpins their attitudes. Specifically, public estimates of custody rates and average prison sentence lengths were compared to the latest sentencing statistics. In addition, several questions tested respondents’ knowledge of changes in the use of imprisonment over the period 1996-2021. Sentencing practices have become more severe in recent years, as reflected in increases in the use of imprisonment and in average custodial sentence lengths. One aim of the survey was to determine whether the public was aware of this trend. First, respondents were asked whether crime rates were higher, lower or about the same now, compared to 1996. Most respondents believed that crime rates are higher now than 25 years ago: 30% chose “a lot higher”, 32% “somewhat higher”. In fact, although rates have been stable over the past three years, they are still lower than in 1996. While the average prison sentence length has increased since 1996, most respondents were unaware of the increase in sentence lengths over this period. Over half (56%) endorsed the view that sentences are shorter now (19% “much shorter”; 37% “somewhat shorter”). Similarly, while the average minimum term for murder increased from around 12 to 20 years over the same period, only 2% of respondents chose the correct option. Over half the sample endorsed the view that the amount of time served by offenders convicted of murder was shorter today. In 2019, 96% of men aged 21 or over convicted of rape received terms of immediate imprisonment. The majority of the public under-estimated the custody rate for this offence, many by a considerable margin: 42% of the sample estimated the custody rate to be 25% or less. A significant minority of the public believe that at least three-quarters of adult men convicted of rape receive a sanction other than an immediate custodial sentence. Approximately 80% of men aged 21 or over convicted of domestic burglary were sentenced to immediate custody in 2019. The public also under-estimated the custody rate for this offence; three-quarters of the sample estimated the custody rate for burglary to be 50% or less. In addition to under-estimating custody rates, respondents also under-estimated the average prison sentence length for both offences. Although the average sentence for rape is currently over nine years, the average public estimate was 5.5 years. The average prison sentence for burglary is around 29 months; the average public estimate was 15 months. These findings are consistent with findings from previous surveys going back 40 years. For example, the 1996 British Crime Survey found that only approximately one-fifth of respondents provided a roughly accurate estimate of the custody rate for rape. Although the imprisonment rate for rape was around 95% at that time, over half the respondents estimated the rate to be under 60%. For residential burglary, 61% of offenders convicted of the crime were imprisoned at that time, but the vast majority of respondents (70%) estimated that the burglary imprisonment rate was less than 50%. Twenty-two per cent of respondents provided an “about right” answer. The 2021 survey asked respondents whether they believed sentencing was too severe, too lenient or about right. Approximately two thirds (65%) of respondents endorsed the view that sentencing was too lenient. The percentage choosing this opinion rises to 76% if we exclude “don’t know” responses – findings that differ very little from those in the 1996 British Crime Survey. Another YouGov survey in 2019 found that 70% of the sample endorsed the view that sentences were not harsh enough. The survey also asked if people thought that judges and magistrates were in touch with the public. More than half the sample, almost six in 10, believed that judges were out of touch with what the public think. Perceptions of magistrates were little different: approximately half of the respondents believed that magistrates were out of touch. A clear relationship emerged between attitudes to sentence severity and knowledge of key sentencing indicators. Respondents who believed that sentences were too lenient were significantly less accurate in their estimates of current sentencing practice. They were more likely to under-estimate the use of imprisonment. The trends documented in this report underscore the need for greater public education on sentencing. Reasonable people may well disagree about the appropriate sentencing response to crime. It is important, however, that views of sentencing rest upon an accurate understanding of current sentencing practices.; citation_author=Julian V. Roberts; citation_author=Jonathan Bild; citation_author=Jose Pina-Sánchez; citation_author=Mike Hough; citation_publication_date=2022-01; citation_cover_date=2022-01; citation_year=2022; citation_language=en-GB; citation_firstpage=23; citation_technical_report_institution=Sentencing Academy;">
+<meta name="citation_reference" content="citation_title=Who’s in Prison and What’s the Purpose of Imprisonment? A Survey of Public Knowledge and Attitudes; citation_author=Julian V. Roberts; citation_author=Lily Crellin; citation_author=Jonathan Bild; citation_author=Jade Mouton; citation_publication_date=2024-11; citation_cover_date=2024-11; citation_year=2024; citation_language=en-US; citation_firstpage=20; citation_technical_report_institution=Sentencing Academy;">
+<meta name="citation_reference" content="citation_title=The crisis in prisons; citation_abstract=How to start fixing the problems at the heart of the criminal justice system.; citation_author=Cassia Rowland; citation_publication_date=2024-07; citation_cover_date=2024-07; citation_year=2024; citation_language=en-US; citation_technical_report_institution=Institute for Government;">
+<meta name="citation_reference" content="citation_title=The (In)stability of punishment preferences: Implications for empirical desert; citation_abstract=Are public preferences for the type or amount of punishment stable? Instability over short periods would complicate empirical desert by undercutting the value of public preferences as policy guides. Using longitudinal, cross-national survey data from Central Europe, we examined within-person stability in punishment preferences along several dimensions: type, amount, and rank order. Individual-level instability was common; respondents frequently changed their punishment preferences across waves. In the aggregate, public opinion was more stable. Our findings support the “qualified public input” model of policy making—aggregate preferences should provide loose guidance for policymakers, with individual-level instability suggesting the “latitude of acceptance” or “zone of acquiescence”. Better-educated respondents exhibited more preference stability, thus greater weight should be given to informed public opinion.; citation_author=Andrzej Uhl; citation_author=Justin T Pickett; citation_publication_date=2024-12; citation_cover_date=2024-12; citation_year=2024; citation_doi=10.1093/bjc/azae088; citation_issn=0007-0955; citation_language=en-US; citation_journal_title=British Journal of Criminology;">
 </head>
 
-<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -182,6 +188,7 @@ cookieconsent.run({
       for (let i=0; i < toggles.length; i++) {
         const toggle = toggles[i];
         if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
           if (alternate) {
             toggle.classList.add("alternate");
           } else {
@@ -211,13 +218,19 @@ cookieconsent.run({
       manageTransitions('#quarto-margin-sidebar .nav-link', true);
       // Switch the toggles
       setColorSchemeToggle(alternate)
-      // Hack to workaround the fact that safari doesn't
-      // properly recolor the scrollbar when toggling (#1455)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
       if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
         manageTransitions("body", false);
-        window.scrollTo(0, 1);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
         setTimeout(() => {
-          window.scrollTo(0, 0);
+          window.scrollTo(0, scrollY);
           manageTransitions("body", true);
         }, 40);
       }
@@ -311,6 +324,7 @@ cookieconsent.run({
       // Read the current dark / light value
       let toAlternate = !hasAlternateSentinel();
       toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
       setStyleSentinel(toAlternate);
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
@@ -325,15 +339,18 @@ cookieconsent.run({
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../_brand/favicon.svg" alt="BJ" class="navbar-logo light-content">
+    <img src="../_brand/favicon.svg" alt="BJ" class="navbar-logo dark-content">
+    </a>
     <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">Ben Jarman</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -372,8 +389,9 @@ cookieconsent.run({
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -398,7 +416,7 @@ cookieconsent.run({
     <div class="quarto-title-meta-heading">Affiliations</div>
     
       <div class="quarto-title-meta-contents">
-      <p class="author"><a href="https://benjarman.uk">Ben Jarman</a> <a href="mailto:ben@benjarman.uk" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> <a href="https://orcid.org/0000-0003-3527-5437" class="quarto-title-author-orcid"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
+      <p class="author"><a href="https://benjarman.uk">Ben Jarman</a> <a href="mailto:ben@benjarman.uk" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> <a href="https://orcid.org/0000-0003-3527-5437" class="quarto-title-author-orcid" aria-label="ORCID profile for Ben Jarman"> <img alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
     </div>
     <div class="quarto-title-meta-contents">
           <p class="affiliation">
@@ -454,7 +472,7 @@ cookieconsent.run({
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
@@ -486,7 +504,7 @@ cookieconsent.run({
 <div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="jarmanIndependentSentencingReview2025.pdf"><i class="bi bi-file-pdf"></i>Typst</a></li></ul></div></nav>
     </div>
 <!-- main -->
-<main class="content quarto-banner-title-block" id="quarto-document-content">
+<main class="content quarto-banner-title-block" id="quarto-document-content" tabindex="-1">
 
 
 
@@ -577,7 +595,7 @@ Note
 <h1 class="unnumbered">Response</h1>
 <section id="theme-1-history-and-trends-in-sentencing" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="theme-1-history-and-trends-in-sentencing">Theme 1: History and trends in sentencing</h2>
-<div class="callout callout-style-default callout-tip callout-titled" title="Theme and question covered">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -678,7 +696,7 @@ Note
 </section>
 <section id="theme-2-structures" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="theme-2-structures">Theme 2: Structures</h2>
-<div class="callout callout-style-default callout-tip callout-titled" title="Theme and question covered">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -882,7 +900,7 @@ Note
 </section>
 <section id="theme-5-custodial-sentences" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="theme-5-custodial-sentences">Theme 5: Custodial sentences</h2>
-<div class="callout callout-style-default callout-tip callout-titled" title="Theme and question covered">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1026,7 +1044,7 @@ Note
 </section>
 <section id="theme-6-progression-of-custodial-sentences" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="theme-6-progression-of-custodial-sentences">Theme 6: Progression of custodial sentences</h2>
-<div class="callout callout-style-default callout-tip callout-titled" title="Theme and question covered">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1230,7 +1248,7 @@ Note
 <li id="fn12"><p>The response to this review which I understand my former Birkbeck colleagues are preparing will probably go into greater depth on this point and I draw the Review’s attention to it.<a href="#fnref12" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 <li id="fn13"><p>The Inspectorates recently found <span class="citation" data-cites="hminspectorateofprobationOffenderManagementCustody2022">[<a href="#ref-hminspectorateofprobationOffenderManagementCustody2022" role="doc-biblioref">12</a>]</span> that HMPPS has struggled to implement its current Offender Management in Custody framework effectively, indicating that these administrative challenges should not be underestimated.<a href="#fnref13" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 </ol>
-</section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en_gb">CC BY-NC-SA 4.0</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@misc{jarmanCallEvidenceIndependent2025,
+</section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en_gb">CC BY-NC-SA 4.0</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@misc{jarmanCallEvidenceIndependent2025,
   author = {Jarman, Ben},
   publisher = {University of Southampton},
   title = {Call for Evidence: Independent Sentencing Review 2024 to
@@ -1249,7 +1267,7 @@ Note
     concrete recommendations for reform based on direct research
     evidence.}
 }
-</code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-jarmanCallEvidenceIndependent2025" class="csl-entry quarto-appendix-citeas" role="listitem">
+</code></pre><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-jarmanCallEvidenceIndependent2025" class="csl-entry quarto-appendix-citeas" role="listitem">
 <div class="">B.
 Jarman, Call for evidence: independent sentencing review 2024 to 2025.
 (2025). https://doi.org/<a href="https://doi.org/10.5258/SOTON/PP0076">10.5258/SOTON/PP0076</a>.</div>
@@ -1258,15 +1276,50 @@ Jarman, Call for evidence: independent sentencing review 2024 to 2025.
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
     if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-      const a = window.document.createElement('a');
-      a.classList.add('top-right');
-      a.classList.add('quarto-color-scheme-toggle');
-      a.href = "";
-      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
       const i = window.document.createElement("i");
       i.classList.add('bi');
-      a.appendChild(i);
-      window.document.body.appendChild(a);
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
@@ -1345,7 +1398,8 @@ Jarman, Call for evidence: independent sentencing review 2024 to 2025.
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -1354,8 +1408,69 @@ Jarman, Call for evidence: independent sentencing review 2024 to 2025.
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -1369,6 +1484,7 @@ Jarman, Call for evidence: independent sentencing review 2024 to 2025.
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1531,44 +1647,54 @@ Jarman, Call for evidence: independent sentencing review 2024 to 2025.
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1666,6 +1792,9 @@ Jarman, Call for evidence: independent sentencing review 2024 to 2025.
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">

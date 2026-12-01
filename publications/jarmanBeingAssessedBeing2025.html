@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -16,10 +16,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -57,23 +60,24 @@ div.csl-indent {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../logo.png" rel="icon" type="image/png">
+<link href="../_brand/favicon.png" rel="icon" type="image/png">
 <script src="../site_libs/cookie-consent/cookie-consent.js"></script>
 <link href="../site_libs/cookie-consent/cookie-consent.css" rel="stylesheet">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-5a8ea6506bd74de719dafad1d662b7b4.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-31f71cfee8fb6cb433a9ce015cec3520.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-5a8ea6506bd74de719dafad1d662b7b4.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6b423f165eeea3787de40cb4f8e821c3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-fd696e037b083c4ef7f91900b63d0ef0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6b423f165eeea3787de40cb4f8e821c3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-87185400eb66b24265d77df13de72fee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-2a08879757db88b8c7eb4df967c17029.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-87185400eb66b24265d77df13de72fee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": true,
@@ -130,11 +134,13 @@ cookieconsent.run({
 <link rel="stylesheet" href="../styles.css">
 <meta property="og:title" content="Being assessed, being processed – Ben Jarman">
 <meta property="og:description" content="Working paper presented in July 2025, describing a qualitative analysis of life-sentenced prisoners’ experiences navigating parole decision-making processes.">
-<meta property="og:image" content="https://benjarman.uk/publications/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg==">
+<meta property="og:image" content="https://benjarman.uk/profile.jpg">
 <meta property="og:site_name" content="Ben Jarman">
 <meta property="og:locale" content="en_GB">
+<meta property="og:image:height" content="1438">
+<meta property="og:image:width" content="1438">
 <meta name="citation_title" content="Being assessed, being processed: Life-sentenced prisoners’ experiences of parole decision-making">
-<meta name="citation_abstract" content="This paper draws on qualitative data from interviews with men serving life sentences for murder to explore their experiences of parole decision-making processes. Whilst research on parole decisions has historically focused on the oral hearing as a discrete event, this paper offers a preliminary investigation into how prisoners perceive and navigate the broader administrative processes that shape parole outcomes. Drawing on an understanding of parole as a &amp;amp;#039;social process' (Tata, 2020) rather than a singular decision point, the paper will consider how prisoners interpret and respond to the compilation of their parole dossiers, their perceptions of risk assessment procedures, and the ways in which their lived experiences are translated by the parole dossier to become evidence of manageable or unmanageable risk, for consideration by the Parole Board. Through this consideration, the paper will reflect on questions regarding power, legitimacy and agency at the intersection of punishment and risk management.">
+<meta name="citation_abstract" content="This paper draws on qualitative data from interviews with men serving life sentences for murder to explore their experiences of parole decision-making processes. Whilst research on parole decisions has historically focused on the oral hearing as a discrete event, this paper offers a preliminary investigation into how prisoners perceive and navigate the broader administrative processes that shape parole outcomes. Drawing on an understanding of parole as a 'social process' (Tata, 2020) rather than a singular decision point, the paper will consider how prisoners interpret and respond to the compilation of their parole dossiers, their perceptions of risk assessment procedures, and the ways in which their lived experiences are translated by the parole dossier to become evidence of manageable or unmanageable risk, for consideration by the Parole Board. Through this consideration, the paper will reflect on questions regarding power, legitimacy and agency at the intersection of punishment and risk management.">
 <meta name="citation_keywords" content="parole,decision-making,life sentences,risk assessment,back-door sentencing,time,performativity">
 <meta name="citation_author" content="Ben Jarman">
 <meta name="citation_publication_date" content="2025-07-03">
@@ -143,28 +149,25 @@ cookieconsent.run({
 <meta name="citation_online_date" content="2025-07-03">
 <meta name="citation_fulltext_html_url" content="https://benjarman.uk/publications/jarmanBeingAssessedBeing2025.html">
 <meta name="citation_language" content="en-GB">
-<meta name="citation_reference" content="citation_title=The decision-making process at parole reviews (indeterminate imprisonment for public protection sentences);,citation_abstract=Research was undertaken by the Ministry of Justice and the Parole Board on the decision-making process at parole reviews of indeterminate sentence prisoners. It involved the analysis of data collected from parole dossiers (used at parole reviews) and from interviews with Parole Board members. This summary presents high-level initial findings for prisoners serving indeterminate sentences of Imprisonment for Public Protection (IPP). A statistical analysis of data from 255 dossiers, and thematic analysis of 20 interviews with Parole Board members are presented. The number of interviews was small, and while respondents were carefully selected to reflect a range of experience they cannot be assumed to be statistically representative of Parole Board members as a whole.;,citation_author=Siân Bradford;,citation_author=Paul Cowell;,citation_publication_date=2012-02;,citation_cover_date=2012-02;,citation_year=2012;,citation_isbn=9781840995206;,citation_language=en-US;,citation_technical_report_institution=Ministry of Justice / Parole Board;,citation_technical_report_number=1/12;">
-<meta name="citation_reference" content="citation_title=Parole as a boxing match: Lifers, prosecution, and the adversarial making of parole hearings;,citation_abstract=Despite being depicted as powerful actors, the work of the State’s representatives in parole hearings has to date remained largely invisible. In this study, we aimed to fill this gap through a qualitative analysis of the oral arguments of prosecutors in 130 lifers’ parole board hearings in Israel. The findings suggest that prosecutors construct lifers’ parole hearings as an adversarial, yet asymmetrical, “boxing match.” Three themes were unveiled: Prosecutors construct the lifers as worthy of re-censure; view the lifers as solely responsible for their parole release; and construct the lifers as inherently suspicious individuals. In conclusion, prosecutors’ parole work seems to be more a defense of their shared professional identity as crime fighters than a promotion of an individualized, inclusive, and future-oriented parole decision-making process.;,citation_author=Netanel Dagan;,citation_publication_date=2024-04;,citation_cover_date=2024-04;,citation_year=2024;,citation_issue=2;,citation_doi=10.1177/14624745231204476;,citation_issn=1462-4745;,citation_volume=26;,citation_language=en-US;,citation_journal_title=Punishment &amp;amp;amp; Society-international Journal of Penology;,citation_publisher=SAGE PUBLICATIONS LTD;">
-<meta name="citation_reference" content="citation_title=How do parole board members in England and Wales construct decisions about whether to release perpetrators of intimate partner violence from prison?;,citation_abstract=Background Existing research explores Parole Board decision-making, but not specifically for perpetrators of intimate partner violence (IPV), a special case due to the gendered and secretive nature of IPV and the role of control in predicting reoffending. Aim To identify associations between case variables in England and Wales Parole Board decisions regarding perpetrators of IPV and explore how these variables help construct the decision. Methods Logistic regressions regarding decisions in a sample of all 137 male prisoners who had abused women and applied for release or progression to open conditions in England and Wales from April 2018 to September 2019, developed into latent class analyses. Thematic analyses of six interviews with Parole Board members about decision-making in IPV cases. Results Release decisions were strongly predicted by the recommendations of offender managers, offender supervisors and psychologists, mediated by the Parole Board’s confidence in their ability. Decisions were also significantly associated with custodial behaviour and attendance on courses, mediated by the Board’s confidence in the prisoner’s insight and honesty. Thematic analysis was both consistent with these findings and provided a context in which the associations could be understood. Conclusions The findings have implications for understanding the dynamics between professional decisions and the Parole Board’s decision; for the importance of offender managers demonstrating their expertise and ability to manage risk; for Parole Board members’ reflection and development; for academic research into IPV; and for those who have experienced IPV and are looking to understand parole decisions about their abuser.;,citation_author=Chris Dyke;,citation_author=Karen Schucan Bird;,citation_author=Carol Rivas;,citation_publication_date=2020;,citation_cover_date=2020;,citation_year=2020;,citation_issue=6;,citation_doi=10.1002/cbm.2183;,citation_issn=1471-2857;,citation_volume=30;,citation_language=en-US;,citation_journal_title=Criminal Behaviour and Mental Health;">
-<meta name="citation_reference" content="citation_title=How do parole board members in England and Wales decide whether to release men who have perpetrated domestic violence against women?;,citation_abstract=This thesis uses a novel methodology to understand parole decisions about perpetrators of domestic violence in England and Wales as complex adaptive systems. It informs victims, parole board members, researchers, and policymakers about the nature of decisions for this group of offenders. Existing research examines correlations between case variables and the outcome of a hearing and explores the thought processes of board members. But no previous studies explored parole decisions specifically about perpetrators of domestic violence, and few have examined other parole decisions in England and Wales. This research examines the variables associated with a release decision for a prisoner whose sole or primary risk involves domestic violence, and the dynamics behind any associations. I explore whether the nature of domestic violence requires a specific approach to decision-making and whether this is reflected in the results. My novel use of a primary dataset of 137 parole decisions, coded from decision letters, draws on a positivist tradition, while my thematic analysis of 20 interviews with parole board members takes an interpretivist approach. I develop the data into a systems model of the parole decision. My findings show that recommendations from the offender supervisor, offender manager and especially the psychologist are such a strong predictor of the decision that they amount to an effective “veto” on release. Perpetrator programmes are important only insofar as an offender’s refusal to attend suggests a lack of insight. Parole boards are more concerned with risk manageability than risk level and are less likely to release offenders with a history of “less manageable” controlling behaviour. This research shows that parole boards are influenced by domestic violence research, by structural factors and nature of offending, and that the underlying variables associated with release as determined through the mixed methods analysis are subtly different to those they emphasise consciously.;,citation_author=Chris Dyke;,citation_publication_date=2022-04;,citation_cover_date=2022-04;,citation_year=2022;,citation_language=en-US;,citation_dissertation_institution=UCL (University College London);">
-<meta name="citation_reference" content="citation_title=A formidable document of failure? The role of the parole dossier in the decision-making process;,citation_author=Jane Finnis;,citation_publication_date=2017-09;,citation_cover_date=2017-09;,citation_year=2017;,citation_language=en-GB;,citation_dissertation_institution=Birkbeck, University of London;">
-<meta name="citation_reference" content="citation_title=Assessing evil: Decision behavior and parole board justice;,citation_author=K Hawkins;,citation_publication_date=1983;,citation_cover_date=1983;,citation_year=1983;,citation_issue=2;,citation_doi=10.1093/oxfordjournals.bjc.a047352;,citation_issn=0007-0955;,citation_volume=23;,citation_language=en-US;,citation_journal_title=British Journal of Criminology;,citation_publisher=OXFORD UNIV PRESS;">
-<meta name="citation_reference" content="citation_title=The parole system at work: A study of risk based decision-making;,citation_author=Roger Hood;,citation_author=Stephen Shute;,citation_publication_date=2000;,citation_cover_date=2000;,citation_year=2000;,citation_isbn=978-1-84082-463-6;,citation_language=en-US;,citation_series_title=Home Office research studies;">
-<meta name="citation_reference" content="citation_title=Moral messages, ethical responses: Punishment and self-governance among men serving life sentences for murder;,citation_abstract=This PhD uses theoretical and conceptual resources from the anthropology of morality and ethics to explore moral communication in the contemporary life sentence, as seen through the ethical lives of men serving life sentences for murder. Empirically, it describes three things. First, moral communication *about murder*: what a conviction for this crime and the experience of imprisonment for life “said” to prisoners about who they were and whom they ought to become. Second, moral communication *within a life course*: how people with different pre-prison experiences reacted to the rupture in identity imposed by the sanction. Third, moral communication *through the language of risk*: an unclear (though dominant) medium which imposed demands some lifers found a comfortable “fit”, but others did not. These descriptions draw on interview and documentary data relating to forty-eight individuals: thirty in a long-term category-B prison, and eighteen in a category-D or “open” prison focused on resettlement. All serving mandatory life sentences for murder, they were otherwise a heterogeneous group: convicted in diverse circumstances, aged from their teens to their seventies, and sentenced between 1983 and 2017. Their minimum terms ranged in length from less than ten to thirty years, and they had served between 7% and 250% of these minimums. Both in their backgrounds and in their custodial experiences, then, they formed a broad and diverse sample, affording a wide range of perspectives on the theoretical and substantive questions addressed by the research. The PhD adds theoretical depth and empirical detail to a growing literature on experiences of long-term and life imprisonment. It also comments on some implications of this empirical material for how retributive penal theorists have understood the *aims* of punishment—in particular, whether long-term imprisonment succeeds in communicating to prisoners what is *wrong* (as opposed to merely *harmful*) about taking life. It argues, overall, that the mandatory life sentence as currently delivered is a morally incoherent sanction. On the one hand, it is too individualised to convey clear moral norms or to show meaningful solidarity with those harmed and wronged by murders. On the other, it is not individualised enough to communicate effectively with murderers about the ethical responses that their actions might warrant.;,citation_author=Ben Jarman;,citation_publication_date=2024-06;,citation_cover_date=2024-06;,citation_year=2024;,citation_doi=10.17863/CAM.109063;,citation_language=en-GB;,citation_dissertation_institution=Apollo - University of Cambridge repository;">
-<meta name="citation_reference" content="citation_title=Mass supervision, misrecognition and the “Malopticon”;,citation_abstract=This paper aims to contribute to debates about “mass supervision” by exploring its penal character as a lived experience. It begins with a review of recent studies that have used ethnographic methods to explore how supervision is experienced before describing the two projects (“Supervisible” and “Mass Supervision: Seen and Heard”) on which the paper draws, explaining these as an attempt to generate a “counter-visual criminology” of mass supervision. I then describe two encounters with “Teejay”; encounters in which we explored his experiences of supervision firstly through photography and then through song-writing. Both media are presented alongside Teejay’s commentary on what he sought to convey, inviting the reader to engage with and interpret the pictures and song. In the concluding discussion, I offer my own analysis, arguing that Teejay’s representations suggest a need to recognize mass supervision as “Maloptical” as much as “Panoptical”. Through the “Malopticon”, the penal subject is seen badly, is seen as bad and is projected and represented as bad. Experiences of misrecognition and misrepresentation constitute significant yet poorly understood pains of supervisory punishment. The paper concludes by suggesting several ways in which a counter-visual criminology might follow Teejay’s lead in exposing and challenging of mass supervision.;,citation_author=Fergus McNeill;,citation_publication_date=2019-04;,citation_cover_date=2019-04;,citation_year=2019;,citation_issue=2;,citation_doi=10.1177/1462474518755137;,citation_issn=1462-4745;,citation_volume=21;,citation_language=en-US;,citation_journal_title=Punishment &amp;amp;amp; Society;">
-<meta name="citation_reference" content="citation_title=An exploration of decision-making at discretionary lifer panels;,citation_author=Nicola Padfield;,citation_author=Alison Liebling;,citation_publication_date=2000-12;,citation_cover_date=2000-12;,citation_year=2000;,citation_isbn=1840825685;,citation_language=en-GB;,citation_technical_report_institution=Home Office Research, Development and Statistics Directorate;,citation_technical_report_number=213;">
-<meta name="citation_reference" content="citation_title=Parole Board Oral Hearings 2016-2017 - Exploring the Barriers to Release: Stage Two of an Exploratory Study;,citation_abstract=This is the Stage Two report of an exploratory study into oral hearings of the Parole Board carried out in the early months of 2017. Building on the pilot study, an additional 17 cases listed for hearing at oral hearings at 11 different prisons were observed in early 2017, and further interviews were conducted with a variety of participants in the parole process. Conclusions focus on the apparent culture of delay, and the paper makes a number of recommendations to strengthen the role and independence of the Parole Board, to improve processes, and to improve the support given to prisoners in the parole process. (It should be read in conjunction with the Pilot Study, submitted in November 2016. Both reports were originally confidential to the Parole Board but the Board agreed in November 2017 that they could be put in the public domain.);,citation_author=Nicola Padfield;,citation_publication_date=2017-11;,citation_cover_date=2017-11;,citation_year=2017;,citation_doi=10.2139/ssrn.3081039;,citation_language=en-US;,citation_technical_report_institution=Social Science Research Network;,citation_technical_report_number=ID 3081039;">
-<meta name="citation_reference" content="citation_title=Beyond the Tariff: Human Rights and the Release of Life Sentence Prisoners;,citation_abstract=This book is a study of the workings of the Discretionary Lifer Panels of the Parole Board, the body charged with the responsibility for making decisions on the release of discretionary life sentence prisoners. It traces the origins and development of the Discretionary Lifer Panels following the landmark Weeks and Thynne decisions of the European Court of Human Rights which led to the establishment of DLPs, and examines the way in which the DLPs developed subsequently - often rather differently to what was originally envisaged as necessary to comply with the decision of the ECHR. This book provides a fascinating case study of a little-known part of the criminal justice system, and explores at the same time the wider issues that have arisen - in particular the impact of the ECHR and the Human Rights Act on the criminal justice system; the relationship between the Parole Board and the Prison and Probation Services; the differences between release procedures for different categories of life sentence prisoner, and those detained compulsorily under the Mental Health Act;the broader social, legal and political context in which DLPs operate, and the nature of discretionary decision-making in the criminal justice system field. the first detailed study - from a leading authority in the field - of the way decisions are reached on discretionary life sentence prisoners explores the impact of the decisions of the European Court of Human Rights and the Human Rights Act on the working of the criminal justice system of interest to practitioners and academics concerned with the criminal justice system.;,citation_author=Nicola Padfield;,citation_publication_date=2002;,citation_cover_date=2002;,citation_year=2002;,citation_isbn=978-1-84392-423-4;">
-<meta name="citation_reference" content="citation_title=Communication repair in parole oral hearings: Comparing remote and in-person settings;,citation_abstract=The Parole Board (PB) for England and Wales is responsible for deciding whether prisoners are safe to be released into the community. Although the PB was using remote formats (teleconferencing and videoconferencing) to conduct hearings prior to 2020, the coronavirus (COVID-19) pandemic accelerated the wider application of remote hearings. Such changes in modality can have a significant impact on interactional practices, with participation in remote communication requiring a different set of skills from those normally involved in in-person interaction. We argue that this shift in modality is important because it risks impeding prisoners’ participation in hearings and may limit the legitimacy of a parole hearing decision when examined through the lens of procedural justice theory. In this article, we draw on a dataset of 30 recordings of in-person and remote oral hearings. We analyse sections in which prisoners are questioned by PB panel members to identify whether these interactions can be deemed to be as successful in remotely held hearings as compared with in-person hearings. To assess this, we compare instances of communication problems that occur in the datasets. Applying conversation analysis, we find that instances of repair work from participants are statistically more likely to be present in remote hearings when compared to in-person settings. Our analysis has implications for the operating model being used by the PB and knowledge around participation in remotely held justice contexts.;,citation_author=David Peplow;,citation_author=Jake Phillips;,citation_publication_date=2024-09;,citation_cover_date=2024-09;,citation_year=2024;,citation_issue=3, SI;,citation_doi=10.1177/26338076241245737;,citation_issn=2633-8076;,citation_volume=57;,citation_language=en-US;,citation_journal_title=Journal Of Criminology;,citation_publisher=SAGE PUBLICATIONS LTD;">
-<meta name="citation_reference" content="citation_title=To release or not to release? A study of Parole Board decision-making at paper hearings for recalled determinate sentence prisoners;,citation_author=Sue Power;,citation_publication_date=2018;,citation_cover_date=2018;,citation_year=2018;,citation_issue=237;,citation_language=en-US;,citation_journal_title=Prison Service Journal;">
-<meta name="citation_reference" content="citation_title=The corrosion of character: The personal consequences of work in the new capitalism;,citation_abstract=Drawing on interviews with dismissed IBM executives in Westchester, New York, bakers in a high-tech Boston bakery, a barmaid turned advertising executive, and many others, Sennett explores the disorienting effects of the new capitalism. He reveals the vivid and illuminating contrast between two worlds of work: the vanished world of rigid, hierarchical organizations, where what mattered was a sense of personal character, and the brave new world of corporate re-engineering, risk, flexibility, networking, and short-term teamwork, where what matters is being able to reinvent yourself on a dime. In this timely and essential essay, Sennett enables us to understand the social and political context for our contemporary confusions, and he suggests how we need to re-imagine both community and individual character in order to confront an economy based on the principle of &amp;amp;amp;quot;no long term.&amp;quot;;,citation_author=Richard Sennett;,citation_publication_date=1998;,citation_cover_date=1998;,citation_year=1998;,citation_isbn=978-0-393-07852-7;,citation_language=en-US;">
-<meta name="citation_reference" content="citation_title=The Perils of Parole Hearings: California Lifers, Performative Disadvantage, and the Ideology of Insight;,citation_abstract=Abstract Following a series of transformative political and legal battles, California’s overcrowded prison system has moved in the direction of moderate decarceration. A softer stance on punishment means that thousands of previously ineligible inmates serving indeterminate sentences are now being considered for release on parole. Drawing on ethnographic observations of twenty parole hearings in one California men’s prison, this study outlines how rehabilitation has come to be enmeshed in a logic of punitivity, as parole commissioners subject inmates to an individualizing gaze that misrecognizes the socially embedded nature of their performance. Parole commissioners are tasked with assessing dangerousness, deploying a multifaceted conception of risk that combines formalized actuarial instruments and evaluative judgments to form the inchoate and contradictory notion of ?insight.? Inmates are expected to demonstrate this if they are to be released, but what is insight? Parole boards assume that it is a valid indicator of future behavior and probable recidivism, and parole commissioners posit that successful inmates will be capable of demonstrating authentic remorse and insight, unimpeded by the constraints of an austere and dangerous carceral environment. However, the discretionary criteria established by the penal system are limited by the deleterious living conditions established by this same penal system.;,citation_author=Victor L. Shammas;,citation_publication_date=2019-05;,citation_cover_date=2019-05;,citation_year=2019;,citation_issue=1;,citation_doi=10.1111/plar.12275;,citation_issn=1081-6976;,citation_volume=42;,citation_language=en-US;,citation_journal_title=PoLAR: Political and Legal Anthropology Review;">
-<meta name="citation_reference" content="citation_title=Crime and justice research: The current landscape and future possibilities;,citation_abstract=The contributions in this themed section developed from conversations that took place at an event hosted by the British Society of Criminology and Criminology &amp;amp;amp; Criminal Justice in April 2019. The papers that follow respond to a “think-piece” presented by Richard Sparks at that event, and engage with the subsequent debate about the future of funding for crime and justice research. Contributors reflect on the opportunities and challenges arising from recent shifts in funding allocations and priorities, from their different vantage points. Highlighting the importance of interdisciplinary and international work, they consider priorities for future investment in crime and justice research and draw attention to the impact of an increasingly restrictive and risk-averse climate on critical research. The papers explore the consequences for criminology as a discipline and warn of the potential reinforcement of existing inequalities in academia unless action is taken to support the development of future researchers.;,citation_author=Richard Sparks;,citation_publication_date=2020-09;,citation_cover_date=2020-09;,citation_year=2020;,citation_issue=4;,citation_doi=10.1177/1748895820949297;,citation_issn=1748-8958, 1748-8966;,citation_volume=20;,citation_language=en-US;,citation_journal_title=Criminology &amp;amp; Criminal Justice;,citation_publisher=SAGE Publications;">
-<meta name="citation_reference" content="citation_title=Sentencing: A Social Process: Re-thinking Research and Policy;,citation_author=Cyrus Tata;,citation_publication_date=2020;,citation_cover_date=2020;,citation_year=2020;,citation_doi=10.1007/978-3-030-01060-7;,citation_isbn=978-3-030-01059-1 978-3-030-01060-7;,citation_language=en-US;">
-<meta name="citation_reference" content="citation_title=Annual report &amp;amp;amp; accounts 2023/24;,citation_abstract=The Board has laid before Parliament its Annual Report and Accounts for 2023/24;,citation_author=The Parole Board;,citation_publication_date=2024-07;,citation_cover_date=2024-07;,citation_year=2024;,citation_isbn=978-1-5286-4815-8;,citation_language=en-GB;,citation_series_title=Parole Board Annual Reports;">
+<meta name="citation_reference" content="citation_title=The decision-making process at parole reviews (indeterminate imprisonment for public protection sentences); citation_abstract=Research was undertaken by the Ministry of Justice and the Parole Board on the decision-making process at parole reviews of indeterminate sentence prisoners. It involved the analysis of data collected from parole dossiers (used at parole reviews) and from interviews with Parole Board members. This summary presents high-level initial findings for prisoners serving indeterminate sentences of Imprisonment for Public Protection (IPP). A statistical analysis of data from 255 dossiers, and thematic analysis of 20 interviews with Parole Board members are presented. The number of interviews was small, and while respondents were carefully selected to reflect a range of experience they cannot be assumed to be statistically representative of Parole Board members as a whole.; citation_author=Siân Bradford; citation_author=Paul Cowell; citation_publication_date=2012-02; citation_cover_date=2012-02; citation_year=2012; citation_isbn=9781840995206; citation_language=en-US; citation_firstpage=10; citation_technical_report_institution=Ministry of Justice / Parole Board; citation_technical_report_number=1/12;">
+<meta name="citation_reference" content="citation_title=Parole as a boxing match: Lifers, prosecution, and the adversarial making of parole hearings; citation_abstract=Despite being depicted as powerful actors, the work of the State’s representatives in parole hearings has to date remained largely invisible. In this study, we aimed to fill this gap through a qualitative analysis of the oral arguments of prosecutors in 130 lifers’ parole board hearings in Israel. The findings suggest that prosecutors construct lifers’ parole hearings as an adversarial, yet asymmetrical, “boxing match.” Three themes were unveiled: Prosecutors construct the lifers as worthy of re-censure; view the lifers as solely responsible for their parole release; and construct the lifers as inherently suspicious individuals. In conclusion, prosecutors’ parole work seems to be more a defense of their shared professional identity as crime fighters than a promotion of an individualized, inclusive, and future-oriented parole decision-making process.; citation_author=Netanel Dagan; citation_publication_date=2024-04; citation_cover_date=2024-04; citation_year=2024; citation_issue=2; citation_doi=10.1177/14624745231204476; citation_issn=1462-4745; citation_volume=26; citation_language=en-US; citation_firstpage=223; citation_lastpage=242; citation_journal_title=Punishment &amp; Society-international Journal of Penology; citation_publisher=SAGE PUBLICATIONS LTD;">
+<meta name="citation_reference" content="citation_title=How do parole board members in England and Wales construct decisions about whether to release perpetrators of intimate partner violence from prison?; citation_abstract=Background Existing research explores Parole Board decision-making, but not specifically for perpetrators of intimate partner violence (IPV), a special case due to the gendered and secretive nature of IPV and the role of control in predicting reoffending. Aim To identify associations between case variables in England and Wales Parole Board decisions regarding perpetrators of IPV and explore how these variables help construct the decision. Methods Logistic regressions regarding decisions in a sample of all 137 male prisoners who had abused women and applied for release or progression to open conditions in England and Wales from April 2018 to September 2019, developed into latent class analyses. Thematic analyses of six interviews with Parole Board members about decision-making in IPV cases. Results Release decisions were strongly predicted by the recommendations of offender managers, offender supervisors and psychologists, mediated by the Parole Board’s confidence in their ability. Decisions were also significantly associated with custodial behaviour and attendance on courses, mediated by the Board’s confidence in the prisoner’s insight and honesty. Thematic analysis was both consistent with these findings and provided a context in which the associations could be understood. Conclusions The findings have implications for understanding the dynamics between professional decisions and the Parole Board’s decision; for the importance of offender managers demonstrating their expertise and ability to manage risk; for Parole Board members’ reflection and development; for academic research into IPV; and for those who have experienced IPV and are looking to understand parole decisions about their abuser.; citation_author=Chris Dyke; citation_author=Karen Schucan Bird; citation_author=Carol Rivas; citation_publication_date=2020; citation_cover_date=2020; citation_year=2020; citation_issue=6; citation_doi=10.1002/cbm.2183; citation_issn=1471-2857; citation_volume=30; citation_language=en-US; citation_firstpage=350; citation_lastpage=362; citation_journal_title=Criminal Behaviour and Mental Health;">
+<meta name="citation_reference" content="citation_title=A formidable document of failure? The role of the parole dossier in the decision-making process; citation_author=Jane Finnis; citation_publication_date=2017-09; citation_cover_date=2017-09; citation_year=2017; citation_language=en-GB; citation_dissertation_institution=Birkbeck, University of London;">
+<meta name="citation_reference" content="citation_title=Assessing evil: Decision behavior and parole board justice; citation_author=K Hawkins; citation_publication_date=1983; citation_cover_date=1983; citation_year=1983; citation_issue=2; citation_doi=10.1093/oxfordjournals.bjc.a047352; citation_issn=0007-0955; citation_volume=23; citation_language=en-US; citation_firstpage=101; citation_lastpage=127; citation_journal_title=British Journal of Criminology; citation_publisher=OXFORD UNIV PRESS;">
+<meta name="citation_reference" content="citation_title=The parole system at work: A study of risk based decision-making; citation_author=Roger Hood; citation_author=Stephen Shute; citation_publication_date=2000; citation_cover_date=2000; citation_year=2000; citation_isbn=978-1-84082-463-6; citation_language=en-US; citation_series_title=Home Office research studies;">
+<meta name="citation_reference" content="citation_title=Mass supervision, misrecognition and the “Malopticon”; citation_abstract=This paper aims to contribute to debates about “mass supervision” by exploring its penal character as a lived experience. It begins with a review of recent studies that have used ethnographic methods to explore how supervision is experienced before describing the two projects (“Supervisible” and “Mass Supervision: Seen and Heard”) on which the paper draws, explaining these as an attempt to generate a “counter-visual criminology” of mass supervision. I then describe two encounters with “Teejay”; encounters in which we explored his experiences of supervision firstly through photography and then through song-writing. Both media are presented alongside Teejay’s commentary on what he sought to convey, inviting the reader to engage with and interpret the pictures and song. In the concluding discussion, I offer my own analysis, arguing that Teejay’s representations suggest a need to recognize mass supervision as “Maloptical” as much as “Panoptical”. Through the “Malopticon”, the penal subject is seen badly, is seen as bad and is projected and represented as bad. Experiences of misrecognition and misrepresentation constitute significant yet poorly understood pains of supervisory punishment. The paper concludes by suggesting several ways in which a counter-visual criminology might follow Teejay’s lead in exposing and challenging of mass supervision.; citation_author=Fergus McNeill; citation_publication_date=2019-04; citation_cover_date=2019-04; citation_year=2019; citation_issue=2; citation_doi=10.1177/1462474518755137; citation_issn=1462-4745; citation_volume=21; citation_language=en-US; citation_firstpage=207; citation_lastpage=230; citation_journal_title=Punishment &amp; Society;">
+<meta name="citation_reference" content="citation_title=An exploration of decision-making at discretionary lifer panels; citation_author=Nicola Padfield; citation_author=Alison Liebling; citation_publication_date=2000-12; citation_cover_date=2000-12; citation_year=2000; citation_isbn=1840825685; citation_language=en-GB; citation_firstpage=184; citation_technical_report_institution=Home Office Research, Development and Statistics Directorate; citation_technical_report_number=213;">
+<meta name="citation_reference" content="citation_title=Parole Board Oral Hearings 2016-2017 - Exploring the Barriers to Release: Stage Two of an Exploratory Study; citation_abstract=This is the Stage Two report of an exploratory study into oral hearings of the Parole Board carried out in the early months of 2017. Building on the pilot study, an additional 17 cases listed for hearing at oral hearings at 11 different prisons were observed in early 2017, and further interviews were conducted with a variety of participants in the parole process. Conclusions focus on the apparent culture of delay, and the paper makes a number of recommendations to strengthen the role and independence of the Parole Board, to improve processes, and to improve the support given to prisoners in the parole process. (It should be read in conjunction with the Pilot Study, submitted in November 2016. Both reports were originally confidential to the Parole Board but the Board agreed in November 2017 that they could be put in the public domain.); citation_author=Nicola Padfield; citation_publication_date=2017-11; citation_cover_date=2017-11; citation_year=2017; citation_doi=10.2139/ssrn.3081039; citation_language=en-US; citation_technical_report_institution=Social Science Research Network; citation_technical_report_number=ID 3081039;">
+<meta name="citation_reference" content="citation_title=Beyond the Tariff: Human Rights and the Release of Life Sentence Prisoners; citation_abstract=This book is a study of the workings of the Discretionary Lifer Panels of the Parole Board, the body charged with the responsibility for making decisions on the release of discretionary life sentence prisoners. It traces the origins and development of the Discretionary Lifer Panels following the landmark Weeks and Thynne decisions of the European Court of Human Rights which led to the establishment of DLPs, and examines the way in which the DLPs developed subsequently - often rather differently to what was originally envisaged as necessary to comply with the decision of the ECHR. This book provides a fascinating case study of a little-known part of the criminal justice system, and explores at the same time the wider issues that have arisen - in particular the impact of the ECHR and the Human Rights Act on the criminal justice system; the relationship between the Parole Board and the Prison and Probation Services; the differences between release procedures for different categories of life sentence prisoner, and those detained compulsorily under the Mental Health Act;the broader social, legal and political context in which DLPs operate, and the nature of discretionary decision-making in the criminal justice system field. the first detailed study - from a leading authority in the field - of the way decisions are reached on discretionary life sentence prisoners explores the impact of the decisions of the European Court of Human Rights and the Human Rights Act on the working of the criminal justice system of interest to practitioners and academics concerned with the criminal justice system.; citation_author=Nicola Padfield; citation_publication_date=2002; citation_cover_date=2002; citation_year=2002; citation_isbn=978-1-84392-423-4;">
+<meta name="citation_reference" content="citation_title=Communication repair in parole oral hearings: Comparing remote and in-person settings; citation_abstract=The Parole Board (PB) for England and Wales is responsible for deciding whether prisoners are safe to be released into the community. Although the PB was using remote formats (teleconferencing and videoconferencing) to conduct hearings prior to 2020, the coronavirus (COVID-19) pandemic accelerated the wider application of remote hearings. Such changes in modality can have a significant impact on interactional practices, with participation in remote communication requiring a different set of skills from those normally involved in in-person interaction. We argue that this shift in modality is important because it risks impeding prisoners’ participation in hearings and may limit the legitimacy of a parole hearing decision when examined through the lens of procedural justice theory. In this article, we draw on a dataset of 30 recordings of in-person and remote oral hearings. We analyse sections in which prisoners are questioned by PB panel members to identify whether these interactions can be deemed to be as successful in remotely held hearings as compared with in-person hearings. To assess this, we compare instances of communication problems that occur in the datasets. Applying conversation analysis, we find that instances of repair work from participants are statistically more likely to be present in remote hearings when compared to in-person settings. Our analysis has implications for the operating model being used by the PB and knowledge around participation in remotely held justice contexts.; citation_author=David Peplow; citation_author=Jake Phillips; citation_publication_date=2024-09; citation_cover_date=2024-09; citation_year=2024; citation_issue=3, SI; citation_doi=10.1177/26338076241245737; citation_issn=2633-8076; citation_volume=57; citation_language=en-US; citation_firstpage=352; citation_lastpage=371; citation_journal_title=Journal Of Criminology; citation_publisher=SAGE PUBLICATIONS LTD;">
+<meta name="citation_reference" content="citation_title=To release or not to release? A study of Parole Board decision-making at paper hearings for recalled determinate sentence prisoners; citation_author=Sue Power; citation_publication_date=2018; citation_cover_date=2018; citation_year=2018; citation_issue=237; citation_language=en-US; citation_firstpage=26; citation_lastpage=31; citation_journal_title=Prison Service Journal;">
+<meta name="citation_reference" content="citation_title=The corrosion of character: The personal consequences of work in the new capitalism; citation_abstract=Drawing on interviews with dismissed IBM executives in Westchester, New York, bakers in a high-tech Boston bakery, a barmaid turned advertising executive, and many others, Sennett explores the disorienting effects of the new capitalism. He reveals the vivid and illuminating contrast between two worlds of work: the vanished world of rigid, hierarchical organizations, where what mattered was a sense of personal character, and the brave new world of corporate re-engineering, risk, flexibility, networking, and short-term teamwork, where what matters is being able to reinvent yourself on a dime. In this timely and essential essay, Sennett enables us to understand the social and political context for our contemporary confusions, and he suggests how we need to re-imagine both community and individual character in order to confront an economy based on the principle of &quot;no long term.&quot;; citation_author=Richard Sennett; citation_publication_date=1998; citation_cover_date=1998; citation_year=1998; citation_isbn=978-0-393-07852-7; citation_language=en-US;">
+<meta name="citation_reference" content="citation_title=The Perils of Parole Hearings: California Lifers, Performative Disadvantage, and the Ideology of Insight; citation_abstract=Abstract Following a series of transformative political and legal battles, California’s overcrowded prison system has moved in the direction of moderate decarceration. A softer stance on punishment means that thousands of previously ineligible inmates serving indeterminate sentences are now being considered for release on parole. Drawing on ethnographic observations of twenty parole hearings in one California men’s prison, this study outlines how rehabilitation has come to be enmeshed in a logic of punitivity, as parole commissioners subject inmates to an individualizing gaze that misrecognizes the socially embedded nature of their performance. Parole commissioners are tasked with assessing dangerousness, deploying a multifaceted conception of risk that combines formalized actuarial instruments and evaluative judgments to form the inchoate and contradictory notion of ?insight.? Inmates are expected to demonstrate this if they are to be released, but what is insight? Parole boards assume that it is a valid indicator of future behavior and probable recidivism, and parole commissioners posit that successful inmates will be capable of demonstrating authentic remorse and insight, unimpeded by the constraints of an austere and dangerous carceral environment. However, the discretionary criteria established by the penal system are limited by the deleterious living conditions established by this same penal system.; citation_author=Victor L. Shammas; citation_publication_date=2019-05; citation_cover_date=2019-05; citation_year=2019; citation_issue=1; citation_doi=10.1111/plar.12275; citation_issn=1081-6976; citation_volume=42; citation_language=en-US; citation_firstpage=142; citation_lastpage=160; citation_journal_title=PoLAR: Political and Legal Anthropology Review;">
+<meta name="citation_reference" content="citation_title=Crime and justice research: The current landscape and future possibilities; citation_abstract=The contributions in this themed section developed from conversations that took place at an event hosted by the British Society of Criminology and Criminology &amp; Criminal Justice in April 2019. The papers that follow respond to a “think-piece” presented by Richard Sparks at that event, and engage with the subsequent debate about the future of funding for crime and justice research. Contributors reflect on the opportunities and challenges arising from recent shifts in funding allocations and priorities, from their different vantage points. Highlighting the importance of interdisciplinary and international work, they consider priorities for future investment in crime and justice research and draw attention to the impact of an increasingly restrictive and risk-averse climate on critical research. The papers explore the consequences for criminology as a discipline and warn of the potential reinforcement of existing inequalities in academia unless action is taken to support the development of future researchers.; citation_author=Richard Sparks; citation_publication_date=2020-09; citation_cover_date=2020-09; citation_year=2020; citation_issue=4; citation_doi=10.1177/1748895820949297; citation_issn=1748-8958, 1748-8966; citation_volume=20; citation_language=en-US; citation_firstpage=471; citation_lastpage=482; citation_journal_title=Criminology &amp; Criminal Justice; citation_publisher=SAGE Publications;">
+<meta name="citation_reference" content="citation_title=Sentencing: A Social Process: Re-thinking Research and Policy; citation_author=Cyrus Tata; citation_publication_date=2020; citation_cover_date=2020; citation_year=2020; citation_doi=10.1007/978-3-030-01060-7; citation_isbn=978-3-030-01059-1 978-3-030-01060-7; citation_language=en-US;">
 </head>
 
-<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -187,6 +190,7 @@ cookieconsent.run({
       for (let i=0; i < toggles.length; i++) {
         const toggle = toggles[i];
         if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
           if (alternate) {
             toggle.classList.add("alternate");
           } else {
@@ -216,13 +220,19 @@ cookieconsent.run({
       manageTransitions('#quarto-margin-sidebar .nav-link', true);
       // Switch the toggles
       setColorSchemeToggle(alternate)
-      // Hack to workaround the fact that safari doesn't
-      // properly recolor the scrollbar when toggling (#1455)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
       if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
         manageTransitions("body", false);
-        window.scrollTo(0, 1);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
         setTimeout(() => {
-          window.scrollTo(0, 0);
+          window.scrollTo(0, scrollY);
           manageTransitions("body", true);
         }, 40);
       }
@@ -316,6 +326,7 @@ cookieconsent.run({
       // Read the current dark / light value
       let toAlternate = !hasAlternateSentinel();
       toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
       setStyleSentinel(toAlternate);
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
@@ -330,15 +341,18 @@ cookieconsent.run({
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../_brand/favicon.svg" alt="BJ" class="navbar-logo light-content">
+    <img src="../_brand/favicon.svg" alt="BJ" class="navbar-logo dark-content">
+    </a>
     <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">Ben Jarman</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -377,8 +391,9 @@ cookieconsent.run({
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -405,7 +420,7 @@ cookieconsent.run({
     <div class="quarto-title-meta-heading">Affiliations</div>
     
       <div class="quarto-title-meta-contents">
-      <p class="author"><a href="https://benjarman.uk">Ben Jarman</a> <a href="mailto:ben@benjarman.uk" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> <a href="https://orcid.org/0000-0003-3527-5437" class="quarto-title-author-orcid"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
+      <p class="author"><a href="https://benjarman.uk">Ben Jarman</a> <a href="mailto:ben@benjarman.uk" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> <a href="https://orcid.org/0000-0003-3527-5437" class="quarto-title-author-orcid" aria-label="ORCID profile for Ben Jarman"> <img alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
     </div>
     <div class="quarto-title-meta-contents">
           <p class="affiliation">
@@ -449,7 +464,7 @@ cookieconsent.run({
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
     <div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="jarmanBeingAssessedBeing2025.pdf"><i class="bi bi-file-pdf"></i>Typst</a></li></ul></div></div>
 <!-- main -->
-<main class="content quarto-banner-title-block" id="quarto-document-content">
+<main class="content quarto-banner-title-block" id="quarto-document-content" tabindex="-1">
 
 
 
@@ -590,7 +605,7 @@ Tata, C. (2020). <em>Sentencing: <span>A Social Process</span>: <span class="noc
 <ol>
 <li id="fn1"><p>These words are clearly used a lot, because other participants mentioned them as well.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 </ol>
-</section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en_gb">CC BY-NC-SA 4.0</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@unpublished{jarmanBeingAssessedBeing2025,
+</section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en_gb">CC BY-NC-SA 4.0</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@unpublished{jarmanBeingAssessedBeing2025,
   author = {Jarman, Ben},
   title = {Being Assessed, Being Processed: {Life-sentenced} Prisoners’
     Experiences of Parole Decision-Making},
@@ -615,7 +630,7 @@ Tata, C. (2020). <em>Sentencing: <span>A Social Process</span>: <span class="noc
     questions regarding power, legitimacy and agency at the intersection
     of punishment and risk management.}
 }
-</code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-jarmanBeingAssessedBeing2025" class="csl-entry quarto-appendix-citeas" role="listitem">
+</code></pre><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-jarmanBeingAssessedBeing2025" class="csl-entry quarto-appendix-citeas" role="listitem">
 Jarman, B. (2025, July). <em>Being assessed, being processed:
 Life-sentenced prisoners’ experiences of parole decision-making</em>,
 Conference paper, University of Portsmouth. Retrieved from <a href="https://benjarman.uk/publications/jarmanBeingAssessedBeing2025.html">https://benjarman.uk/publications/jarmanBeingAssessedBeing2025.html</a>
@@ -624,15 +639,50 @@ Conference paper, University of Portsmouth. Retrieved from <a href="https://benj
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
     if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-      const a = window.document.createElement('a');
-      a.classList.add('top-right');
-      a.classList.add('quarto-color-scheme-toggle');
-      a.href = "";
-      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
       const i = window.document.createElement("i");
       i.classList.add('bi');
-      a.appendChild(i);
-      window.document.body.appendChild(a);
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
@@ -711,7 +761,8 @@ Conference paper, University of Portsmouth. Retrieved from <a href="https://benj
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -720,8 +771,69 @@ Conference paper, University of Portsmouth. Retrieved from <a href="https://benj
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -735,6 +847,7 @@ Conference paper, University of Portsmouth. Retrieved from <a href="https://benj
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -897,44 +1010,54 @@ Conference paper, University of Portsmouth. Retrieved from <a href="https://benj
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1032,6 +1155,9 @@ Conference paper, University of Portsmouth. Retrieved from <a href="https://benj
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">

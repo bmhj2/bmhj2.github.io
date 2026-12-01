@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -16,10 +16,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -57,23 +60,24 @@ div.csl-indent {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../logo.png" rel="icon" type="image/png">
+<link href="../_brand/favicon.png" rel="icon" type="image/png">
 <script src="../site_libs/cookie-consent/cookie-consent.js"></script>
 <link href="../site_libs/cookie-consent/cookie-consent.css" rel="stylesheet">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-5a8ea6506bd74de719dafad1d662b7b4.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-31f71cfee8fb6cb433a9ce015cec3520.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-5a8ea6506bd74de719dafad1d662b7b4.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6b423f165eeea3787de40cb4f8e821c3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-fd696e037b083c4ef7f91900b63d0ef0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6b423f165eeea3787de40cb4f8e821c3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-87185400eb66b24265d77df13de72fee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-2a08879757db88b8c7eb4df967c17029.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-87185400eb66b24265d77df13de72fee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": true,
@@ -130,11 +134,12 @@ cookieconsent.run({
 <link rel="stylesheet" href="../styles.css">
 <meta property="og:title" content="Life imprisonment in mature adulthood – Ben Jarman">
 <meta property="og:description" content="Peer-reviewed article accepted for publication in the Prison Service Journal.">
-<meta property="og:image" content="https://benjarman.uk/publications/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg==">
+<meta property="og:image" content="https://benjarman.uk/profile.jpg">
 <meta property="og:site_name" content="Ben Jarman">
 <meta property="og:locale" content="en_GB">
-<meta name="citation_title" content="Life imprisonment in mature adulthood: adaptation, risk, and reform later in the life course
-">
+<meta property="og:image:height" content="1438">
+<meta property="og:image:width" content="1438">
+<meta name="citation_title" content="Life imprisonment in mature adulthood: adaptation, risk, and reform later in the life course">
 <meta name="citation_abstract" content="Recent theorisations of adaptation to life imprisonment emphasise the role of moral and biographical reflection by people in prison. Using an analysis of a subsample from a larger study in England and Wales, composed of men serving life sentences imposed after their fortieth birthdays, this article suggests that they adapted themselves to the prison regime both more quickly and more pragmatically than their younger counterparts. It describes how their accounts of the index offence, which were often justificatory and sometimes victim-blaming, had often gone unchallenged because they were a low priority for intervention, and less motivated by working towards an (imagined) better future. These findings add nuance to recent work in prison sociology of adaptation to very long sentences.
 ">
 <meta name="citation_keywords" content="life imprisonment,moral reflection,aging,mature adulthood,adaptation to imprisonment,life course,long-term imprisonment">
@@ -150,34 +155,34 @@ cookieconsent.run({
 <meta name="citation_firstpage" content="33">
 <meta name="citation_lastpage" content="38">
 <meta name="citation_journal_title" content="Prison Service Journal">
-<meta name="citation_publisher" content="HM Prison &amp;amp; Probation Service">
-<meta name="citation_reference" content="citation_title=Older prisoners’ experiences of death, dying and grief behind bars;,citation_author=Ronald H. Aday;,citation_author=Azrini Wahidin;,citation_publication_date=2016;,citation_cover_date=2016;,citation_year=2016;,citation_issue=3;,citation_volume=55;,citation_journal_title=The Howard Journal of Crime and Justice;">
-<meta name="citation_reference" content="citation_title=A sense of purpose: Older prisoners’ experiences of successful ageing behind bars;,citation_author=Hila Avieli;,citation_publication_date=2021;,citation_cover_date=2021;,citation_year=2021;,citation_journal_title=European Journal of Criminology;">
-<meta name="citation_reference" content="citation_title=Older men in prison: Survival, coping and identity;,citation_author=Elaine Crawley;,citation_author=Richard Sparks;,citation_editor=Alison Liebling;,citation_editor=Shadd Maruna;,citation_publication_date=2005;,citation_cover_date=2005;,citation_year=2005;,citation_inbook_title=The effects of imprisonment;">
-<meta name="citation_reference" content="citation_title=Is there life after imprisonment? How elderly men talk about imprisonment and release;,citation_author=Elaine Crawley;,citation_author=Richard Sparks;,citation_publication_date=2006;,citation_cover_date=2006;,citation_year=2006;,citation_issue=1;,citation_volume=6;,citation_journal_title=Criminology &amp;amp;amp; Criminal Justice;">
-<meta name="citation_reference" content="citation_title=The prisoner society: Power, adaptation and social life in an English prison;,citation_author=Ben Crewe;,citation_publication_date=2009;,citation_cover_date=2009;,citation_year=2009;">
-<meta name="citation_reference" content="citation_title=Depth, weight, tightness: Revisiting the pains of imprisonment;,citation_author=Ben Crewe;,citation_publication_date=2011;,citation_cover_date=2011;,citation_year=2011;,citation_issue=5;,citation_volume=13;,citation_journal_title=Punishment &amp;amp;amp; Society;">
-<meta name="citation_reference" content="citation_title=Swimming with the tide: Adapting to long-term imprisonment;,citation_author=Ben Crewe;,citation_author=Susie Hulley;,citation_author=Serena Wright;,citation_publication_date=2017;,citation_cover_date=2017;,citation_year=2017;,citation_issue=3;,citation_volume=34;,citation_journal_title=Justice Quarterly;">
-<meta name="citation_reference" content="citation_title=Life imprisonment from young adulthood: Adaptation, identity, time;,citation_author=Ben Crewe;,citation_author=Susie Hulley;,citation_author=Serena Wright;,citation_publication_date=2020;,citation_cover_date=2020;,citation_year=2020;">
-<meta name="citation_reference" content="citation_title=The health and social needs of older male prisoners;,citation_author=Adrian J. Hayes;,citation_author=Adarsh Burns;,citation_author=Philip Turnbull;,citation_author=Jenny J. Shaw;,citation_publication_date=2012;,citation_cover_date=2012;,citation_year=2012;,citation_issue=11;,citation_volume=27;,citation_journal_title=International Journal of Geriatric Psychiatry;">
-<meta name="citation_reference" content="citation_title=Practice into policy: The needs of elderly prisoners in England and Wales;,citation_author=Adrian J. Hayes;,citation_author=Jenny J. Shaw;,citation_publication_date=2011;,citation_cover_date=2011;,citation_year=2011;,citation_issue=194;,citation_journal_title=Prison Service Journal;">
-<meta name="citation_reference" content="citation_title=Re-examining the problems of long-term imprisonment;,citation_author=Susie Hulley;,citation_author=Ben Crewe;,citation_author=Serena Wright;,citation_publication_date=2016;,citation_cover_date=2016;,citation_year=2016;,citation_issue=4;,citation_volume=56;,citation_journal_title=The British Journal of Criminology;">
-<meta name="citation_reference" content="citation_title=Lifers: Seeking redemption in prison;,citation_author=John Irwin;,citation_publication_date=2009;,citation_cover_date=2009;,citation_year=2009;">
-<meta name="citation_reference" content="citation_title=Loss, liminality, and the life sentence: Managing identity through a disrupted life course;,citation_author=Yvonne Jewkes;,citation_editor=Alison Liebling;,citation_editor=Shadd Maruna;,citation_publication_date=2005;,citation_cover_date=2005;,citation_year=2005;,citation_inbook_title=The effects of imprisonment;">
-<meta name="citation_reference" content="citation_title=Positive growth and redemption in prison: Finding light behind bars and beyond;,citation_author=Lila Kazemian;,citation_publication_date=2019;,citation_cover_date=2019;,citation_year=2019;">
-<meta name="citation_reference" content="citation_title=Ethical life: Its natural and social histories;,citation_author=Webb Keane;,citation_publication_date=2016;,citation_cover_date=2016;,citation_year=2016;">
-<meta name="citation_reference" content="citation_title=Inmate-on-inmate victimization among older male prisoners;,citation_author=John J. Kerbs;,citation_author=Jennifer M. Jolley;,citation_publication_date=2007;,citation_cover_date=2007;,citation_year=2007;,citation_issue=2;,citation_volume=53;,citation_journal_title=Crime &amp;amp;amp; Delinquency;">
-<meta name="citation_reference" content="citation_title=The gray pains of imprisonment: Examining the perceptions of confinement among a sample of sexagenarians and septuagenarians;,citation_author=Margaret E. Leigey;,citation_author=Ronald H. Aday;,citation_publication_date=2022;,citation_cover_date=2022;,citation_year=2022;,citation_journal_title=International Journal of Offender Therapy and Comparative Criminology;">
-<meta name="citation_reference" content="citation_title=Doing harder time? The experiences of an ageing male prison population in England and Wales;,citation_author=Natalie Mann;,citation_publication_date=2011;,citation_cover_date=2011;,citation_year=2011;">
-<meta name="citation_reference" content="citation_title=Violent offenders, moral selves: Constructing identities and accounts in the research interview;,citation_author=Lois Presser;,citation_publication_date=2004;,citation_cover_date=2004;,citation_year=2004;,citation_issue=1;,citation_volume=51;,citation_journal_title=Social Problems;">
-<meta name="citation_reference" content="citation_title=Adaptation, the meaning of imprisonment and outcomes after release - the impact of the prison regime;,citation_author=Marguerite Schinkel;,citation_publication_date=2015;,citation_cover_date=2015;,citation_year=2015;,citation_issue=219;,citation_journal_title=Prison Service Journal;">
-<meta name="citation_reference" content="citation_title=Risk perception and affect;,citation_author=Paul Slovic;,citation_author=Ellen Peters;,citation_publication_date=2006;,citation_cover_date=2006;,citation_year=2006;,citation_issue=6;,citation_volume=15;,citation_journal_title=Current Directions in Psychological Science;">
-<meta name="citation_reference" content="citation_title=Palliative care in UK prisons: Practical and emotional challenges for staff and fellow prisoners;,citation_author=Mary Turner;,citation_author=Marian Peacock;,citation_publication_date=2017;,citation_cover_date=2017;,citation_year=2017;,citation_issue=1;,citation_volume=23;,citation_journal_title=Journal of Correctional Health Care;">
-<meta name="citation_reference" content="citation_title=Suppression, denial, sublimation: Defending against the initial pains of very long life sentences;,citation_author=Serena Wright;,citation_author=Ben Crewe;,citation_author=Susie Hulley;,citation_publication_date=2017;,citation_cover_date=2017;,citation_year=2017;,citation_issue=2;,citation_volume=21;,citation_journal_title=Theoretical Criminology;">
-<meta name="citation_reference" content="citation_title=Culpable, adj. And n.;,citation_abstract=The OED is the definitive record of the English language, featuring 600,000 words, 3 million quotations, and over 1,000 years of English.;,citation_author=OED;,citation_publication_date=1989;,citation_cover_date=1989;,citation_year=1989;">
+<meta name="citation_publisher" content="HM Prison &amp; Probation Service">
+<meta name="citation_reference" content="citation_title=Older prisoners’ experiences of death, dying and grief behind bars; citation_author=Ronald H. Aday; citation_author=Azrini Wahidin; citation_publication_date=2016; citation_cover_date=2016; citation_year=2016; citation_issue=3; citation_volume=55; citation_firstpage=312; citation_lastpage=327; citation_journal_title=The Howard Journal of Crime and Justice;">
+<meta name="citation_reference" content="citation_title=A sense of purpose: Older prisoners’ experiences of successful ageing behind bars; citation_author=Hila Avieli; citation_publication_date=2021; citation_cover_date=2021; citation_year=2021; citation_journal_title=European Journal of Criminology;">
+<meta name="citation_reference" content="citation_title=Older men in prison: Survival, coping and identity; citation_author=Elaine Crawley; citation_author=Richard Sparks; citation_editor=Alison Liebling; citation_editor=Shadd Maruna; citation_publication_date=2005; citation_cover_date=2005; citation_year=2005; citation_inbook_title=The effects of imprisonment;">
+<meta name="citation_reference" content="citation_title=Is there life after imprisonment? How elderly men talk about imprisonment and release; citation_author=Elaine Crawley; citation_author=Richard Sparks; citation_publication_date=2006; citation_cover_date=2006; citation_year=2006; citation_issue=1; citation_volume=6; citation_firstpage=63; citation_lastpage=82; citation_journal_title=Criminology &amp; Criminal Justice;">
+<meta name="citation_reference" content="citation_title=The prisoner society: Power, adaptation and social life in an English prison; citation_author=Ben Crewe; citation_publication_date=2009; citation_cover_date=2009; citation_year=2009;">
+<meta name="citation_reference" content="citation_title=Depth, weight, tightness: Revisiting the pains of imprisonment; citation_author=Ben Crewe; citation_publication_date=2011; citation_cover_date=2011; citation_year=2011; citation_issue=5; citation_volume=13; citation_firstpage=509; citation_lastpage=529; citation_journal_title=Punishment &amp; Society;">
+<meta name="citation_reference" content="citation_title=Swimming with the tide: Adapting to long-term imprisonment; citation_author=Ben Crewe; citation_author=Susie Hulley; citation_author=Serena Wright; citation_publication_date=2017; citation_cover_date=2017; citation_year=2017; citation_issue=3; citation_volume=34; citation_firstpage=517; citation_lastpage=541; citation_journal_title=Justice Quarterly;">
+<meta name="citation_reference" content="citation_title=Life imprisonment from young adulthood: Adaptation, identity, time; citation_author=Ben Crewe; citation_author=Susie Hulley; citation_author=Serena Wright; citation_publication_date=2020; citation_cover_date=2020; citation_year=2020;">
+<meta name="citation_reference" content="citation_title=The health and social needs of older male prisoners; citation_author=Adrian J. Hayes; citation_author=Adarsh Burns; citation_author=Philip Turnbull; citation_author=Jenny J. Shaw; citation_publication_date=2012; citation_cover_date=2012; citation_year=2012; citation_issue=11; citation_volume=27; citation_firstpage=1155; citation_lastpage=1162; citation_journal_title=International Journal of Geriatric Psychiatry;">
+<meta name="citation_reference" content="citation_title=Practice into policy: The needs of elderly prisoners in England and Wales; citation_author=Adrian J. Hayes; citation_author=Jenny J. Shaw; citation_publication_date=2011; citation_cover_date=2011; citation_year=2011; citation_issue=194; citation_firstpage=55; citation_lastpage=63; citation_journal_title=Prison Service Journal;">
+<meta name="citation_reference" content="citation_title=Re-examining the problems of long-term imprisonment; citation_author=Susie Hulley; citation_author=Ben Crewe; citation_author=Serena Wright; citation_publication_date=2016; citation_cover_date=2016; citation_year=2016; citation_issue=4; citation_volume=56; citation_firstpage=769; citation_lastpage=792; citation_journal_title=The British Journal of Criminology;">
+<meta name="citation_reference" content="citation_title=Lifers: Seeking redemption in prison; citation_author=John Irwin; citation_publication_date=2009; citation_cover_date=2009; citation_year=2009;">
+<meta name="citation_reference" content="citation_title=Loss, liminality, and the life sentence: Managing identity through a disrupted life course; citation_author=Yvonne Jewkes; citation_editor=Alison Liebling; citation_editor=Shadd Maruna; citation_publication_date=2005; citation_cover_date=2005; citation_year=2005; citation_inbook_title=The effects of imprisonment;">
+<meta name="citation_reference" content="citation_title=Positive growth and redemption in prison: Finding light behind bars and beyond; citation_author=Lila Kazemian; citation_publication_date=2019; citation_cover_date=2019; citation_year=2019;">
+<meta name="citation_reference" content="citation_title=Ethical life: Its natural and social histories; citation_author=Webb Keane; citation_publication_date=2016; citation_cover_date=2016; citation_year=2016;">
+<meta name="citation_reference" content="citation_title=Inmate-on-inmate victimization among older male prisoners; citation_author=John J. Kerbs; citation_author=Jennifer M. Jolley; citation_publication_date=2007; citation_cover_date=2007; citation_year=2007; citation_issue=2; citation_volume=53; citation_firstpage=187; citation_lastpage=218; citation_journal_title=Crime &amp; Delinquency;">
+<meta name="citation_reference" content="citation_title=The gray pains of imprisonment: Examining the perceptions of confinement among a sample of sexagenarians and septuagenarians; citation_author=Margaret E. Leigey; citation_author=Ronald H. Aday; citation_publication_date=2022; citation_cover_date=2022; citation_year=2022; citation_journal_title=International Journal of Offender Therapy and Comparative Criminology;">
+<meta name="citation_reference" content="citation_title=Doing harder time? The experiences of an ageing male prison population in England and Wales; citation_author=Natalie Mann; citation_publication_date=2011; citation_cover_date=2011; citation_year=2011;">
+<meta name="citation_reference" content="citation_title=Violent offenders, moral selves: Constructing identities and accounts in the research interview; citation_author=Lois Presser; citation_publication_date=2004; citation_cover_date=2004; citation_year=2004; citation_issue=1; citation_volume=51; citation_firstpage=82; citation_lastpage=101; citation_journal_title=Social Problems;">
+<meta name="citation_reference" content="citation_title=Adaptation, the meaning of imprisonment and outcomes after release - the impact of the prison regime; citation_author=Marguerite Schinkel; citation_publication_date=2015; citation_cover_date=2015; citation_year=2015; citation_issue=219; citation_firstpage=24; citation_lastpage=29; citation_journal_title=Prison Service Journal;">
+<meta name="citation_reference" content="citation_title=Risk perception and affect; citation_author=Paul Slovic; citation_author=Ellen Peters; citation_publication_date=2006; citation_cover_date=2006; citation_year=2006; citation_issue=6; citation_volume=15; citation_firstpage=322; citation_lastpage=325; citation_journal_title=Current Directions in Psychological Science;">
+<meta name="citation_reference" content="citation_title=Palliative care in UK prisons: Practical and emotional challenges for staff and fellow prisoners; citation_author=Mary Turner; citation_author=Marian Peacock; citation_publication_date=2017; citation_cover_date=2017; citation_year=2017; citation_issue=1; citation_volume=23; citation_firstpage=56; citation_lastpage=65; citation_journal_title=Journal of Correctional Health Care;">
+<meta name="citation_reference" content="citation_title=Suppression, denial, sublimation: Defending against the initial pains of very long life sentences; citation_author=Serena Wright; citation_author=Ben Crewe; citation_author=Susie Hulley; citation_publication_date=2017; citation_cover_date=2017; citation_year=2017; citation_issue=2; citation_volume=21; citation_firstpage=225; citation_lastpage=246; citation_journal_title=Theoretical Criminology;">
+<meta name="citation_reference" content="citation_title=Culpable, adj. And n.; citation_abstract=The OED is the definitive record of the English language, featuring 600,000 words, 3 million quotations, and over 1,000 years of English.; citation_author=OED; citation_publication_date=1989; citation_cover_date=1989; citation_year=1989;">
 </head>
 
-<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -200,6 +205,7 @@ cookieconsent.run({
       for (let i=0; i < toggles.length; i++) {
         const toggle = toggles[i];
         if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
           if (alternate) {
             toggle.classList.add("alternate");
           } else {
@@ -229,13 +235,19 @@ cookieconsent.run({
       manageTransitions('#quarto-margin-sidebar .nav-link', true);
       // Switch the toggles
       setColorSchemeToggle(alternate)
-      // Hack to workaround the fact that safari doesn't
-      // properly recolor the scrollbar when toggling (#1455)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
       if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
         manageTransitions("body", false);
-        window.scrollTo(0, 1);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
         setTimeout(() => {
-          window.scrollTo(0, 0);
+          window.scrollTo(0, scrollY);
           manageTransitions("body", true);
         }, 40);
       }
@@ -329,6 +341,7 @@ cookieconsent.run({
       // Read the current dark / light value
       let toAlternate = !hasAlternateSentinel();
       toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
       setStyleSentinel(toAlternate);
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
@@ -343,15 +356,18 @@ cookieconsent.run({
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../_brand/favicon.svg" alt="BJ" class="navbar-logo light-content">
+    <img src="../_brand/favicon.svg" alt="BJ" class="navbar-logo dark-content">
+    </a>
     <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">Ben Jarman</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -390,8 +406,9 @@ cookieconsent.run({
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -414,10 +431,10 @@ cookieconsent.run({
     
   <div class="quarto-title-meta-author">
     <div class="quarto-title-meta-heading">Author</div>
-    <div class="quarto-title-meta-heading">Affiliation</div>
+    <div class="quarto-title-meta-heading">Affiliations</div>
     
       <div class="quarto-title-meta-contents">
-      <p class="author"><a href="https://benjarman.uk">Ben Jarman</a> <a href="mailto:ben@benjarman.uk" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> <a href="https://orcid.org/0000-0003-3527-5437" class="quarto-title-author-orcid"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
+      <p class="author"><a href="https://benjarman.uk">Ben Jarman</a> <a href="mailto:ben@benjarman.uk" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> <a href="https://orcid.org/0000-0003-3527-5437" class="quarto-title-author-orcid" aria-label="ORCID profile for Ben Jarman"> <img alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
     </div>
     <div class="quarto-title-meta-contents">
           <p class="affiliation">
@@ -467,7 +484,7 @@ cookieconsent.run({
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
@@ -484,7 +501,7 @@ cookieconsent.run({
 <div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="jarmanLifeImprisonmentMature2022.pdf"><i class="bi bi-file-pdf"></i>Typst</a></li></ul></div></nav>
     </div>
 <!-- main -->
-<main class="content quarto-banner-title-block" id="quarto-document-content">
+<main class="content quarto-banner-title-block" id="quarto-document-content" tabindex="-1">
 
 
 
@@ -768,7 +785,7 @@ Wright, S., Crewe, B., &amp; Hulley, S. (2017). Suppression, denial, sublimation
 <li id="fn11"><p>Compare this account with those referenced in <span class="citation" data-cites="creweLifeImprisonmentYoung2020">Crewe <em>et al.</em> (<a href="#ref-creweLifeImprisonmentYoung2020" role="doc-biblioref">2020</a>)</span>.<a href="#fnref11" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 <li id="fn12"><p>‘Tightness’ refers to the painfulness of knowing one’s actions are under a consequential form of scrutiny, through processes of psychological assessment perceived as distant, misrecognising, and often unaccountable. See <span class="citation" data-cites="creweDepthWeightTightness2011">Crewe (<a href="#ref-creweDepthWeightTightness2011" role="doc-biblioref">2011</a>)</span>.<a href="#fnref12" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 </ol>
-</section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/deed.en_gb">CC BY 4.0</a></div></div></section><section class="quarto-appendix-contents" id="quarto-copyright"><h2 class="anchored quarto-appendix-heading">Copyright</h2><div class="quarto-appendix-contents"><div>© Ben Jarman, 2022</div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@article{jarmanLifeImprisonmentMature2022,
+</section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/deed.en_gb">CC BY 4.0</a></div></div></section><section class="quarto-appendix-contents" id="quarto-copyright"><h2 class="anchored quarto-appendix-heading">Copyright</h2><div class="quarto-appendix-contents"><div>© Ben Jarman, 2022</div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@article{jarmanLifeImprisonmentMature2022,
   author = {Jarman, Ben},
   publisher = {HM Prison \&amp; Probation Service},
   title = {Life Imprisonment in Mature Adulthood: Adaptation, Risk, and
@@ -794,24 +811,59 @@ Wright, S., Crewe, B., &amp; Hulley, S. (2017). Suppression, denial, sublimation
     nuance to recent work in prison sociology of adaptation to very long
     sentences.}
 }
-</code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-jarmanLifeImprisonmentMature2022" class="csl-entry quarto-appendix-citeas" role="listitem">
+</code></pre><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-jarmanLifeImprisonmentMature2022" class="csl-entry quarto-appendix-citeas" role="listitem">
 Jarman, B. (2022). <a href="https://doi.org/10.17863/CAM.87314">Life
 imprisonment in mature adulthood: adaptation, risk, and reform later in
-the life course </a>. <em>Prison Service Journal</em>, (261), 33–38.
+the life course</a>. <em>Prison Service Journal</em>, (261), 33–38.
 </div></div></section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
     if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-      const a = window.document.createElement('a');
-      a.classList.add('top-right');
-      a.classList.add('quarto-color-scheme-toggle');
-      a.href = "";
-      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
       const i = window.document.createElement("i");
       i.classList.add('bi');
-      a.appendChild(i);
-      window.document.body.appendChild(a);
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
@@ -890,7 +942,8 @@ the life course </a>. <em>Prison Service Journal</em>, (261), 33–38.
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -899,8 +952,69 @@ the life course </a>. <em>Prison Service Journal</em>, (261), 33–38.
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -914,6 +1028,7 @@ the life course </a>. <em>Prison Service Journal</em>, (261), 33–38.
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1076,44 +1191,54 @@ the life course </a>. <em>Prison Service Journal</em>, (261), 33–38.
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1211,6 +1336,9 @@ the life course </a>. <em>Prison Service Journal</em>, (261), 33–38.
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">

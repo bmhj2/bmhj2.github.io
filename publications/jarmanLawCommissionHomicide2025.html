@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -16,10 +16,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -57,23 +60,24 @@ div.csl-indent {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../logo.png" rel="icon" type="image/png">
+<link href="../_brand/favicon.png" rel="icon" type="image/png">
 <script src="../site_libs/cookie-consent/cookie-consent.js"></script>
 <link href="../site_libs/cookie-consent/cookie-consent.css" rel="stylesheet">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-5a8ea6506bd74de719dafad1d662b7b4.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-31f71cfee8fb6cb433a9ce015cec3520.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-5a8ea6506bd74de719dafad1d662b7b4.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6b423f165eeea3787de40cb4f8e821c3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-fd696e037b083c4ef7f91900b63d0ef0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6b423f165eeea3787de40cb4f8e821c3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-87185400eb66b24265d77df13de72fee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-2a08879757db88b8c7eb4df967c17029.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-87185400eb66b24265d77df13de72fee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": true,
@@ -130,11 +134,13 @@ cookieconsent.run({
 <link rel="stylesheet" href="../styles.css">
 <meta property="og:title" content="Submission to the Law Commission’s call for evidence – Ben Jarman">
 <meta property="og:description" content="Empirical research with 66 life-sentenced prisoners reveals how current homicide law systematically obstructs the accountability it claims to foster, with implications for the sentencing framework for murder, joint enterprise doctrine, and partial defences.">
-<meta property="og:image" content="https://benjarman.uk/publications/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg==">
+<meta property="og:image" content="https://benjarman.uk/profile.jpg">
 <meta property="og:site_name" content="Ben Jarman">
 <meta property="og:locale" content="en_GB">
-<meta name="citation_title" content="Submission to the law commission&amp;amp;#039;s call for evidence: Law of homicide review">
-<meta name="citation_abstract" content="This submission to the Law Commission&amp;amp;amp;#039;s review of the law of homicide draws on qualitative research with 66 men serving mandatory life sentences for murder across different sentence stages. Around four-fifths initially pleaded not guilty; only one-quarter denied guilt when interviewed years later—a shift revealing that capacity for accountability develops over time. The evidence identifies three structural problems with how current law treats accountability: Schedule 21&amp;#039;s mechanistic severity creates conditions hostile to moral reflection; joint enterprise's attribution of equal culpability prevents secondary parties from engaging with their actual wrongdoing; and current partial defences recognise some vulnerability patterns while missing others. In each case, the law assumes at sentencing that nothing will change, contains no mechanism to respond when it does, and creates conditions impeding the moral work supposedly justifying punishment. The submission argues for 'second look' provisions and proposes reforms to joint enterprise doctrine and partial defences.">
+<meta property="og:image:height" content="1438">
+<meta property="og:image:width" content="1438">
+<meta name="citation_title" content="Submission to the law commission’s call for evidence: Law of homicide review">
+<meta name="citation_abstract" content="This submission to the Law Commission&amp;amp;#039;s review of the law of homicide draws on qualitative research with 66 men serving mandatory life sentences for murder across different sentence stages. Around four-fifths initially pleaded not guilty; only one-quarter denied guilt when interviewed years later—a shift revealing that capacity for accountability develops over time. The evidence identifies three structural problems with how current law treats accountability: Schedule 21's mechanistic severity creates conditions hostile to moral reflection; joint enterprise's attribution of equal culpability prevents secondary parties from engaging with their actual wrongdoing; and current partial defences recognise some vulnerability patterns while missing others. In each case, the law assumes at sentencing that nothing will change, contains no mechanism to respond when it does, and creates conditions impeding the moral work supposedly justifying punishment. The submission argues for 'second look' provisions and proposes reforms to joint enterprise doctrine and partial defences.">
 <meta name="citation_keywords" content="life imprisonment,mandatory life sentences,homicide law,schedule 21,joint enterprise,secondary liability,partial defences,accountability,communicative punishment,sentence review,domestic abuse defences,developmental trauma">
 <meta name="citation_author" content="Ben Jarman">
 <meta name="citation_publication_date" content="22025-11-04">
@@ -143,9 +149,61 @@ cookieconsent.run({
 <meta name="citation_online_date" content="2025-11-04">
 <meta name="citation_fulltext_html_url" content="https://benjarman.uk/publications/jarmanLawCommissionHomicide2025.html">
 <meta name="citation_language" content="en">
+<meta name="citation_reference" content="citation_title=3. How Long do British Murderers Sentenced to “Life Imprisonment” Actually Serve?; citation_author=Anonymous; citation_publication_date=1973-06-01; citation_cover_date=1973-06-01; citation_year=1973; citation_fulltext_html_url=https://doi.org/10.1177/0306624X7301700226; citation_issue=2; citation_doi=10.1177/0306624x7301700226; citation_issn=0306-624X; citation_volume=17; citation_language=English; citation_firstpage=213; citation_lastpage=215; citation_journal_title=International Journal of Offender Therapy and Comparative Criminology; citation_journal_abbrev=Int J Offender Ther Comp Criminol;">
+<meta name="citation_reference" content="citation_title=Penal Censure, Repentance and Desistance; citation_author=Anthony E. Bottoms; citation_editor=Antje Bois-Pedain; citation_editor=Anthony E. Bottoms; citation_publication_date=2019; citation_cover_date=2019; citation_year=2019; citation_isbn=978-1-5099-1978-9; citation_language=eng; citation_firstpage=33; citation_inbook_title=Penal censure: engagements within and beyond desert theory; citation_series_title=Studies in penal theory and penal ethics ; volume 7;">
+<meta name="citation_reference" content="citation_title=The offender’s part in the dialogue; citation_author=Kimberley Brownlee; citation_editor=Rowan Cruft; citation_editor=Matthew H. Kramer; citation_editor=Mark R. Reiff; citation_publication_date=2011-07-14; citation_cover_date=2011-07-14; citation_year=2011; citation_isbn=978-0-19-959281-4; citation_language=en; citation_firstpage=54; citation_lastpage=67; citation_inbook_title=Crime, Punishment, and Responsibility: The Jurisprudence of Antony Duff;">
+<meta name="citation_reference" content="citation_title=Life imprisonment from young adulthood: adaptation, identity, time; citation_author=Ben Crewe; citation_author=Susie Hulley; citation_author=Serena Wright; citation_publication_date=2020; citation_cover_date=2020; citation_year=2020; citation_isbn=978-1-137-56601-0; citation_language=English;">
+<meta name="citation_reference" content="citation_title=‘Sedative Coping’, Contextual Maturity and Institutionalization Among Prisoners Serving Life Sentences in England and Wales; citation_abstract=Based on a longitudinal study of life-sentenced prisoners in England and Wales, this article seeks to make sense of what it characterizes as ‘sedative coping’. In doing so, it brings together analytic conclusions from the existing research literature that appear highly inconsistent, but which indicate the centrality of emotion in the experience of serving a long prison sentence. Specifically, it highlights the forms of emotion management and suppression involved in coping with the trauma of such circumstances, and the post-release impact of sustained forms of emotional self-preservation. This focus helps us better understand the connection between ‘mature coping’ in custody and the post-release difficulties that life-sentenced prisoners often describe.; citation_author=Ben Crewe; citation_publication_date=2024-01-23; citation_cover_date=2024-01-23; citation_year=2024; citation_fulltext_html_url=https://doi.org/10.1093/bjc/azae001; citation_issue=5; citation_doi=10.1093/bjc/azae001; citation_issn=0007-0955; citation_volume=64; citation_language=en; citation_firstpage=1080; citation_lastpage=1097; citation_journal_title=The British Journal of Criminology; citation_journal_abbrev=Br. J. Criminol.;">
+<meta name="citation_reference" content="citation_title=Swimming with the Tide: Adapting to Long-Term Imprisonment; citation_abstract=Given the increasing number of prisoners serving life sentences in England and Wales, and the increasing average length of these sentences, it is surprising that so little attention has been paid to the experiences and effects of such sanctions. This article describes how prisoners serving very long sentences from an early age adapt over time to their circumstances. In particular, it focuses on the transition between the early and subsequent stages of such sentences, specifically, the ways that these prisoners adapt to the sentence, manage time, come to terms with their offense, shift their conception of control, make their sentence constructive, and find wider meaning in and from their predicament. Our argument is that most prisoners demonstrate a shift from a form of agency that is reactive to one that is productive, as they learn to “swim with”, rather than against, the tide of their situation.; citation_author=Ben Crewe; citation_author=Susie Hulley; citation_author=Serena Wright; citation_publication_date=2017-04-16; citation_cover_date=2017-04-16; citation_year=2017; citation_fulltext_html_url=https://doi.org/10.1080/07418825.2016.1190394; citation_issue=3; citation_doi=10.1080/07418825.2016.1190394; citation_issn=0741-8825; citation_volume=34; citation_firstpage=517; citation_lastpage=541; citation_journal_title=Justice Quarterly;">
+<meta name="citation_reference" content="citation_title=Punishment, communication, and community; citation_abstract=The question “What can justify criminal punishment ?” becomes especially insistent at times, like our own, of penal crisis, when serious doubts are raised not only about the justice or efficacy of particular modes of punishment, but about the very legitimacy of the whole penal system. Recent theorizing about punishment offers a variety of answers to that question-answers that try to make plausible sense of the idea that punishment is justified as being deserved for past crimes; answers that try to identify some beneficial consequences in terms of which punishment might be justified; as well as abolitionist answers telling us that we should seek to abolish, rather than to justify, criminal punishment. This book begins with a critical survey of recent trends in penal theory, but goes on to develop an original account (based on Duff’s earlier Trials and Punishments) of criminal punishment as a mode of moral communication, aimed at inducing repentance, reform, and reconciliation through reparation-an account that undercuts the traditional controversies between consequentialist and retributivist penal theories, and that shows how abolitionist concerns can properly be met by a system of communicative punishments. In developing this account, Duff articulates the “liberal communitarian” conception of political society (and of the role of the criminal law) on which it depends; he discusses the meaning and role of different modes of punishment, showing how they can constitute appropriate modes of moral communication between political community and its citizens; and he identifies the essential preconditions for the justice of punishment as thus conceived-preconditions whose non-satisfaction makes our own system of criminal punishment morally problematic. Punishment, Communication, and Community offers no easy answers, but provides a rich and ambitious ideal of what criminal punishment could be-an ideal of what criminal punishment cold be-and ideal that challenges existing penal theories as well as our existing penal theories as well as our existing penal practices.; citation_author=Antony Duff; citation_publication_date=2001; citation_cover_date=2001; citation_year=2001; citation_doi=10.1093/oso/9780195104295.001.0001; citation_isbn=978-0-19-802643-3 978-0-19-510429-5 978-0-19-516666-8; citation_language=en;">
+<meta name="citation_reference" content="citation_title=Retrieving Retributivism; citation_abstract=This chapter offers new perspectives on his position that punishment communicates the censure that the offender deserves for his crime, focusing on the challenge of explaining why penal “hard treatment” should be the appropriate means of communication. The chapter meets that challenge by showing that appropriate kinds of penal hard treatment can serve as a vehicle for a two-way communication between offender and political community—the communication of formal censure from community to offender, and of formally apologetic recognition from offender to community—which is motivated by the offender’s wrongdoing as ascertained during a fair trial, which Duff emphasizes as critical to the retributivist project. This chapter goes beyond the author’s last book in developing the “apology” dimension and saying more about the relationship between retributive and restorative justice, bringing together ideas from some of the work that he has published since then (most in relatively obscure publications).; citation_author=Antony Duff; citation_editor=Mark D. White; citation_publication_date=2011; citation_cover_date=2011; citation_year=2011; citation_fulltext_html_url=https://oxford.universitypressscholarship.com/10.1093/acprof:oso/9780199752232.001.0001/acprof-9780199752232-chapter-001; citation_doi=10.1093/acprof:oso/9780199752232.003.0002; citation_isbn=978-0-19-975223-2; citation_language=eng; citation_inbook_title=Retributivism: essays on theory and policy;">
+<meta name="citation_reference" content="citation_title=Correcting harms versus righting wrongs: the goal of retribution; citation_author=Jean Hampton; citation_publication_date=1991; citation_cover_date=1991; citation_year=1991; citation_fulltext_html_url=https://heinonline.org/HOL/P?h=hein.journals/uclalr39&amp;i=1673; citation_issue=6; citation_volume=39; citation_language=en; citation_firstpage=1659; citation_lastpage=1702; citation_journal_title=UCLA Law Review; citation_journal_abbrev=UCLA Law Rev.;">
+<meta name="citation_reference" content="citation_title=Inside or outside? Expanding the narratives about life-sentenced prisoners; citation_abstract=The number of life-sentenced prisoners in the United States is growing, an increase that deserves ongoing critical consideration. Such consideration is heightened by the fact that many lifers undergo significant personal transformations during their incarceration. This paper uses interviews with 21 life-sentenced prisoners in the state of Washington to document the degree of such transformations. These transformations create compelling questions for theoretical strains in the sociology of punishment that draw upon the seminal work of Durkheim. Further, those transformations deserve greater consideration as the politics and practices of incarceration continue to unfold in the United States.; citation_author=Steve Herbert; citation_publication_date=2018-12-01; citation_cover_date=2018-12-01; citation_year=2018; citation_fulltext_html_url=https://doi.org/10.1177/1462474517737048; citation_issue=5; citation_doi=10.1177/1462474517737048; citation_issn=1462-4745; citation_volume=20; citation_language=en; citation_firstpage=628; citation_lastpage=645; citation_journal_title=Punishment &amp; Society; citation_journal_abbrev=Punishment &amp; Society;">
+<meta name="citation_reference" content="citation_title=Probation services - models and principles | The risk-need-responsivity model; citation_abstract=Inspecting probation and youth justice services.; citation_author=HM Inspectorate of Probation; citation_publication_date=2020-12-18; citation_cover_date=2020-12-18; citation_year=2020; citation_fulltext_html_url=https://hmiprobation.justiceinspectorates.gov.uk/our-research/evidence-base-probation-service/models-and-principles/the-risk-need-responsivity-model/; citation_language=en;">
+<meta name="citation_reference" content="citation_title=Making Sense of ‘Joint Enterprise’ for Murder: Legal Legitimacy or Instrumental Acquiescence?; citation_abstract=The legal doctrine of ‘joint enterprise’ has been heavily criticised for lacking legitimacy, primarily linked to distributive (in)justice. This paper draws on the narratives of ‘joint enterprise prisoners’ serving long life sentences for murder, to address such concerns and extend the discussion to questions of ‘legal legitimacy’. Prisoners who were early in their sentences explicitly rejected the legal legitimacy of joint enterprise, while those at a later stage reported ‘accepting’ their conviction and demonstrated ‘consent’ by engaging with their sentence. We argue that, rather than representing normative acceptance of the legal legitimacy of joint enterprise over time, this acceptance is a form of instrumental acquiescence associated with ‘dull compulsion’ (Carrabine 2004:180), ‘coping acceptance’ (Schinkel 2014:72) and personal meaning making.; citation_author=Susie Hulley; citation_author=Ben Crewe; citation_author=Serena Wright; citation_publication_date=2019-05-24; citation_cover_date=2019-05-24; citation_year=2019; citation_fulltext_html_url=http://academic.oup.com/bjc/article/59/6/1328/5498428; citation_issue=6; citation_doi=10.1093/bjc/azz034; citation_issn=1464-3529; citation_volume=59; citation_language=en; citation_firstpage=1328; citation_lastpage=1346; citation_journal_title=The British Journal of Criminology; citation_journal_abbrev=Br J Criminol; citation_publisher=Oxford Academic;">
+<meta name="citation_reference" content="citation_title=Re-examining the Problems of Long-term Imprisonment; citation_abstract=Drawing on an amended version of a survey employed in three previous studies, this article reports the problems experienced by 294 male prisoners serving very long life sentences received when aged 25 or under. The broad findings are consistent with previous work, including few differences being found between the problems experienced as most and least severe by prisoners at different sentence stages. By grouping the problems into conceptual dimensions, and by drawing on interviews conducted with 126 male prisoners, we seek to provide a more nuanced analysis of this pattern. We argue that, while earlier scholars concluded that the effects of long-term confinement were not ‘cumulative’ and ‘deleterious’, adaptation to long-term imprisonment has a deep and profound impact on the prisoner, so that the process of coping leads to fundamental changes in the self, which go far beyond the attitudinal.; citation_author=Susie Hulley; citation_author=Ben Crewe; citation_author=Serena Wright; citation_publication_date=2016-07; citation_cover_date=2016-07; citation_year=2016; citation_fulltext_html_url=https://academic.oup.com/bjc/article-lookup/doi/10.1093/bjc/azv077; citation_issue=4; citation_doi=10.1093/bjc/azv077; citation_issn=0007-0955, 1464-3529; citation_volume=56; citation_language=en; citation_firstpage=769; citation_lastpage=792; citation_journal_title=The British Journal of Criminology;">
+<meta name="citation_reference" content="citation_title=The stains of imprisonment: moral communication and men convicted of sex offenses; citation_abstract=“Recent decades have seen a widespread effort to imprison more people for sexual violence. The Stains of Imprisonment offers an ethnographic account of one of the worlds that this push has created: an English prison for men convicted of sex offenses. This book examines the ways in which prisons are morally communicative institutions, instilling in prisoners particular ideas about the offenses they have committed-ideas that carry implications for prisoners’ moral character. Investigating the moral messages contained in the prosaic yet power-imbued processes that make up daily life in custody, Ievins finds that the prison she studied communicated a pervasive sense of disgust and shame, marking the men it held as permanently stained. Rather than promoting accountability, this message discouraged prisoners from engaging in serious moral reflection on the harms they had caused. Analyzing these effects, Ievins explores the role that imprisonment plays as a response to sexual harm, and the extent to which it takes us closer to and further from justice”–; citation_author=Alice Ievins; citation_publication_date=2023; citation_cover_date=2023; citation_year=2023; citation_isbn=978-0-520-38371-5; citation_language=en; citation_series_title=Gender and justice;">
+<meta name="citation_reference" content="citation_title=Making sense of sentencing: Doing justice to both victim and prisoner; citation_author=Independent Commission into the Experience of Victims and Long-Term Prisoners; citation_publication_date=2022-06-15; citation_cover_date=2022-06-15; citation_year=2022; citation_fulltext_html_url=https://prisonreformtrust.org.uk/independent-commission-calls-for-national-debate-on-sentencing-for-serious-crime/; citation_language=en-GB; citation_firstpage=92; citation_technical_report_institution=Independent Commission into the Experience of Victims and Long-Term Prisoners;">
+<meta name="citation_reference" content="citation_title=Independent sentencing review: history and trends in sentencing; citation_author=Independent Sentencing Review; citation_publication_date=2025-02-18; citation_cover_date=2025-02-18; citation_year=2025; citation_fulltext_html_url=https://assets.publishing.service.gov.uk/media/67c583a868a61757838d2196/independent-sentencing-review-part-1-report.pdf; citation_language=en; citation_firstpage=65; citation_technical_report_institution=Ministry of Justice;">
+<meta name="citation_reference" content="citation_title=Lifers: seeking redemption in prison; citation_abstract=Introduction – The lifers – Their crimes – Awakening – Atonement – California lifers’ legal predicaments – Epilogue.; citation_author=John Irwin; citation_publication_date=2009; citation_cover_date=2009; citation_year=2009; citation_isbn=978-0-415-80168-3; citation_language=eng; citation_series_title=Criminology and justice studies;">
+<meta name="citation_reference" content="citation_title=Life imprisonment in mature adulthood: adaptation, risk, and reform later in the life course; citation_abstract=Recent theorisations of adaptation to life imprisonment emphasise the role of moral and biographical reflection by people in prison. Using an analysis of a subsample from a larger study in England and Wales, composed of men serving life sentences imposed after their fortieth birthdays, this article suggests that they adapted themselves to the prison regime both more quickly and more pragmatically than their younger counterparts. It describes how their accounts of the index offence, which were often justificatory and sometimes victim-blaming, had often gone unchallenged because they were a low priority for intervention, and less motivated by working towards an (imagined) better future. These findings add nuance to recent work in prison sociology of adaptation to very long sentences.; citation_author=Ben Jarman; citation_publication_date=2022-08-01; citation_cover_date=2022-08-01; citation_year=2022; citation_fulltext_html_url=https://www.crimeandjustice.org.uk/sites/crimeandjustice.org.uk/files/PSJ%20261%2C%20Mature%20adulthood.pdf; citation_issue=261; citation_doi=10.17863/cam.87314; citation_issn=0300-3558; citation_language=en; citation_firstpage=33; citation_lastpage=38; citation_journal_title=HM Prison &amp; Probation Service and the Centre for Crime &amp; Justice Studies; citation_publisher=Apollo - University of Cambridge Repository;">
+<meta name="citation_reference" content="citation_title=Making Progress? What progression means for people serving the longest sentences; citation_author=Ben Jarman; citation_author=Claudia Vince; citation_publication_date=2022-10-03; citation_cover_date=2022-10-03; citation_year=2022; citation_fulltext_html_url=https://prisonreformtrust.org.uk/publication/making-progress/; citation_doi=10.17863/CAM.89107; citation_isbn=978-1-908504-61-6; citation_language=en-GB; citation_firstpage=76; citation_technical_report_institution=Prison Reform Trust; citation_series_title=Building Futures;">
+<meta name="citation_reference" content="citation_title=Moral messages, ethical responses: Punishment and self-governance among men serving life sentences for murder; citation_abstract=This PhD uses theoretical and conceptual resources from the anthropology of morality and ethics to explore moral communication in the contemporary life sentence, as seen through the ethical lives of men serving life sentences for murder. Empirically, it describes three things. First, moral communication about murder: what a conviction for this crime and the experience of imprisonment for life ‘said’ to prisoners about who they were and whom they ought to become. Second, moral communication within a life course: how people with different pre-prison experiences reacted to the rupture in identity imposed by the sanction. Third, moral communication through the language of risk: an unclear (though dominant) medium which imposed demands some lifers found a comfortable ‘fit’, but others did not. These descriptions draw on interview and documentary data relating to forty-eight individuals: thirty in a long-term category-B prison, and eighteen in a category-D or ‘open’ prison focused on resettlement. All serving mandatory life sentences for murder, they were otherwise a heterogeneous group: convicted in diverse circumstances, aged from their teens to their seventies, and sentenced between 1983 and 2017. Their minimum terms ranged in length from less than ten to thirty years, and they had served between 7% and 250% of these minimums. Both in their backgrounds and in their custodial experiences, then, they formed a broad and diverse sample, affording a wide range of perspectives on the theoretical and substantive questions addressed by the research. The PhD adds theoretical depth and empirical detail to a growing literature on experiences of long-term and life imprisonment. It also comments on some implications of this empirical material for how retributive penal theorists have understood the aims of punishment—in particular, whether long-term imprisonment succeeds in communicating to prisoners what is wrong (as opposed to merely harmful) about taking life. It argues, overall, that the mandatory life sentence as currently delivered is a morally incoherent sanction. On the one hand, it is too individualised to convey clear moral norms or to show meaningful solidarity with those harmed and wronged by murders. On the other, it is not individualised enough to communicate effectively with murderers about the ethical responses that their actions might warrant.; citation_author=Ben Jarman; citation_publication_date=2024-06-06; citation_cover_date=2024-06-06; citation_year=2024; citation_doi=10.17863/CAM.109063; citation_language=en-GB; citation_dissertation_institution=Apollo - University of Cambridge repository;">
+<meta name="citation_reference" content="citation_title=Only one way to swim? The offence and the life course in accounts of adaptation to life imprisonment; citation_abstract=Recent studies of long-term imprisonment describe a largely invariant pattern of prisoner adaptation. Using data from a qualitative study of men serving life sentences in England, I argue that adaptation may in fact vary more than these studies imply both because of the prisoner’s age when sentenced and because of the circumstances of particular offences. Participants’ engagement with the prison’s rehabilitative ‘offer’ depended on how the sentence affected their life course and what they understood to be the moral ramifications of the offence. These findings refine understanding of adaptation and suggest that a renewed focus on moral reflexivity may bear fruit in future prison research.; citation_author=Ben Jarman; citation_publication_date=2020-10-21; citation_cover_date=2020-10-21; citation_year=2020; citation_fulltext_html_url=https://www.repository.cam.ac.uk/handle/1810/304564; citation_issue=6; citation_doi=10.1093/bjc/azaa036; citation_issn=0007-0955; citation_volume=60; citation_language=en-GB; citation_firstpage=1460; citation_lastpage=1479; citation_journal_title=The British Journal of Criminology; citation_journal_abbrev=Br J Criminol; citation_publisher=Oxford Academic;">
+<meta name="citation_reference" content="citation_title=Suffering, retribution, and moral accountability in the contemporary life sentence; citation_author=Ben Jarman; citation_author=Ben Crewe; citation_language=en-GB;">
+<meta name="citation_reference" content="citation_title=Turning points or dead ends? Identity, desistance and the experience of imprisonment; citation_abstract=Desistance research has pushed criminologists to develop a nuanced conceptual account of criminal identity and human agency. However, these tools have mostly not been used to consider identity changes among long-sentenced prisoners, despite the growing preponderance of long-term imprisonment in England and Wales. As a result of this, desistance theory has not been used to evaluate the administration of indeterminate sentences, meaning that practitioners may be missing out on some of the insights that it can generate. This qualitative study begins to fill that gap, using a phenomenological analysis of eighteen in-depth semi-structured interviews with life- sentenced prisoners at a single prison in England, all of whom had been convicted of murder. It argues that most eventually attempt conscious projects of personal change during imprisonment; second, that many frame change in terms which are not consistent with the official discourses of risk reduction (which govern their progression through the sentence); and third, that how they themselves conceive and pursue personal change is affected by their position in the sentence and the life course, and also by the specific nature and circumstances of their index offences. The analysis classifies four different styles of agency found in the sample: ‘defensive’ and ‘fractured’ agents were unwilling or unable to accept responsibility for the offence, and were consequently in penal ‘dead ends’; while ‘corrective’ and ‘redemptive’ agents had encountered ‘turning points’, in that they accepted responsibility, albeit in different ways. The analysis describes each group’s characteristic ways of describing the offence and their part in it. It also describes their attitudes to prison social life in general, and to rehabilitative intervention in particular. The study as a whole suggests that much of the personal change which lifers themselves frame as significant happens outside rehabilitative interventions, and may be invisible to key prison staff. This raises important questions about whether prisons and prisoners think about rehabilitation in the same way, with consequences for the legitimacy of penal power.; citation_author=Ben Jarman; citation_publication_date=2018-04-18; citation_cover_date=2018-04-18; citation_year=2018; citation_fulltext_html_url=https://www.repository.cam.ac.uk/handle/1810/286064; citation_doi=10.17863/CAM.33383; citation_language=en-GB; citation_dissertation_institution=Apollo - University of Cambridge repository;">
+<meta name="citation_reference" content="citation_title=Prison Suicide and Prisoner Coping; citation_abstract=An exploration of prison suicide can offer a variety of significant insights. It can help in the development of suicide prevention policy, but may also help in the broader understanding of the nature of prisons. There is an ”additional strain” of imprisonment, and identifiable groups of prisoners are especially susceptible to it. There are discontinuities between the literature on adjustment to imprisonment and the literature on suicide in prison. Bringing together the separate literatures on coping, on suicide, and on the prison experience strenghtens our appreciation of the distress suffered in prison and some of the reasons for it. The figures show relatively high and increasing rates of prison suicides, particularly among sentenced, and notably, life-sentence prisoners. Our profile of the suicidial prisoner is incomplete and biased. Different types of prison suicide can be identified, and problems of coping with various aspects of imprisonment take on special significance for some of these groups. Apparently mundane (or routine) features of the prison world can make huge demands on limited coping resources.; citation_author=Alison Liebling; citation_publication_date=1999; citation_cover_date=1999; citation_year=1999; citation_fulltext_html_url=https://heinonline.org/HOL/P?h=hein.journals/cjrr26&amp;i=289; citation_doi=10.1086/449299; citation_issn=0192-3234; citation_volume=26; citation_language=eng; citation_firstpage=283; citation_lastpage=359; citation_journal_title=Crime and Justice: A Review of Research; citation_journal_abbrev=Crime. &amp; Just.;">
+<meta name="citation_reference" content="citation_title=Age-crime curve; citation_abstract=“Age-Crime Curve” published in “Encyclopedia of Criminology and Criminal Justice”; citation_author=Rolf Loeber; citation_author=David P. Farrington; citation_publication_date=2014; citation_cover_date=2014; citation_year=2014; citation_fulltext_html_url=https://link.springer.com/rwe/10.1007/978-1-4614-5690-2_474; citation_doi=10.1007/978-1-4614-5690-2_474; citation_isbn=978-1-4614-5690-2; citation_language=en; citation_firstpage=12; citation_lastpage=18; citation_inbook_title=Encyclopedia of Criminology and Criminal Justice;">
+<meta name="citation_reference" content="citation_title=Homicide: Sentencing | Question for Ministry of Justice UIN HL1419, tabled on 10 January 2024; citation_abstract=Information from UK Parliament on written questions &amp; answers, written statements and daily reports.; citation_author=Ministry of Justice; citation_publication_date=2024-01-25; citation_cover_date=2024-01-25; citation_year=2024; citation_fulltext_html_url=https://questions-statements.parliament.uk/written-questions/detail/2024-01-10/hl1419; citation_language=en; citation_journal_title=UK Parliament;">
+<meta name="citation_reference" content="citation_title=Public opinion and sentencing for murder: An empirical investigation of public knowledge and attitudes in England and Wales’; citation_author=Barry Mitchell; citation_author=Julian V. Roberts; citation_publication_date=2010; citation_cover_date=2010; citation_year=2010; citation_fulltext_html_url=https://www.nuffieldfoundation.org/sites/default/files/files/Public%20Opinion%20and%20Sentencing%20for%20Murder_Mitchell&amp;Robertsv_FINAL.pdf; citation_language=en; citation_journal_title=Report for the Nuffield Foundation.;">
+<meta name="citation_reference" content="citation_title=Have The England and Wales Guidelines Affected Sentencing Severity? An Empirical Analysis Using a Scale of Severity and Time-Series Analyses; citation_abstract=Abstract. Sentence severity has increased in England and Wales in recent years. The causes of the increase remain unclear. One possible explanation relates to; citation_author=Jose Pina-Sánchez; citation_author=John Paul Gosling; citation_author=Hye-In Chung; citation_author=Elizabeth Bourgeois; citation_author=Sara Geneletti; citation_author=Ian D. Marder; citation_publication_date=2019-06-06; citation_cover_date=2019-06-06; citation_year=2019; citation_fulltext_html_url=https://academic.oup.com/bjc/article/59/4/979/5366297; citation_issue=4; citation_doi=10.1093/bjc/azz005; citation_issn=0007-0955; citation_volume=59; citation_language=en; citation_firstpage=979; citation_lastpage=1001; citation_journal_title=The British Journal of Criminology; citation_journal_abbrev=Br J Criminol;">
+<meta name="citation_reference" content="citation_title=Measuring sentence inflation in England and Wales; citation_author=Jose Pina-Sánchez; citation_author=Julian V Roberts; citation_author=Jonathan Bild; citation_publication_date=2025-04-27; citation_cover_date=2025-04-27; citation_year=2025; citation_fulltext_html_url=https://www.sentencingacademy.org.uk/wp-content/uploads/2025/04/Measuring-Sentence-Inflation-in-England-and-Wales.pdf; citation_language=en-GB; citation_firstpage=7; citation_technical_report_institution=Sentencing Academy;">
+<meta name="citation_reference" content="citation_title=Bromley Briefings Prison Factfile Autumn 2018; citation_author=Prison Reform Trust; citation_publication_date=2018-12; citation_cover_date=2018-12; citation_year=2018; citation_fulltext_html_url=http://www.prisonreformtrust.org.uk/Portals/0/Documents/Bromley%20Briefings/Autumn%202018%20Factfile.pdf; citation_language=en; citation_technical_report_institution=Prison Reform Trust; citation_series_title=Bromley Briefings;">
+<meta name="citation_reference" content="citation_title=Long-term prisoners: the facts; citation_abstract=In the last twenty years, the prison population has changed hugely. Sentences for more serious crimes have become longer and far more people will now spend 10 or more years in prison. Meeting the challenges of this change will shape the prison landscape for the foreseeable future.; citation_author=Prison Reform Trust; citation_publication_date=2021-10-04; citation_cover_date=2021-10-04; citation_year=2021; citation_fulltext_html_url=http://www.prisonreformtrust.org.uk/Portals/0/Documents/Building%20Futures/Long-term%20prisoners_the%20facts_2021.pdf; citation_language=en-GB; citation_firstpage=12; citation_technical_report_institution=Prison Reform Trust; citation_series_title=Building Futures;">
+<meta name="citation_reference" content="citation_title=Public knowledge of sentencing practice and trends; citation_abstract=This report describes findings from a survey of the general public conducted in 2021. The research contributes to the well-established and still growing literature on public opinion and sentencing. Unlike most surveys, however, the primary focus here is upon what the public know about sentencing: the knowledge which underpins their attitudes. Specifically, public estimates of custody rates and average prison sentence lengths were compared to the latest sentencing statistics. In addition, several questions tested respondents’ knowledge of changes in the use of imprisonment over the period 1996-2021. Sentencing practices have become more severe in recent years, as reflected in increases in the use of imprisonment and in average custodial sentence lengths. One aim of the survey was to determine whether the public was aware of this trend.
+First, respondents were asked whether crime rates were higher, lower or about the same now, compared to 1996. Most respondents believed that crime rates are higher now than 25 years ago: 30% chose ‘a lot higher’, 32% ‘somewhat higher’. In fact, although rates have been stable over the past three years, they are still lower than in 1996.
+While the average prison sentence length has increased since 1996, most respondents were unaware of the increase in sentence lengths over this period. Over half (56%) endorsed the view that sentences are shorter now (19% ‘much shorter’; 37% ‘somewhat shorter’).
+Similarly, while the average minimum term for murder increased from around 12 to 20 years over the same period, only 2% of respondents chose the correct option. Over half the sample endorsed the view that the amount of time served by offenders convicted of murder was shorter today.
+In 2019, 96% of men aged 21 or over convicted of rape received terms of immediate imprisonment. The majority of the public under-estimated the custody rate for this offence, many by a considerable margin: 42% of the sample estimated the custody rate to be 25% or less. A significant minority of the public believe that at least three-quarters of adult men convicted of rape receive a sanction other than an immediate custodial sentence.
+Approximately 80% of men aged 21 or over convicted of domestic burglary were sentenced to immediate custody in 2019. The public also under-estimated the custody rate for this offence; three-quarters of the sample estimated the custody rate for burglary to be 50% or less.
+In addition to under-estimating custody rates, respondents also under-estimated the average prison sentence length for both offences. Although the average sentence for rape is currently over nine years, the average public estimate was 5.5 years. The average prison sentence for burglary is around 29 months; the average public estimate was 15 months.
+These findings are consistent with findings from previous surveys going back 40 years. For example, the 1996 British Crime Survey found that only approximately one-fifth of respondents provided a roughly accurate estimate of the custody rate for rape. Although the imprisonment rate for rape was around 95% at that time, over half the respondents estimated the rate to be under 60%. For residential burglary, 61% of offenders convicted of the crime were imprisoned at that time, but the vast majority of respondents (70%) estimated that the burglary imprisonment rate was less than 50%. Twenty-two per cent of respondents provided an ‘about right’ answer.
+The 2021 survey asked respondents whether they believed sentencing was too severe, too lenient or about right. Approximately two thirds (65%) of respondents endorsed the view that sentencing was too lenient. The percentage choosing this opinion rises to 76% if we exclude ‘don’t know’ responses – findings that differ very little from those in the 1996 British Crime Survey. Another YouGov survey in 2019 found that 70% of the sample endorsed the view that sentences were not harsh enough.
+The survey also asked if people thought that judges and magistrates were in touch with the public. More than half the sample, almost six in 10, believed that judges were out of touch with what the public think. Perceptions of magistrates were little different: approximately half of the respondents believed that magistrates were out of touch.
+A clear relationship emerged between attitudes to sentence severity and knowledge of key sentencing indicators. Respondents who believed that sentences were too lenient were significantly less accurate in their estimates of current sentencing practice. They were more likely to under-estimate the use of imprisonment. The trends documented in this report underscore the need for greater public education on sentencing. Reasonable people may well disagree about the appropriate sentencing response to crime. It is important, however, that views of sentencing rest upon an accurate understanding of current sentencing practices.; citation_author=Julian V. Roberts; citation_author=Jonathan Bild; citation_author=Jose Pina-Sánchez; citation_author=Mike Hough; citation_publication_date=2022-01-23; citation_cover_date=2022-01-23; citation_year=2022; citation_fulltext_html_url=https://sentencingacademy.org.uk/2022/01/public-knowledge-of-sentencing-practice-and-trends/; citation_language=en-GB; citation_firstpage=23; citation_technical_report_institution=Sentencing Academy;">
+<meta name="citation_reference" content="citation_title=Until we reckon: violence, mass incarceration, and a road to repair; citation_abstract=In the eloquent tradition of Bryan Stevenson’s Just Mercy, an award-winning leader in the movement to end mass incarceration takes on the vexing problem of violent crime. Although over half the people incarcerated in America today have committed violent offenses, the focus of reformers has been almost entirely on nonviolent and drug offenses. Danielle Sered’s brilliant and groundbreaking Until We Reckon steers directly and unapologetically into the question of violence, offering approaches that will help end mass incarceration and increase safety. Widely recognized as one of the leading proponents of a restorative approach to violent crime, Sered asks us to reconsider the purposes of incarceration and argues persuasively that the needs of survivors of violent crime are better met by asking people who commit violence to accept responsibility for their actions and make amends in ways that are meaningful to those they have hurt–none of which happens in the context of a criminal trial or a prison sentence. Sered launched and directs Common Justice, one of the few organizations offering alternatives to incarceration for people who commit serious violent crime and which has produced immensely promising results. Critically, Sered argues that the reckoning owed is not only on the part of those who have committed violence, but also by our nation’s overreliance on incarceration to produce safety–at great cost to communities, survivors, racial equity, and the very fabric of our democracy; citation_author=Danielle Sered; citation_publication_date=2019; citation_cover_date=2019; citation_year=2019; citation_isbn=978-1-62097-479-7; citation_language=English;">
+<meta name="citation_reference" content="citation_title=Punishment and Repentance; citation_author=John Tasioulas; citation_publication_date=2006; citation_cover_date=2006; citation_year=2006; citation_issue=2; citation_doi=10.1017/s0031819106316063; citation_volume=81; citation_firstpage=279; citation_lastpage=322; citation_journal_title=Philosophy;">
+<meta name="citation_reference" content="citation_title=Repentance and the Liberal State; citation_author=John Tasioulas; citation_publication_date=2007; citation_cover_date=2007; citation_year=2007; citation_fulltext_html_url=http://hdl.handle.net/1811/73044; citation_issue=2; citation_issn=1546-7619 (print); citation_volume=4; citation_language=en_US; citation_firstpage=487; citation_lastpage=521; citation_journal_title=Ohio State Journal of Criminal Law; citation_publisher=Ohio State University. Moritz College of Law;">
+<meta name="citation_reference" content="citation_title=Homicide law: call for evidence; citation_author=The Law Commission; citation_publication_date=2025-08-14; citation_cover_date=2025-08-14; citation_year=2025; citation_fulltext_html_url=https://lawcom.gov.uk/publication/homicide-law-call-for-evidence/; citation_language=en-GB; citation_publisher=The Law Commission;">
+<meta name="citation_reference" content="citation_title=The (In)stability of punishment preferences: implications for empirical desert; citation_abstract=Are public preferences for the type or amount of punishment stable? Instability over short periods would complicate empirical desert by undercutting the value of public preferences as policy guides. Using longitudinal, cross-national survey data from Central Europe, we examined within-person stability in punishment preferences along several dimensions: type, amount, and rank order. Individual-level instability was common; respondents frequently changed their punishment preferences across waves. In the aggregate, public opinion was more stable. Our findings support the ‘qualified public input’ model of policy making—aggregate preferences should provide loose guidance for policymakers, with individual-level instability suggesting the ‘latitude of acceptance’ or ‘zone of acquiescence’. Better-educated respondents exhibited more preference stability, thus greater weight should be given to informed public opinion.; citation_author=Andrzej Uhl; citation_author=Justin T Pickett; citation_publication_date=2024-12-12; citation_cover_date=2024-12-12; citation_year=2024; citation_fulltext_html_url=https://doi.org/10.1093/bjc/azae088; citation_doi=10.1093/bjc/azae088; citation_issn=0007-0955; citation_language=en; citation_journal_title=British Journal of Criminology; citation_journal_abbrev=Brit. J. Criminol.;">
+<meta name="citation_reference" content="citation_title=Punishment, penance and the state; citation_author=Andrew Von Hirsch; citation_editor=Derek Matravers; citation_editor=Jonathan Pike; citation_publication_date=2005-06-27; citation_cover_date=2005-06-27; citation_year=2005; citation_doi=10.4324/9780203986820-32; citation_isbn=978-0-203-98682-0; citation_language=en; citation_firstpage=418; citation_lastpage=432; citation_inbook_title=Debates in Contemporary Political Philosophy;">
+<meta name="citation_reference" content="citation_title=Domestic Homicide Sentencing Review; citation_author=Clare Wade; citation_publication_date=2023-03; citation_cover_date=2023-03; citation_year=2023; citation_fulltext_html_url=https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1143045/domestic-homicide-sentencing-review.pdf; citation_isbn=978-1-5286-3935-4; citation_language=en;">
+<meta name="citation_reference" content="citation_title=‘Always gotta be two mans’: Lifers, risk, rehabilitation, and narrative labour; citation_abstract=All prisoners have their identity stripped from them and, ultimately, reconstructed by the institutions in which they are incarcerated. However, for life and indeterminately sentenced prisoners the effects of this process, reinforced over extended periods, creates a particular set of burdens. For it is this population, above and beyond that of other prisoners, who need to address the implications of an imposed carceral identity in both navigating the day-to-day life of the prison and securing release. The four core burdens are firstly, an ambiguity on what identity indeterminately sentenced prisoners were supposed to have. Secondly, reconciling an imposed identity that they did not necessarily feel adhered to their pre-established sense of self. Thirdly, recognition that in order to operate or perform within the prison they needed to adopt an institutionally acceptable form of their self. Fourthly, that they had to manage how their performance of self was judged and recorded by the prison. This article aims to contribute to the growing body of work on Narrative Criminology by arguing that these burdens results in what I define as narrative labour.; citation_author=Jason Warr; citation_publication_date=2020-01-01; citation_cover_date=2020-01-01; citation_year=2020; citation_fulltext_html_url=https://doi.org/10.1177/1462474518822487; citation_issue=1; citation_doi=10.1177/1462474518822487; citation_issn=1462-4745; citation_volume=22; citation_language=en; citation_firstpage=28; citation_lastpage=47; citation_journal_title=Punishment &amp; Society; citation_journal_abbrev=Punishment &amp; Society; citation_publisher=SAGE Publications;">
+<meta name="citation_reference" content="citation_title=Sentencing inflation: a judicial critique; citation_author=Harry Woolf; citation_author=Nick Phillips; citation_author=John Thomas; citation_author=Ian Burnett; citation_author=Brian Leveson; citation_publication_date=2024-09-06; citation_cover_date=2024-09-06; citation_year=2024; citation_fulltext_html_url=https://howardleague.org/wp-content/uploads/2024/09/Sentencing-inflation-a-judicial-critique__September-2024-1.pdf; citation_language=en-GB; citation_publisher=Howard League for Penal Reform;">
+<meta name="citation_reference" content="citation_title=Suppression, denial, sublimation: Defending against the initial pains of very long life sentences; citation_abstract=The central purpose of the article is to explore the psychic components of the early pains of imprisonment described by male and female prisoners serving very long mandatory life sentences for murder. While there is a strong tradition of documenting prisoners’ adaptations to ‘life inside’, little work in prisons sociology explores how lifesentenced prisoners, specifically those convicted of murder, reactively respond and adjust to the early years of these sentences. Having outlined prisoners’ descriptions of entry shock, temporal vertigo and intrusive recollections, we draw upon a Freudian terminology of ‘defence mechanisms of the ego’ to argue that suppression, denial and sublimation represent key ways of ‘defending against’ (rather than ‘adapting to’) these experiences. We suggest that the particular offence–time nexus of our sample—the specific offence of murder combined with a very long sentence—helps to explain these defensive patterns.; citation_author=Serena Wright; citation_author=Ben Crewe; citation_author=Susie Hulley; citation_publication_date=2017-05; citation_cover_date=2017-05; citation_year=2017; citation_fulltext_html_url=http://journals.sagepub.com/doi/10.1177/1362480616643581; citation_issue=2; citation_doi=10.1177/1362480616643581; citation_issn=1362-4806, 1461-7439; citation_volume=21; citation_language=en; citation_firstpage=225; citation_lastpage=246; citation_journal_title=Theoretical Criminology;">
 </head>
 
-<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -168,6 +226,7 @@ cookieconsent.run({
       for (let i=0; i < toggles.length; i++) {
         const toggle = toggles[i];
         if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
           if (alternate) {
             toggle.classList.add("alternate");
           } else {
@@ -197,13 +256,19 @@ cookieconsent.run({
       manageTransitions('#quarto-margin-sidebar .nav-link', true);
       // Switch the toggles
       setColorSchemeToggle(alternate)
-      // Hack to workaround the fact that safari doesn't
-      // properly recolor the scrollbar when toggling (#1455)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
       if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
         manageTransitions("body", false);
-        window.scrollTo(0, 1);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
         setTimeout(() => {
-          window.scrollTo(0, 0);
+          window.scrollTo(0, scrollY);
           manageTransitions("body", true);
         }, 40);
       }
@@ -297,6 +362,7 @@ cookieconsent.run({
       // Read the current dark / light value
       let toAlternate = !hasAlternateSentinel();
       toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
       setStyleSentinel(toAlternate);
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
@@ -311,15 +377,18 @@ cookieconsent.run({
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../_brand/favicon.svg" alt="BJ" class="navbar-logo light-content">
+    <img src="../_brand/favicon.svg" alt="BJ" class="navbar-logo dark-content">
+    </a>
     <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">Ben Jarman</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -358,8 +427,9 @@ cookieconsent.run({
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -385,7 +455,7 @@ cookieconsent.run({
     <div class="quarto-title-meta-heading">Affiliations</div>
     
       <div class="quarto-title-meta-contents">
-      <p class="author"><a href="https://benjarman.uk">Ben Jarman</a> <a href="mailto:ben@benjarman.uk" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> <a href="https://orcid.org/0000-0003-3527-5437" class="quarto-title-author-orcid"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
+      <p class="author"><a href="https://benjarman.uk">Ben Jarman</a> <a href="mailto:ben@benjarman.uk" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> <a href="https://orcid.org/0000-0003-3527-5437" class="quarto-title-author-orcid" aria-label="ORCID profile for Ben Jarman"> <img alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
     </div>
     <div class="quarto-title-meta-contents">
           <p class="affiliation">
@@ -427,7 +497,7 @@ cookieconsent.run({
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
@@ -492,7 +562,7 @@ cookieconsent.run({
 <div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="jarmanLawCommissionHomicide2025.pdf"><i class="bi bi-file-pdf"></i>Typst</a></li></ul></div></nav>
     </div>
 <!-- main -->
-<main class="content quarto-banner-title-block" id="quarto-document-content">
+<main class="content quarto-banner-title-block" id="quarto-document-content" tabindex="-1">
 
 
 
@@ -507,7 +577,7 @@ cookieconsent.run({
 <p>Second, joint enterprise’s attribution of broadly equal culpability prevents secondary parties from engaging with their actual responsibility. Clear patterns emerged in the data: nine of ten participants who admitted primary involvement in fatal violence accepted guilt, while zero of six secondary parties did so. They cannot honestly inhabit a label (murderer) that diverges from their moral sense of what they actually did.</p>
 <p>Third, current partial defences recognise certain vulnerability patterns while missing others, particularly where information emerges only during sentence. Developmental trauma, cumulative marginalisation, and complex patterns of coercion may only become visible through psychological work years into imprisonment—by which point the law has fixed culpability and created conditions hostile to accountability. This represents a timing problem that warrants attention, though the evidence here is more tentative than for the first two problems.</p>
 <p><strong>These are structural, not implementation, problems</strong>. In each case, the law assumes at sentencing that nothing will change, contains no mechanism to respond when it does, and creates conditions that impede the moral work supposedly justifying punishment. This undermines punishment’s communicative justification: if censure requires dialogue—calling offenders to account and taking their responses seriously—then current law systematically forecloses that dialogue.</p>
-<div class="callout callout-style-default callout-tip callout-titled" title="Key recommendation">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -855,7 +925,7 @@ Yeah. I mean, I thought… I hadn’t done it [i.e.&nbsp;murder] in MY law, do y
 <p>The pattern documented in <a href="#tbl-jePattern" class="quarto-xref">Table&nbsp;2</a> reveals a structural obstacle to accountability: when the law attributes equal culpability for deaths secondary parties did not directly cause, they cannot engage fully with their actual wrongdoing. Nine of ten participants who admitted primary or equal involvement in fatal violence accepted they were guilty of murder; zero of six secondary parties did. This is not coincidence or ‘denial’—it reflects the impossibility of honestly inhabiting a legal category that diverges from reasonable, commonsense notions of responsibility.</p>
 <p>The problem is not that some offenders refuse to take responsibility. It is that the law makes it impossible for them to take responsibility honestly for what they actually did. They must either accept a label (murderer) they cannot inhabit with integrity, or reject the conviction entirely. Neither response produces the moral dialogue that would make punishment legitimate in communicative terms.</p>
 <p>This does not mean secondary parties are blameless or warrant no censure. Those described above were involved in serious wrongdoing that risked serious harms. The question is whether the law should require equal responsibility with the primary party—and whether this attribution serves any purpose beyond expressing condemnation. If accountability matters, the answer appears to be no: equal attribution obstructs rather than enables it.</p>
-<div class="callout callout-style-default callout-tip callout-titled" title="Reform options for joint enterprise">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -975,7 +1045,7 @@ Yeah. I mean, I thought… I hadn’t done it [i.e.&nbsp;murder] in MY law, do y
 <section id="implications-for-the-commissions-project-on-homicide-law" class="level2">
 <h2 class="anchored" data-anchor-id="implications-for-the-commissions-project-on-homicide-law">Implications for the Commission’s project on homicide law</h2>
 <p>The Commission’s review addresses both substantive homicide law and the sentencing framework. The evidence presented here bears on both dimensions, though with varying degrees of force.</p>
-<div class="callout callout-style-default callout-tip callout-titled" title="Sentencing framework (Issue 13)">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -988,7 +1058,7 @@ Yeah. I mean, I thought… I hadn’t done it [i.e.&nbsp;murder] in MY law, do y
 <p>Schedule 21’s mechanistic approach has produced conditions systematically hostile to accountability. The Commission’s consideration of whether a two-tier or three-tier structure would better distinguish between offences of differing seriousness should incorporate questions about whether different structures would better facilitate—or at least not impede—accountability. Any reformed framework should consider not just proportionality at sentencing, but whether the structure enables the moral dialogue punishment claims to require.</p>
 </div>
 </div>
-<div class="callout callout-style-default callout-tip callout-titled" title="Joint enterprise (Issue 3)">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1001,7 +1071,7 @@ Yeah. I mean, I thought… I hadn’t done it [i.e.&nbsp;murder] in MY law, do y
 <p>Reforms relating to complicity should consider not just technical issues of doctrine but practical effects on offenders’ capacity to engage with their responsibility. If secondary parties cannot identify what they are being held accountable for, then convictions treating them as equivalent to principals serve no communicative purpose beyond expressing condemnation. Options include: creating distinct offences for secondary parties; distinguishing between levels of foresight and intention at conviction rather than merely at sentencing; or allowing secondary party convictions for lesser homicide offences where actual role was assistance rather than perpetration.</p>
 </div>
 </div>
-<div class="callout callout-style-default callout-tip callout-titled" title="Partial defences (Issues 7, 8, 12)">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1368,14 +1438,14 @@ Wright, S., Crewe, B., &amp; Hulley, S. (2017). <a href="https://doi.org/10.1177
 <li id="fn27"><p>As an ethical safeguard against participant harm interviewees could decline to answer any question; this interviewee claimed secondary involvement without going into further detail.<a href="#fnref27" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 <li id="fn28"><p>As an ethical safeguard against participant harm interviewees could decline to answer any question; this interviewee claimed secondary involvement without going into further detail.<a href="#fnref28" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 </ol>
-</section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en_gb">CC BY-NC-SA 4.0</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@misc{jarmanSubmissionLawCommissions2025,
+</section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en_gb">CC BY-NC-SA 4.0</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@misc{jarmanSubmissionLawCommissions2025,
   author = {Jarman, Ben},
   title = {Submission to the Law Commission’s Call for Evidence: {Law}
     of Homicide Review},
   date = {22025/11/04},
   url = {https://benjarman.uk/publications/jarmanLawCommissionHomicide2025.html},
   langid = {en},
-  abstract = {This submission to the Law Commission\&amp;\#039;s review
+  abstract = {This submission to the Law Commission\&amp;amp;\#039;s review
     of the law of homicide draws on qualitative research with 66 men
     serving mandatory life sentences for murder across different
     sentence stages. Around four-fifths initially pleaded not guilty;
@@ -1393,7 +1463,7 @@ Wright, S., Crewe, B., &amp; Hulley, S. (2017). <a href="https://doi.org/10.1177
     The submission argues for “second look” provisions and proposes
     reforms to joint enterprise doctrine and partial defences.}
 }
-</code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-jarmanSubmissionLawCommissions2025" class="csl-entry quarto-appendix-citeas" role="listitem">
+</code></pre><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-jarmanSubmissionLawCommissions2025" class="csl-entry quarto-appendix-citeas" role="listitem">
 Jarman, B. (22025–11 AD). Submission to the law commission’s call for
 evidence: Law of homicide review. Retrieved from <a href="https://benjarman.uk/publications/jarmanLawCommissionHomicide2025.html">https://benjarman.uk/publications/jarmanLawCommissionHomicide2025.html</a>
 </div></div></section></div></main> <!-- /main -->
@@ -1401,15 +1471,50 @@ evidence: Law of homicide review. Retrieved from <a href="https://benjarman.uk/p
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
     if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-      const a = window.document.createElement('a');
-      a.classList.add('top-right');
-      a.classList.add('quarto-color-scheme-toggle');
-      a.href = "";
-      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
       const i = window.document.createElement("i");
       i.classList.add('bi');
-      a.appendChild(i);
-      window.document.body.appendChild(a);
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
@@ -1488,7 +1593,8 @@ evidence: Law of homicide review. Retrieved from <a href="https://benjarman.uk/p
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -1497,8 +1603,69 @@ evidence: Law of homicide review. Retrieved from <a href="https://benjarman.uk/p
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -1512,6 +1679,7 @@ evidence: Law of homicide review. Retrieved from <a href="https://benjarman.uk/p
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1674,44 +1842,54 @@ evidence: Law of homicide review. Retrieved from <a href="https://benjarman.uk/p
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1809,6 +1987,9 @@ evidence: Law of homicide review. Retrieved from <a href="https://benjarman.uk/p
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">

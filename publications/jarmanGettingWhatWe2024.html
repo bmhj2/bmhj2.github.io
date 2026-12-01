@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -16,10 +16,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -57,23 +60,24 @@ div.csl-indent {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../logo.png" rel="icon" type="image/png">
+<link href="../_brand/favicon.png" rel="icon" type="image/png">
 <script src="../site_libs/cookie-consent/cookie-consent.js"></script>
 <link href="../site_libs/cookie-consent/cookie-consent.css" rel="stylesheet">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-5a8ea6506bd74de719dafad1d662b7b4.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-31f71cfee8fb6cb433a9ce015cec3520.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-5a8ea6506bd74de719dafad1d662b7b4.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6b423f165eeea3787de40cb4f8e821c3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-fd696e037b083c4ef7f91900b63d0ef0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6b423f165eeea3787de40cb4f8e821c3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-87185400eb66b24265d77df13de72fee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-2a08879757db88b8c7eb4df967c17029.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-87185400eb66b24265d77df13de72fee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": true,
@@ -130,9 +134,11 @@ cookieconsent.run({
 <link rel="stylesheet" href="../styles.css">
 <meta property="og:title" content="Getting what we deserve? – Ben Jarman">
 <meta property="og:description" content="Keynote lecture given in July 2024 to the annual meeting of British Quakers, on the topic of who deserves what in punishment">
-<meta property="og:image" content="https://benjarman.uk/publications/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg==">
+<meta property="og:image" content="https://benjarman.uk/profile.jpg">
 <meta property="og:site_name" content="Ben Jarman">
 <meta property="og:locale" content="en_GB">
+<meta property="og:image:height" content="1438">
+<meta property="og:image:width" content="1438">
 <meta name="citation_title" content="Getting what we deserve? Imprisonment and the challenge of doing justice">
 <meta name="citation_abstract" content="In this lecture, Ben explores the myth and reality in how society responds to serious crimes, charting the uses and abuses of retributive punishment, rehabilitative intervention, public protection, and calls for incremental or radical reform. Drawing on personal and professional experiences, Ben will invite Friends to reflect on where current prison conditions belong in the longer flow of Quaker witness on penal reform, and to ask: who (if anyone) gets what they deserve from the institutions we have?
 ">
@@ -144,29 +150,29 @@ cookieconsent.run({
 <meta name="citation_online_date" content="2024-07-27">
 <meta name="citation_fulltext_html_url" content="https://www.youtube.com/watch?v=vwqolkC0nnc">
 <meta name="citation_language" content="en-GB">
-<meta name="citation_reference" content="citation_title=Struggle for justice: A report on crime and punishment in America, prepared for the American Friends Service Committee;,citation_editor=American Friends Service Committee;,citation_publication_date=1971;,citation_cover_date=1971;,citation_year=1971;,citation_isbn=978-0-8090-8927-7;">
-<meta name="citation_reference" content="citation_title=Answering That of God;,citation_abstract=“Walk cheerfully over the earth, answering that of God in everyone” is certainly a rich and challenging exhortation; however, it’s not one that George Fox actually gave.;,citation_author=George Jr. Amoss;,citation_publication_date=2011-07;,citation_cover_date=2011-07;,citation_year=2011;,citation_fulltext_html_url=https://postmodernquaker.wordpress.com/2011/07/20/answering-that-of-god/;,citation_language=en-US;,citation_journal_title=The Postmodern Quaker;">
-<meta name="citation_reference" content="citation_title=“This I Knew Experimentally”: An Analysis of George Fox’s Convincement Narrative;,citation_abstract=“What Fox describes is a set of Bible-based cognitions carrying powerful affective impact and leading him to believe that God’s promised kingdom would be fulfilled in and through him.”…;,citation_author=George Jr. Amoss;,citation_publication_date=2023-05;,citation_cover_date=2023-05;,citation_year=2023;,citation_fulltext_html_url=https://postmodernquaker.wordpress.com/2023/05/05/this-i-knew-experimentally-an-analysis-of-george-foxs-convincement-narrative/;,citation_language=en-US;,citation_journal_title=The Postmodern Quaker;">
-<meta name="citation_reference" content="citation_title=Payback;,citation_abstract=&amp;amp;amp;quot;In this wide-ranging history of debt Margaret Atwood investigates its many meanings through the ages, from ancient times to the current global financial meltdown. Many of us wonder: how could we have let such a collapse happen? How old or inevitable is this human pattern of debt? Imaginative, topical and insightful, Payback urges us to reconsider our ideas of ownership and debt - before it is too late.&amp;quot;;,citation_author=Margaret Atwood;,citation_publication_date=2014;,citation_cover_date=2014;,citation_year=2014;,citation_isbn=978-1-4088-3732-0;,citation_language=en-US;">
-<meta name="citation_reference" content="citation_title=Report on the penitentiaries of the United States, etc.;,citation_author=William Crawford;,citation_publication_date=1834;,citation_cover_date=1834;,citation_year=1834;,citation_language=en-US;">
-<meta name="citation_reference" content="citation_title=Highest to Lowest - Prison Population Rate  World Prison Brief;,citation_fulltext_html_url=https://www.prisonstudies.org/highest-to-lowest/prison\_population\_rate?field\_region\_taxonomy\_tid=14;">
-<meta name="citation_reference" content="citation_title=Report on an unannounced inspection of HMP Grendon, 2-19 May 2023;,citation_author=HM Chief Inspector of Prisons;,citation_publication_date=2023-08;,citation_cover_date=2023-08;,citation_year=2023;,citation_fulltext_html_url=https://www.justiceinspectorates.gov.uk/hmiprisons/wp-content/uploads/sites/4/2023/08/Grendon-web-2023.pdf;,citation_language=en-US;,citation_technical_report_institution=HM Inspectorate of Prisons;">
-<meta name="citation_reference" content="citation_title=Instead of prisons : A handbook for abolitionists;,citation_abstract=Bibliography: p. 206-208;,citation_author=Fay Honey Knopp;,citation_author=Barbara Boward;,citation_author=Mark Morris;,citation_publication_date=1976;,citation_cover_date=1976;,citation_year=1976;,citation_fulltext_html_url=http://archive.org/details/insteadofprisons00knop;,citation_language=en-US;">
-<meta name="citation_reference" content="citation_title=Mending hurts;,citation_author=John Lampen;,citation_publication_date=1987;,citation_cover_date=1987;,citation_year=1987;,citation_isbn=978-0-85245-206-6;,citation_language=en-US;,citation_series_title=Swarthmore lecture;">
-<meta name="citation_reference" content="citation_title=The politics of penal reform: Margery Fry and the Howard League;,citation_author=Anne Logan;,citation_publication_date=2018;,citation_cover_date=2018;,citation_year=2018;,citation_isbn=978-1-138-03937-7;,citation_series_title=Routledge SOLON explorations in crime and criminal justice histories;">
-<meta name="citation_reference" content="citation_title=Halfway home: Race, punishment, and the afterlife of mass incarceration;,citation_author=Reuben Jonathan Miller;,citation_publication_date=2021;,citation_cover_date=2021;,citation_year=2021;,citation_isbn=978-0-316-45151-2;">
-<meta name="citation_reference" content="citation_title=Story of the prison population 1993 to 2020;,citation_abstract=A summary of what happened to the prison population between 1993 and 2020 and the major factors contributing to the changes.;,citation_author=Ministry of Justice;,citation_publication_date=2020-10;,citation_cover_date=2020-10;,citation_year=2020;,citation_fulltext_html_url=https://www.gov.uk/government/statistics/story-of-the-prison-population-1993-to-2020;,citation_language=en-GB;,citation_publisher=Ministry of Justice;">
-<meta name="citation_reference" content="citation_title=An ordinary murder;,citation_abstract=Lesley Moreland tells her painful story of what happened to her and her family in the weeks and months that followed the murder of her daughter Ruth. She reveals her struggle to find ways of continuing to live positively while accepting Ruth’s death. This is a courageous and compassionate book of an unforgettable story.;,citation_author=Lesley Moreland;,citation_publication_date=2001;,citation_cover_date=2001;,citation_year=2001;,citation_isbn=978-1-85410-745-9;,citation_language=en-US;">
-<meta name="citation_reference" content="citation_title=Quakers and Penal Reform;,citation_abstract=Quaker tradition in penal reform is largely understood as an Anglo-American story, focused on the birth of the penitentiary in America and Elizabeth Fry’s work in Britain, although it has more distant roots in early Friends’ experience of imprisonment, their perfectionist theology, and their insistence that no lawbreaker was beyond redemption. Fry’s work was emulated elsewhere in Europe and in Australia, but in reducing penal reform to a strategy for persuading elites to become more humanitarian it arguably depoliticized it. Subsequent Quaker influence on secular penal reform was persistent and benign, revitalized by the legacy of imprisoned conscientious objectors after both World Wars and the Vietnam war. More recent Quaker commitments to Alternatives to Violence (AVP) and restorative justice could usefully be contextualized in the abolitionist thinking that attracted some American and Canadian Quakers in the latetwentieth century, if contemporary penal challenges are to be met.;,citation_author=Mike Nellis;,citation_author=Maureen Waugh;,citation_publication_date=2013-09;,citation_cover_date=2013-09;,citation_year=2013;,citation_doi=10.1093/oxfordhb/9780199608676.013.0255;,citation_isbn=978-0-19-960867-6;,citation_language=en-US;,citation_inbook_title=Quakers and Penal Reform;">
-<meta name="citation_reference" content="citation_title=Dhanañjaanii Sutta: Dhanañjaani;,citation_author=undefined Buddha;,citation_fulltext_html_url=https://accesstoinsight.org/tipitaka/sn/sn07/sn07.001.wlsh.html;">
-<meta name="citation_reference" content="citation_title=Prisoners, solitude, and time;,citation_abstract=Prisoners, Solitude, and Time is an examination of two overlapping aspects of the prison experience that, despite their central importance, have not attracted the scholarly interest they deserve. The first of these is the degree to which prisoners can withstand the rigours of solitude. While the deleterious effects of penal isolation are well known, little systematic attention has been given to the factors associated with surviving, and even triumphing over, prolonged exposure to solitary confinement. The second is how prisoners experience the temporal dimension of their lives, in particular the “survival stratagems” they deploy to reduce the potentially overwhelming prospect of a long, or even indefinite, period behind bars. The book focuses on an aspect of the prison experience—time, its meanderings, measures and meanings—that is seldom considered by academic commentators. It pays particular attention to the use of administrative segregation in what have become known as supermax prisons. The argument advanced in the book is built upon a wide range of prisoner narratives which are analysed in conjunction with academic critiques, official publications, personal communications, field visits, newspaper articles, administrative statistics, the reports of campaigning bodies, and other data. The book concludes with a series of reflections on hope, the search for meaning, post-traumatic growth, and the art of living.;,citation_author=Ian O’Donnell;,citation_publication_date=2014;,citation_cover_date=2014;,citation_year=2014;,citation_isbn=978-0-19-968448-9;,citation_language=en-US;,citation_series_title=Clarendon studies in criminology;">
-<meta name="citation_reference" content="citation_title=A place called community;,citation_author=Parker J. Palmer;,citation_publication_date=1977;,citation_cover_date=1977;,citation_year=1977;,citation_isbn=978-0-87574-212-0;,citation_language=en-US;">
-<meta name="citation_reference" content="citation_title=If You Sit Very Still;,citation_abstract=When the news broke that her missing sister Lucy had been murdered, Marian Partington had one of two choices to make. She could let the grief and rage she felt overwhelm her, or she could try to turn her trauma into something good. This moving memoir details Marian’s fierce engagement with her loss and refusal to become its victim;,citation_author=Marian Partington;,citation_publication_date=2016;,citation_cover_date=2016;,citation_year=2016;,citation_isbn=978-1-78450-407-6;,citation_language=en-US;">
-<meta name="citation_reference" content="citation_title=HTV Circles: Six Years of Safer Communities;,citation_author=Quaker Peace &amp;amp;amp; Social Witness;,citation_publication_date=2008-06;,citation_cover_date=2008-06;,citation_year=2008;,citation_fulltext_html_url=http://www.quaker.org.uk/files/Circles-of-Support-six-year-report.pdf;,citation_language=en-US;">
-<meta name="citation_reference" content="citation_title=The apology;,citation_abstract=&amp;amp;amp;quot;Like millions of women, Eve Ensler has been waiting much of her lifetime for an apology. Sexually and physically abused by her father, Eve has struggled her whole life from this betrayal, longing for an honest reckoning from a man who is long dead. After years of work as an anti-violence activist, she decided she would wait no longer; an apology could be imagined, by her, for her, to her. The Apology, written by Eve from her father’s point of view in the words she longed to hear, attempts to transform the abuse she suffered with unflinching truthfulness, compassion, and an expansive vision for the future. Through The Apology Eve has set out to provide a new way for herself and a possible road for others, so that survivors of abuse may finally envision how to be free. She grapples with questions she has sought answers to since she first realized the impact of her father’s abuse on her life: How do we offer a doorway rather than a locked cell? How do we move from humiliation to revelation, from curtailing behavior to changing it, from condemning perpetrators to calling them to reckoning? What will it take for abusers to genuinely apologize? Remarkable and original, The Apology is an acutely transformational look at how, from the wounds of sexual abuse, we can begin to re-emerge and heal. It is revolutionary, asking everything of each of us: courage, honesty, and forgiveness.&amp;quot;–Jacket;,citation_author=V;,citation_publication_date=2019;,citation_cover_date=2019;,citation_year=2019;,citation_isbn=978-1-63557-438-8;,citation_language=en-US;">
+<meta name="citation_reference" content="citation_title=Struggle for justice: A report on crime and punishment in America, prepared for the American Friends Service Committee; citation_editor=American Friends Service Committee; citation_publication_date=1971; citation_cover_date=1971; citation_year=1971; citation_isbn=978-0-8090-8927-7;">
+<meta name="citation_reference" content="citation_title=Answering That of God; citation_abstract=“Walk cheerfully over the earth, answering that of God in everyone” is certainly a rich and challenging exhortation; however, it’s not one that George Fox actually gave.; citation_author=George Jr. Amoss; citation_publication_date=2011-07; citation_cover_date=2011-07; citation_year=2011; citation_fulltext_html_url=https://postmodernquaker.wordpress.com/2011/07/20/answering-that-of-god/; citation_language=en-US; citation_journal_title=The Postmodern Quaker;">
+<meta name="citation_reference" content="citation_title=“This I Knew Experimentally”: An Analysis of George Fox’s Convincement Narrative; citation_abstract=“What Fox describes is a set of Bible-based cognitions carrying powerful affective impact and leading him to believe that God’s promised kingdom would be fulfilled in and through him.”…; citation_author=George Jr. Amoss; citation_publication_date=2023-05; citation_cover_date=2023-05; citation_year=2023; citation_fulltext_html_url=https://postmodernquaker.wordpress.com/2023/05/05/this-i-knew-experimentally-an-analysis-of-george-foxs-convincement-narrative/; citation_language=en-US; citation_journal_title=The Postmodern Quaker;">
+<meta name="citation_reference" content="citation_title=Payback; citation_abstract=&quot;In this wide-ranging history of debt Margaret Atwood investigates its many meanings through the ages, from ancient times to the current global financial meltdown. Many of us wonder: how could we have let such a collapse happen? How old or inevitable is this human pattern of debt? Imaginative, topical and insightful, Payback urges us to reconsider our ideas of ownership and debt - before it is too late.&quot;; citation_author=Margaret Atwood; citation_publication_date=2014; citation_cover_date=2014; citation_year=2014; citation_isbn=978-1-4088-3732-0; citation_language=en-US;">
+<meta name="citation_reference" content="citation_title=Report on the penitentiaries of the United States, etc.; citation_author=William Crawford; citation_publication_date=1834; citation_cover_date=1834; citation_year=1834; citation_language=en-US;">
+<meta name="citation_reference" content="citation_title=Highest to Lowest - Prison Population Rate  World Prison Brief; citation_fulltext_html_url=https://www.prisonstudies.org/highest-to-lowest/prison\_population\_rate?field\_region\_taxonomy\_tid=14;">
+<meta name="citation_reference" content="citation_title=Report on an unannounced inspection of HMP Grendon, 2-19 May 2023; citation_author=HM Chief Inspector of Prisons; citation_publication_date=2023-08; citation_cover_date=2023-08; citation_year=2023; citation_fulltext_html_url=https://www.justiceinspectorates.gov.uk/hmiprisons/wp-content/uploads/sites/4/2023/08/Grendon-web-2023.pdf; citation_language=en-US; citation_firstpage=63; citation_technical_report_institution=HM Inspectorate of Prisons;">
+<meta name="citation_reference" content="citation_title=Instead of prisons : A handbook for abolitionists; citation_abstract=Bibliography: p. 206-208; citation_author=Fay Honey Knopp; citation_author=Barbara Boward; citation_author=Mark Morris; citation_publication_date=1976; citation_cover_date=1976; citation_year=1976; citation_fulltext_html_url=http://archive.org/details/insteadofprisons00knop; citation_language=en-US;">
+<meta name="citation_reference" content="citation_title=Mending hurts; citation_author=John Lampen; citation_publication_date=1987; citation_cover_date=1987; citation_year=1987; citation_isbn=978-0-85245-206-6; citation_language=en-US; citation_series_title=Swarthmore lecture;">
+<meta name="citation_reference" content="citation_title=The politics of penal reform: Margery Fry and the Howard League; citation_author=Anne Logan; citation_publication_date=2018; citation_cover_date=2018; citation_year=2018; citation_isbn=978-1-138-03937-7; citation_series_title=Routledge SOLON explorations in crime and criminal justice histories;">
+<meta name="citation_reference" content="citation_title=Halfway home: Race, punishment, and the afterlife of mass incarceration; citation_author=Reuben Jonathan Miller; citation_publication_date=2021; citation_cover_date=2021; citation_year=2021; citation_isbn=978-0-316-45151-2;">
+<meta name="citation_reference" content="citation_title=Story of the prison population 1993 to 2020; citation_abstract=A summary of what happened to the prison population between 1993 and 2020 and the major factors contributing to the changes.; citation_author=Ministry of Justice; citation_publication_date=2020-10; citation_cover_date=2020-10; citation_year=2020; citation_fulltext_html_url=https://www.gov.uk/government/statistics/story-of-the-prison-population-1993-to-2020; citation_language=en-GB; citation_publisher=Ministry of Justice;">
+<meta name="citation_reference" content="citation_title=An ordinary murder; citation_abstract=Lesley Moreland tells her painful story of what happened to her and her family in the weeks and months that followed the murder of her daughter Ruth. She reveals her struggle to find ways of continuing to live positively while accepting Ruth’s death. This is a courageous and compassionate book of an unforgettable story.; citation_author=Lesley Moreland; citation_publication_date=2001; citation_cover_date=2001; citation_year=2001; citation_isbn=978-1-85410-745-9; citation_language=en-US;">
+<meta name="citation_reference" content="citation_title=Quakers and Penal Reform; citation_abstract=Quaker tradition in penal reform is largely understood as an Anglo-American story, focused on the birth of the penitentiary in America and Elizabeth Fry’s work in Britain, although it has more distant roots in early Friends’ experience of imprisonment, their perfectionist theology, and their insistence that no lawbreaker was beyond redemption. Fry’s work was emulated elsewhere in Europe and in Australia, but in reducing penal reform to a strategy for persuading elites to become more humanitarian it arguably depoliticized it. Subsequent Quaker influence on secular penal reform was persistent and benign, revitalized by the legacy of imprisoned conscientious objectors after both World Wars and the Vietnam war. More recent Quaker commitments to Alternatives to Violence (AVP) and restorative justice could usefully be contextualized in the abolitionist thinking that attracted some American and Canadian Quakers in the latetwentieth century, if contemporary penal challenges are to be met.; citation_author=Mike Nellis; citation_author=Maureen Waugh; citation_publication_date=2013-09; citation_cover_date=2013-09; citation_year=2013; citation_doi=10.1093/oxfordhb/9780199608676.013.0255; citation_isbn=978-0-19-960867-6; citation_language=en-US; citation_firstpage=377; citation_lastpage=391; citation_inbook_title=Quakers and Penal Reform;">
+<meta name="citation_reference" content="citation_title=Dhanañjaanii Sutta: Dhanañjaani; citation_author=undefined Buddha; citation_fulltext_html_url=https://accesstoinsight.org/tipitaka/sn/sn07/sn07.001.wlsh.html;">
+<meta name="citation_reference" content="citation_title=Prisoners, solitude, and time; citation_abstract=Prisoners, Solitude, and Time is an examination of two overlapping aspects of the prison experience that, despite their central importance, have not attracted the scholarly interest they deserve. The first of these is the degree to which prisoners can withstand the rigours of solitude. While the deleterious effects of penal isolation are well known, little systematic attention has been given to the factors associated with surviving, and even triumphing over, prolonged exposure to solitary confinement. The second is how prisoners experience the temporal dimension of their lives, in particular the “survival stratagems” they deploy to reduce the potentially overwhelming prospect of a long, or even indefinite, period behind bars. The book focuses on an aspect of the prison experience—time, its meanderings, measures and meanings—that is seldom considered by academic commentators. It pays particular attention to the use of administrative segregation in what have become known as supermax prisons. The argument advanced in the book is built upon a wide range of prisoner narratives which are analysed in conjunction with academic critiques, official publications, personal communications, field visits, newspaper articles, administrative statistics, the reports of campaigning bodies, and other data. The book concludes with a series of reflections on hope, the search for meaning, post-traumatic growth, and the art of living.; citation_author=Ian O’Donnell; citation_publication_date=2014; citation_cover_date=2014; citation_year=2014; citation_isbn=978-0-19-968448-9; citation_language=en-US; citation_series_title=Clarendon studies in criminology;">
+<meta name="citation_reference" content="citation_title=A place called community; citation_author=Parker J. Palmer; citation_publication_date=1977; citation_cover_date=1977; citation_year=1977; citation_isbn=978-0-87574-212-0; citation_language=en-US;">
+<meta name="citation_reference" content="citation_title=If You Sit Very Still; citation_abstract=When the news broke that her missing sister Lucy had been murdered, Marian Partington had one of two choices to make. She could let the grief and rage she felt overwhelm her, or she could try to turn her trauma into something good. This moving memoir details Marian’s fierce engagement with her loss and refusal to become its victim; citation_author=Marian Partington; citation_publication_date=2016; citation_cover_date=2016; citation_year=2016; citation_isbn=978-1-78450-407-6; citation_language=en-US;">
+<meta name="citation_reference" content="citation_title=HTV Circles: Six Years of Safer Communities; citation_author=Quaker Peace &amp; Social Witness; citation_publication_date=2008-06; citation_cover_date=2008-06; citation_year=2008; citation_fulltext_html_url=http://www.quaker.org.uk/files/Circles-of-Support-six-year-report.pdf; citation_language=en-US;">
+<meta name="citation_reference" content="citation_title=The apology; citation_abstract=&quot;Like millions of women, Eve Ensler has been waiting much of her lifetime for an apology. Sexually and physically abused by her father, Eve has struggled her whole life from this betrayal, longing for an honest reckoning from a man who is long dead. After years of work as an anti-violence activist, she decided she would wait no longer; an apology could be imagined, by her, for her, to her. The Apology, written by Eve from her father’s point of view in the words she longed to hear, attempts to transform the abuse she suffered with unflinching truthfulness, compassion, and an expansive vision for the future. Through The Apology Eve has set out to provide a new way for herself and a possible road for others, so that survivors of abuse may finally envision how to be free. She grapples with questions she has sought answers to since she first realized the impact of her father’s abuse on her life: How do we offer a doorway rather than a locked cell? How do we move from humiliation to revelation, from curtailing behavior to changing it, from condemning perpetrators to calling them to reckoning? What will it take for abusers to genuinely apologize? Remarkable and original, The Apology is an acutely transformational look at how, from the wounds of sexual abuse, we can begin to re-emerge and heal. It is revolutionary, asking everything of each of us: courage, honesty, and forgiveness.&quot;–Jacket; citation_author=V; citation_publication_date=2019; citation_cover_date=2019; citation_year=2019; citation_isbn=978-1-63557-438-8; citation_language=en-US;">
 </head>
 
-<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -189,6 +195,7 @@ cookieconsent.run({
       for (let i=0; i < toggles.length; i++) {
         const toggle = toggles[i];
         if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
           if (alternate) {
             toggle.classList.add("alternate");
           } else {
@@ -218,13 +225,19 @@ cookieconsent.run({
       manageTransitions('#quarto-margin-sidebar .nav-link', true);
       // Switch the toggles
       setColorSchemeToggle(alternate)
-      // Hack to workaround the fact that safari doesn't
-      // properly recolor the scrollbar when toggling (#1455)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
       if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
         manageTransitions("body", false);
-        window.scrollTo(0, 1);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
         setTimeout(() => {
-          window.scrollTo(0, 0);
+          window.scrollTo(0, scrollY);
           manageTransitions("body", true);
         }, 40);
       }
@@ -318,6 +331,7 @@ cookieconsent.run({
       // Read the current dark / light value
       let toAlternate = !hasAlternateSentinel();
       toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
       setStyleSentinel(toAlternate);
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
@@ -332,15 +346,18 @@ cookieconsent.run({
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../_brand/favicon.svg" alt="BJ" class="navbar-logo light-content">
+    <img src="../_brand/favicon.svg" alt="BJ" class="navbar-logo dark-content">
+    </a>
     <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">Ben Jarman</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -379,8 +396,9 @@ cookieconsent.run({
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -403,10 +421,10 @@ cookieconsent.run({
     
   <div class="quarto-title-meta-author">
     <div class="quarto-title-meta-heading">Author</div>
-    <div class="quarto-title-meta-heading">Affiliation</div>
+    <div class="quarto-title-meta-heading">Affiliations</div>
     
       <div class="quarto-title-meta-contents">
-      <p class="author">Ben Jarman <a href="mailto:ben@benjarman.uk" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> <a href="https://orcid.org/0000-0003-3527-5437" class="quarto-title-author-orcid"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
+      <p class="author">Ben Jarman <a href="mailto:ben@benjarman.uk" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> <a href="https://orcid.org/0000-0003-3527-5437" class="quarto-title-author-orcid" aria-label="ORCID profile for Ben Jarman"> <img alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
     </div>
     <div class="quarto-title-meta-contents">
           <p class="affiliation">
@@ -448,7 +466,7 @@ cookieconsent.run({
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
@@ -478,7 +496,7 @@ cookieconsent.run({
 <div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="jarmanGettingWhatWe2024.pdf"><i class="bi bi-file-pdf"></i>Typst</a></li></ul></div></nav>
     </div>
 <!-- main -->
-<main class="content quarto-banner-title-block" id="quarto-document-content">
+<main class="content quarto-banner-title-block" id="quarto-document-content" tabindex="-1">
 
 
 
@@ -780,7 +798,7 @@ V. (2019). <em>The apology</em>, New York: Bloomsbury Publishing.
 <li id="fn10"><p>This excerpt can also be found in Quaker Faith &amp; Practice, at 10.18.<a href="#fnref10" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 <li id="fn11"><p>We—British Quakers—piloted that work: we funded it, showed that it worked, and set it on its way <span class="citation" data-cites="qpswHTVCirclesSix2008">(<a href="#ref-qpswHTVCirclesSix2008" role="doc-biblioref">Quaker Peace &amp; Social Witness 2008</a>)</span>.<a href="#fnref11" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 </ol>
-</section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div>All rights reserved</div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@unpublished{jarmanGettingWhatWe2024,
+</section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div>All rights reserved</div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@unpublished{jarmanGettingWhatWe2024,
   author = {Jarman, Ben},
   title = {Getting What We Deserve? {Imprisonment} and the Challenge of
     Doing Justice},
@@ -797,7 +815,7 @@ V. (2019). <em>The apology</em>, New York: Bloomsbury Publishing.
     of Quaker witness on penal reform, and to ask: who (if anyone) gets
     what they deserve from the institutions we have?}
 }
-</code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-jarmanGettingWhatWe2024" class="csl-entry quarto-appendix-citeas" role="listitem">
+</code></pre><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-jarmanGettingWhatWe2024" class="csl-entry quarto-appendix-citeas" role="listitem">
 Jarman, B. (2024, July). <em>Getting what we deserve? Imprisonment and
 the challenge of doing justice</em>, Lecture, London. Retrieved from <a href="https://www.youtube.com/watch?v=vwqolkC0nnc">https://www.youtube.com/watch?v=vwqolkC0nnc</a>
 </div></div></section></div></main> <!-- /main -->
@@ -805,15 +823,50 @@ the challenge of doing justice</em>, Lecture, London. Retrieved from <a href="ht
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
     if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-      const a = window.document.createElement('a');
-      a.classList.add('top-right');
-      a.classList.add('quarto-color-scheme-toggle');
-      a.href = "";
-      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
       const i = window.document.createElement("i");
       i.classList.add('bi');
-      a.appendChild(i);
-      window.document.body.appendChild(a);
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
@@ -892,7 +945,8 @@ the challenge of doing justice</em>, Lecture, London. Retrieved from <a href="ht
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -901,8 +955,69 @@ the challenge of doing justice</em>, Lecture, London. Retrieved from <a href="ht
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -916,6 +1031,7 @@ the challenge of doing justice</em>, Lecture, London. Retrieved from <a href="ht
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1078,44 +1194,54 @@ the challenge of doing justice</em>, Lecture, London. Retrieved from <a href="ht
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1213,6 +1339,9 @@ the challenge of doing justice</em>, Lecture, London. Retrieved from <a href="ht
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">

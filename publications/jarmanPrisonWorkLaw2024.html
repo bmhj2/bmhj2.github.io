@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -17,10 +17,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -38,23 +41,24 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../logo.png" rel="icon" type="image/png">
+<link href="../_brand/favicon.png" rel="icon" type="image/png">
 <script src="../site_libs/cookie-consent/cookie-consent.js"></script>
 <link href="../site_libs/cookie-consent/cookie-consent.css" rel="stylesheet">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-5a8ea6506bd74de719dafad1d662b7b4.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-31f71cfee8fb6cb433a9ce015cec3520.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-5a8ea6506bd74de719dafad1d662b7b4.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6b423f165eeea3787de40cb4f8e821c3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-fd696e037b083c4ef7f91900b63d0ef0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6b423f165eeea3787de40cb4f8e821c3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-87185400eb66b24265d77df13de72fee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-2a08879757db88b8c7eb4df967c17029.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-87185400eb66b24265d77df13de72fee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": true,
@@ -111,9 +115,11 @@ cookieconsent.run({
 <link rel="stylesheet" href="../styles.css">
 <meta property="og:title" content="Prison work in law and reality – Ben Jarman">
 <meta property="og:description" content="A journal article accepted for publication in the European Journal of Labour Law.">
-<meta property="og:image" content="https://benjarman.uk/publications/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg==">
+<meta property="og:image" content="https://benjarman.uk/profile.jpg">
 <meta property="og:site_name" content="Ben Jarman">
 <meta property="og:locale" content="en_GB">
+<meta property="og:image:height" content="1438">
+<meta property="og:image:width" content="1438">
 <meta name="citation_title" content="Prison work in law and reality: comparative perspectives from Brazil, the UK, and the US">
 <meta name="citation_abstract" content="International law provides that work by sentenced prisoners ought to prepare them for life after release. Yet reliable data on the nature, extent and impacts of prison work is lacking in much of the world, and what there is suggests that much prison work is far from voluntary, is unpaid or poorly paid, is unskilled or low-skilled, and does little to improve employment prospects on release. This article compares how prison work is defined and governed in law and shaped by policy, and how it is organised in practice. It describes the operationalisation of key legal provisions relating to prison work in three countries, and compares the purposes for prison work defined in law, the protections available to working prisoners, and the incentives or penalties used to secure participation. It also summarises the limited data available showing how many prisoners perform which kinds of work in each country. Finally, it argues that efforts to bring prison work provision into closer compliance with international standards should be sensitive to local variation, and suggests clarifying questions which could be used in such a reform process.
 ">
@@ -134,130 +140,9 @@ cookieconsent.run({
 <meta name="citation_journal_title" content="European Labour Law Journal">
 <meta name="citation_journal_abbrev" content="Eur. Labour Law J.">
 <meta name="citation_publisher" content="SAGE Publications">
-<meta name="citation_reference" content="citation_title=The decline of the rehabilitative ideal: Penal policy and social purpose. Storrs lectures on jurisprudence;,citation_author=Francis A. Allen;,citation_publication_date=1981;,citation_cover_date=1981;,citation_year=1981;">
-<meta name="citation_reference" content="citation_title=Effects of prison work programmes on the employability of ex-prisoners’;,citation_author=Ramon Alós;,citation_author=Fernando Esteban;,citation_author=Pere Jódar;,citation_author=Fausto Miguélez;,citation_publication_date=2015;,citation_cover_date=2015;,citation_year=2015;,citation_fulltext_html_url=https://doi.org/10.1177/1477370814538776.;,citation_issue=1;,citation_doi=10.1177/1477370814538776.;,citation_volume=12;,citation_journal_title=European Journal of Criminology;">
-<meta name="citation_reference" content="citation_title=Captive labor: Exploitation of incarcerated workers’;,citation_author=American Civil Liberties Union;,citation_publication_date=2022;,citation_cover_date=2022;,citation_year=2022;,citation_fulltext_html_url=https://www.aclu.org/sites/default/files/field_document/2022-06-15-captivelaborresearchreport.pdf.;">
-<meta name="citation_reference" content="citation_title=The paradox of reform: Life imprisonment in england &amp;amp;amp; wales’;,citation_author=Catherine Appleton;,citation_author=Dirk Zyl Smit;,citation_editor=Dirk Zyl Smit;,citation_editor=Catherine Appleton;,citation_publication_date=2016;,citation_cover_date=2016;,citation_year=2016;,citation_inbook_title=Life imprisonment and human rights;">
-<meta name="citation_reference" content="citation_title=Department order 903: Inmate work activities’;,citation_author=Arizona Department Corrections;,citation_author=undefined Rehabilitation;,citation_author=undefined Reentry;,citation_publication_date=2021;,citation_cover_date=2021;,citation_year=2021;,citation_fulltext_html_url=https://corrections.az.gov/sites/default/files/documents/policies/900/0903.pdf.;">
-<meta name="citation_reference" content="citation_title=Arizona state legislature. N.d.-a. “Arizona revised statutes §13-701”;,citation_fulltext_html_url=https://www.azleg.gov/viewdocument/?docName=https%3A%2F%2Fwww.azleg.gov%2Fars%2F13%2F00701.htm.;">
-<meta name="citation_reference" content="citation_title=Arizona revised statutes §31-251’;,citation_fulltext_html_url=https://www.azleg.gov/viewdocument/?docName=https://www.azleg.gov/ars/31/00251.htm.;">
-<meta name="citation_reference" content="citation_title=Coerced work during parole: Prevalence, mechanisms, and characteristics’;,citation_author=Dallas Augustine;,citation_publication_date=2023;,citation_cover_date=2023;,citation_year=2023;,citation_fulltext_html_url=https://doi.org/10.1111/1745-9125.12336.;,citation_issue=3;,citation_doi=10.1111/1745-9125.12336.;,citation_volume=61;,citation_journal_title=Criminology;">
-<meta name="citation_reference" content="citation_title=The rise and fall of the rehabilitative ideal, 1895–1970;,citation_author=Victor Bailey;,citation_publication_date=2019;,citation_cover_date=2019;,citation_year=2019;,citation_fulltext_html_url=https://doi.org/10.4324/9780429022203.;,citation_doi=10.4324/9780429022203.;">
-<meta name="citation_reference" content="citation_title=Prison and convict labour in colonial and postcolonial india’;,citation_author=J. D. Bhosale;,citation_publication_date=2018;,citation_cover_date=2018;,citation_year=2018;,citation_fulltext_html_url=https://shodhganga.inflibnet.ac.in/handle/10603/105703.;">
-<meta name="citation_reference" content="citation_title=Adjacent possible’;,citation_author=Lennart Björneborn;,citation_publication_date=2020;,citation_cover_date=2020;,citation_year=2020;,citation_fulltext_html_url=https://doi.org/10.1007/978-3-319-98390-5_100-1.;,citation_doi=10.1007/978-3-319-98390-5_100-1.;,citation_inbook_title=The palgrave encyclopedia of the possible;">
-<meta name="citation_reference" content="citation_title=Slavery is not a metaphor: US prison labor and racial subordination through the lens of the ILO’s abolition of forced labor convention’;,citation_author=Adelle Blackett;,citation_author=Alice Duquesnoy;,citation_publication_date=2021;,citation_cover_date=2021;,citation_year=2021;,citation_fulltext_html_url=https://heinonline.org/HOL/P?h=hein.journals/uclalr67&amp;amp;amp;i=1543.;,citation_journal_title=UCLA Law Review;">
-<meta name="citation_reference" content="citation_title=Slavery by another name: The re-enslavement of black americans from the civil war to world war II;,citation_author=Douglas A. Blackmon;,citation_publication_date=2009;,citation_cover_date=2009;,citation_year=2009;">
-<meta name="citation_reference" content="citation_title=Some prison labor programs lose money — even when prisoners work for pennies’;,citation_author=Keri Blakinger;,citation_publication_date=2021;,citation_cover_date=2021;,citation_year=2021;,citation_fulltext_html_url=https://www.themarshallproject.org/2021/09/02/some-prison-labor-programs-lose-money-even-when-prisoners-work-for-pennies.;,citation_inbook_title=The marshall project (blog;">
-<meta name="citation_reference" content="citation_title=Effectiveness of vocational education and employment programs for adult offenders’;,citation_author=Jeffrey A. Bouffard;,citation_author=Doris Layton Mackenzie;,citation_author=Laura J. Hickman;,citation_publication_date=2000;,citation_cover_date=2000;,citation_year=2000;,citation_fulltext_html_url=https://doi.org/10.1300/j076v31n01_01.;,citation_issue=1–2;,citation_doi=10.1300/j076v31n01_01.;,citation_volume=31;,citation_journal_title=Journal of Offender Rehabilitation;">
-<meta name="citation_reference" content="citation_title=Shocking facts about america’s for-profit prison industry’;,citation_author=Beth Buczynski;,citation_publication_date=2014;,citation_cover_date=2014;,citation_year=2014;,citation_fulltext_html_url=https://truthout.org/articles/shocking-facts-about-americas-for-profit-prison-industry/.;,citation_journal_title=Truthout (blog;">
-<meta name="citation_reference" content="citation_title=California department of corrections &amp;amp;amp; rehabilitation;,citation_publication_date=2022;,citation_cover_date=2022;,citation_year=2022;,citation_fulltext_html_url=https://www.cdcr.ca.gov/regulations/wp-content/uploads/sites/171/2022/03/CDCR-DOM_2022.pdf.;">
-<meta name="citation_reference" content="citation_title=Cal. Penal code § 2700’;,citation_author=California Legislature n.d.-a;,citation_fulltext_html_url=https://california.public.law/codes/ca_penal_code_section_2700.;">
-<meta name="citation_reference" content="citation_title=Cal. Penal code § 2933’;,citation_author=California Legislature n.d.-a;,citation_fulltext_html_url=https://california.public.law/codes/ca_penal_code_section_2933.;">
-<meta name="citation_reference" content="citation_title=California rules of court: Title four rule 4.410’;,citation_fulltext_html_url=https://www.courts.ca.gov/cms/rules/index.cfm?title=four&amp;amp;amp;linkid=rule4_410.;">
-<meta name="citation_reference" content="citation_title=The portuguese empire, 1100–1932’;,citation_author=Timothy J. Coates;,citation_editor=Clare Anderson;,citation_publication_date=2018;,citation_cover_date=2018;,citation_year=2018;,citation_inbook_title=A global history of convicts and penal colonies;">
-<meta name="citation_reference" content="citation_fulltext_html_url=http://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm.;">
-<meta name="citation_reference" content="citation_title=An audit report on agribusiness at the department of criminal justice’;,citation_author=Lisa R. Collier;,citation_publication_date=2021;,citation_cover_date=2021;,citation_year=2021;,citation_fulltext_html_url=https://sao.texas.gov/Reports/Main/21-016.pdf.;,citation_technical_report_institution=Texas State Auditor’s Office;">
-<meta name="citation_reference" content="citation_title=Prison work and the right to fair pay’;,citation_author=Hugh Collins;,citation_publication_date=2023;,citation_cover_date=2023;,citation_year=2023;">
-<meta name="citation_reference" content="citation_title=Effectiveness of interventions to improve employment for people released from prison: Systematic review and meta-analysis’;,citation_author=Catriona Connell;,citation_author=Mary Birken;,citation_author=Hannah Carver;,citation_author=Tamara Brown;,citation_author=Jessica Greenhalgh;,citation_publication_date=2023;,citation_cover_date=2023;,citation_year=2023;,citation_fulltext_html_url=https://doi.org/10.1186/s40352-023-00217-w.;,citation_issue=1;,citation_doi=10.1186/s40352-023-00217-w.;,citation_volume=11;,citation_journal_title=Health &amp;amp;amp; Justice;">
-<meta name="citation_reference" content="citation_title=European prison rules;,citation_editor=undefined ed.;,citation_publication_date=2006;,citation_cover_date=2006;,citation_year=2006;,citation_inbook_title=Council of europe;">
-<meta name="citation_reference" content="citation_title=The effect of private sector work opportunities in prison on labor market outcomes of the formerly incarcerated’;,citation_author=Robynn Cox;,citation_publication_date=2016;,citation_cover_date=2016;,citation_year=2016;,citation_fulltext_html_url=https://doi.org/10.1007/s12122-016-9229-0.;,citation_issue=4;,citation_doi=10.1007/s12122-016-9229-0.;,citation_volume=37;,citation_journal_title=Journal of Labor Research;">
-<meta name="citation_reference" content="citation_title=The myth of prison work’. 3. Restorative prisons project discussion paper;,citation_author=Andrew Coyle;,citation_publication_date=2001;,citation_cover_date=2001;,citation_year=2001;">
-<meta name="citation_reference" content="citation_title=Life imprisonment from young adulthood: Adaptation, identity, time;,citation_author=Ben Crewe;,citation_author=Susie Hulley;,citation_author=Serena Wright;,citation_publication_date=2020;,citation_cover_date=2020;,citation_year=2020;">
-<meta name="citation_reference" content="citation_title=The beginnings of transportation in western australia: Banishment, forced labour, and punishment at the aboriginal prison on rottnest island before 1850’;,citation_author=Ann Curthoys;,citation_publication_date=2021;,citation_cover_date=2021;,citation_year=2021;,citation_fulltext_html_url=https://doi.org/10.3316/informit.426415565870359.;,citation_issue=March;,citation_doi=10.3316/informit.426415565870359.;,citation_volume=34;,citation_journal_title=Studies in Western Australian History;">
-<meta name="citation_reference" content="citation_title=Dados estatísticos do sistema penitenciário;,citation_fulltext_html_url=https://www.gov.br/senappen/pt-br/servicos/sisdepen/sisdepen.;">
-<meta name="citation_reference" content="citation_title=Prison labour in colonial india: A case study of assam’;,citation_author=Dimpy Das;,citation_author=Barnali Sarma;,citation_publication_date=2020;,citation_cover_date=2020;,citation_year=2020;,citation_fulltext_html_url=https://doi.org/10.20896/saci.v8i1.621.;,citation_issue=1;,citation_doi=10.20896/saci.v8i1.621.;,citation_volume=8;,citation_journal_title=Space and Culture, India;">
-<meta name="citation_reference" content="citation_title=Sentencing review northern ireland: A public consultation’;,citation_author=Department Justice;,citation_publication_date=2019;,citation_cover_date=2019;,citation_year=2019;,citation_fulltext_html_url=https://www.justice-ni.gov.uk/sites/default/files/consultations/justice/sentencing-review-northern-ireland-consultation.pdf.;">
-<meta name="citation_reference" content="citation_title=The prison litigation reform act: A threat to civil rights’;,citation_author=David C. Fathi;,citation_publication_date=2011;,citation_cover_date=2011;,citation_year=2011;,citation_fulltext_html_url=https://doi.org/10.1525/fsr.2012.24.4.260.;,citation_issue=4;,citation_doi=10.1525/fsr.2012.24.4.260.;,citation_volume=24;,citation_journal_title=Federal Sentencing Reporter;">
-<meta name="citation_reference" content="citation_fulltext_html_url=https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2021/Decreto/D10822.htm#art11.;">
-<meta name="citation_reference" content="citation_title=Prison laborers are paid pennies to maintain the prisons they’re incarcerated in’;,citation_author=April Fisher;,citation_author=Diana Kennedy;,citation_publication_date=2021;,citation_cover_date=2021;,citation_year=2021;,citation_fulltext_html_url=https://truthout.org/articles/prison-laborers-are-paid-pennies-to-maintain-the-prisons-theyre-incarcerated-in/.;,citation_journal_title=Truthout (blog;">
-<meta name="citation_reference" content="citation_title=Emancipate the FLSA: Transform the harsh economic reality of working inmates’;,citation_author=Patrice A. Fulcher;,citation_publication_date=2015;,citation_cover_date=2015;,citation_year=2015;,citation_fulltext_html_url=https://scholarship.law.stjohns.edu/jcred/vol27/iss4/4.;,citation_issue=4;,citation_volume=27;,citation_journal_title=Journal of Civil Rights and Economic Development;">
-<meta name="citation_reference" content="citation_title=Punishment and welfare: A history of penal strategies;,citation_author=David Garland;,citation_publication_date=2018;,citation_cover_date=2018;,citation_year=2018;">
-<meta name="citation_reference" content="citation_title=Sandpiles of dignity: Labor status and boundary-making in the contemporary american prison’;,citation_author=Michael Gibson-Light;,citation_publication_date=2020;,citation_cover_date=2020;,citation_year=2020;,citation_fulltext_html_url=https://doi.org/10.7758/rsf.2020.6.1.09.;,citation_issue=1;,citation_doi=10.7758/rsf.2020.6.1.09.;,citation_volume=6;,citation_journal_title=RSF: The Russell Sage Foundation Journal of the Social Sciences;">
-<meta name="citation_reference" content="citation_title=Orange-collar labor: Work and inequality in prison;,citation_author=Michael Gibson-Light;,citation_publication_date=2023;,citation_cover_date=2023;,citation_year=2023;">
-<meta name="citation_reference" content="citation_title=Coerced: Work under threat of punishment;,citation_author=Erin Hatton;,citation_publication_date=2020;,citation_cover_date=2020;,citation_year=2020;">
-<meta name="citation_reference" content="citation_title=Labor and punishment: Work in and out of prison;,citation_editor=Erin Elizabeth Hatton;,citation_publication_date=2021;,citation_cover_date=2021;,citation_year=2021;">
-<meta name="citation_reference" content="citation_title=Prisoners;,citation_author=H. M. Prison;,citation_author=Probation Service;,citation_author=Ministry Justice;,citation_publication_date=2016;,citation_cover_date=2016;,citation_year=2016;,citation_fulltext_html_url=https://www.gov.uk/government/publications/deducting-money-from-prisoner-wages-psi-762011.;,citation_inbook_title=Earnings act 1996 (PSI 76/2011)’;">
-<meta name="citation_reference" content="citation_title=Paying prisoners for work and other activities (PSO 4460)’;,citation_author=H. M. Prison;,citation_publication_date=2020;,citation_cover_date=2020;,citation_year=2020;,citation_fulltext_html_url=https://www.gov.uk/government/publications/paying-prisoners-for-work-and-other-activities-pso-4460.;">
-<meta name="citation_reference" content="citation_title=Brazil | world prison brief’. World prison brief;,citation_author=I. C. P. R. n.d;,citation_fulltext_html_url=https://www.prisonstudies.org/country/brazil.;">
-<meta name="citation_reference" content="citation_title=Convention C029 - forced labour convention, 1930;,citation_author=International Labour Organisation;,citation_publication_date=1930;,citation_cover_date=1930;,citation_year=1930;,citation_fulltext_html_url=https://www.ilo.org/dyn/normlex/en/f?p=NORMLEXPUB:12100:0::NO::P12100_ILO_CODE:C029.;">
-<meta name="citation_reference" content="citation_title=Convention C105 - abolition of forced labour convention, 1957;,citation_author=International Labour Organisation;,citation_publication_date=1957;,citation_cover_date=1957;,citation_year=1957;,citation_fulltext_html_url=https://www.ilo.org/dyn/normlex/en/f?p=NORMLEXPUB:12100:::NO:12100:P12100_ILO_CODE:C105:NO.;">
-<meta name="citation_reference" content="citation_title=Combating forced labour - a handbook for employers &amp;amp;amp; business: 2 - employers’ frequently asked questions. Web pdf vols;,citation_author=International Labour Organisation;,citation_publication_date=2015;,citation_cover_date=2015;,citation_year=2015;,citation_fulltext_html_url=https://www.ilo.org/wcmsp5/groups/public/---ed_norm/---declaration/documents/instructionalmaterial/wcms_099624.pdf.;">
-<meta name="citation_reference" content="citation_title=Observation (CEACR) - adopted 2020, published 109th ILC session;,citation_publication_date=2021;,citation_cover_date=2021;,citation_year=2021;,citation_fulltext_html_url=https://www.ilo.org/dyn/normlex/en/f?p=NORMLEXPUB:13100:0::NO::P13100_COMMENT_ID:4059792.;,citation_issue=29;,citation_journal_title=- United Kingdom of Great Britain and Northern Ireland (Ratification: 1931), Protocol of 2014 to the Forced Labour Convention, 1930 - United Kingdom of Great Britain and Northern Ireland (Ratification;">
-<meta name="citation_reference" content="citation_title=Arizona changed how it sells prisoners to companies. The state raked in millions, but workers were neglected’;,citation_author=Joseph Darius Jaafari;,citation_author=Jimmy Jenkins;,citation_author=Justin Price;,citation_author=Geoff Hing;,citation_publication_date=2022;,citation_cover_date=2022;,citation_year=2022;,citation_fulltext_html_url=https://www.azcentral.com/in-depth/news/local/arizona-investigations/2022/07/18/arizona-rakes-in-millions-from-prison-labor/9724295002/.;,citation_journal_title=Arizona Republic;">
-<meta name="citation_reference" content="citation_title=Title VII protections for inmates: A model approach for safeguarding civil rights in america’s prisons’;,citation_author=Jackson Taylor Kirklin;,citation_publication_date=2011;,citation_cover_date=2011;,citation_year=2011;,citation_fulltext_html_url=https://heinonline.org/HOL/Page?handle=hein.journals/clr111&amp;amp;amp;id=1070&amp;div=&amp;collection=.;,citation_issue=1048;,citation_volume=111;,citation_journal_title=Columbia Law Review;">
-<meta name="citation_reference" content="citation_title=Race, work history, and the employment recidivism relationship’;,citation_author=Simon G. Kolbeck;,citation_author=Paul E. Bellair;,citation_author=Steven Lopez;,citation_publication_date=2022;,citation_cover_date=2022;,citation_year=2022;,citation_fulltext_html_url=https://doi.org/10.1111/1745-9125.12317.;,citation_issue=4;,citation_doi=10.1111/1745-9125.12317.;,citation_volume=60;,citation_journal_title=Criminology;">
-<meta name="citation_reference" content="citation_title=Labor partnership: PIE programs | arizona correctional industries’. N.d. Arizona correctional industries;,citation_fulltext_html_url=https://aci.az.gov/labor-partnership-pie-programs/.;">
-<meta name="citation_reference" content="citation_title=Post-prison employment quality and future criminal justice contact’;,citation_author=Joe LaBriola;,citation_publication_date=2020;,citation_cover_date=2020;,citation_year=2020;,citation_fulltext_html_url=https://doi.org/10.7758/rsf.2020.6.1.07.;,citation_doi=10.7758/rsf.2020.6.1.07.;,citation_journal_title=RSF: The Russell Sage Foundation Journal of the Social Sciences;">
-<meta name="citation_reference" content="citation_title=The search for a workable standard for when fair labor standards act coverage should be extended to prisoner workers’;,citation_author=Matthew J. Lang;,citation_publication_date=2002;,citation_cover_date=2002;,citation_year=2002;,citation_fulltext_html_url=https://heinonline.org/HOL/P?h=hein.journals/upjlel5&amp;amp;amp;i=199.;,citation_issue=1;,citation_volume=5;,citation_journal_title=University of Pennsylvania Journal of Labor and Employment Law;">
-<meta name="citation_reference" content="citation_title=Prison labour, slavery, and the state’;,citation_author=Genevieve LeBaron;,citation_editor=Laura Brace;,citation_editor=Julia O.’Connell Davidson;,citation_publication_date=2018;,citation_cover_date=2018;,citation_year=2018;,citation_fulltext_html_url=https://doi.org/10.1007/978-3-319-90623-2_6.;,citation_doi=10.1007/978-3-319-90623-2_6.;,citation_inbook_title=Revisiting slavery and antislavery: Towards a critical analysis;">
-<meta name="citation_reference" content="citation_title=Lei de execução penal’;,citation_fulltext_html_url=https://codigos.vlex.com.br/vid/lei-penal-39115397.;">
-<meta name="citation_reference" content="citation_title=Captive workers’;,citation_author=Virginia Mantouvalou;,citation_publication_date=2023;,citation_cover_date=2023;,citation_year=2023;,citation_inbook_title=Structural injustice and workers’ rights;">
-<meta name="citation_reference" content="citation_title=Industrial relations and inmate labor’;,citation_author=Ray Marshall;,citation_editor=Paula B. Voos;,citation_publication_date=2001;,citation_cover_date=2001;,citation_year=2001;,citation_conference_title=Industrial relations research association series, proceedings. INDUSTRIAL RELATIONS RESEARCH ASSOCIATION SERIES;,citation_conference=Industrial Relations Research Association;">
-<meta name="citation_reference" content="citation_title=“I do enjoy the work, but i think the wages in the jails are shocking”: Analysing prisoner wages as a pain of imprisonment using foucault’s artifice’;,citation_author=Matthew Maycock;,citation_author=Daniel McGregor;,citation_publication_date=2023;,citation_cover_date=2023;,citation_year=2023;,citation_fulltext_html_url=https://doi.org/10.1177/26326663231170767.;,citation_doi=10.1177/26326663231170767.;,citation_journal_title=Incarceration;">
-<meta name="citation_reference" content="citation_title=The effects of vocational education on recidivism and employment among individuals released before and during the COVID-19 pandemic’;,citation_author=Susan McNeeley;,citation_publication_date=2023;,citation_cover_date=2023;,citation_year=2023;,citation_fulltext_html_url=https://doi.org/10.1177/0306624X231159886.;,citation_issue=15;,citation_doi=10.1177/0306624X231159886.;,citation_volume=67;,citation_journal_title=International Journal of Offender Therapy and Comparative Criminology;">
-<meta name="citation_reference" content="citation_title=Halfway home: Race, punishment, and the afterlife of mass incarceration;,citation_author=Reuben Jonathan Miller;,citation_publication_date=2021;,citation_cover_date=2021;,citation_year=2021;">
-<meta name="citation_reference" content="citation_title=On the international labour organization and prison labour: An invitation to recalibrate’;,citation_author=Faina Milman-Sivan;,citation_author=Yair Sagy;,citation_publication_date=2020;,citation_cover_date=2020;,citation_year=2020;,citation_fulltext_html_url=https://doi.org/10.2139/ssrn.3695490.;,citation_issue=4;,citation_doi=10.2139/ssrn.3695490.;,citation_volume=159;,citation_journal_title=International Labour Review;">
-<meta name="citation_reference" content="citation_title=Education and employment strategy;,citation_author=Ministry Justice;,citation_publication_date=2018;,citation_cover_date=2018;,citation_year=2018;,citation_volume=9621;,citation_journal_title=Cm;,citation_publisher=Ministry of Justice;">
-<meta name="citation_reference" content="citation_title=Prisons strategy white paper. Command papers, CP 581;,citation_author=Ministry Justice;,citation_publication_date=2021;,citation_cover_date=2021;,citation_year=2021;,citation_fulltext_html_url=https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1038765/prisons-strategy-white-paper.pdf.;">
-<meta name="citation_reference" content="citation_title=Prisoners: Employment | question for ministry of justice UIN 146987, tabled on 17 february 2023’;,citation_author=Ministry Justice;,citation_publication_date=2023;,citation_cover_date=2023;,citation_year=2023;,citation_fulltext_html_url=https://questions-statements.parliament.uk/written-questions/detail/2023-02-17/146987.;,citation_journal_title=UK Parliament;">
-<meta name="citation_reference" content="citation_title=Prisoners: Pay | question for ministry of justice UIN 146988, tabled on 17 february 2023’;,citation_author=Ministry Justice;,citation_publication_date=2023;,citation_cover_date=2023;,citation_year=2023;,citation_fulltext_html_url=https://questions-statements.parliament.uk/written-questions/detail/2023-02-17/146988.;,citation_journal_title=UK Parliament;">
-<meta name="citation_reference" content="citation_title=Prisoners: Pay | question for ministry of justice UIN 146989, tabled on 17 february 2023’;,citation_author=Ministry Justice;,citation_publication_date=2023;,citation_cover_date=2023;,citation_year=2023;,citation_fulltext_html_url=https://questions-statements.parliament.uk/written-questions/detail/2023-02-17/146989.;,citation_journal_title=UK Parliament;">
-<meta name="citation_reference" content="citation_title=Freedom of information response;,citation_author=Ministry Justice;,citation_publication_date=2018;,citation_cover_date=2018;,citation_year=2018;,citation_fulltext_html_url=https://www.whatdotheyknow.com/request/prisoner_wages/response/1252372/attach/3/FOI%20180923005%20Full%20Disclosure.pdf?cookie_passthrough=1.;">
-<meta name="citation_reference" content="citation_title=Incentives policy framework’;,citation_author=Ministry Justice;,citation_author=H. M. Prison;,citation_author=Probation Service;,citation_publication_date=2019;,citation_cover_date=2019;,citation_year=2019;,citation_fulltext_html_url=https://www.gov.uk/government/publications/incentives-policy-framework.;">
-<meta name="citation_reference" content="citation_title=GOV.UK;,citation_author=National Minimum Wage;,citation_author=National Living Wage Rates’ n.d;,citation_fulltext_html_url=https://www.gov.uk/national-minimum-wage-rates.;">
-<meta name="citation_reference" content="citation_title=Health and safety arrangements for workplace inspection: PSI 36/2015’;,citation_author=National Offender Management Service;,citation_author=Ministry Justice;,citation_publication_date=2015;,citation_cover_date=2015;,citation_year=2015;,citation_fulltext_html_url=https://webarchive.nationalarchives.gov.uk/20200701105739/http://www.justice.gov.uk/downloads/offenders/psipso/psi-2015/psi-36-2015-hands-workplace-inspection.pdf.;">
-<meta name="citation_reference" content="citation_title=No end in sight: America’s enduring reliance on life imprisonment’;,citation_author=Ashley Nellis;,citation_publication_date=2021;,citation_cover_date=2021;,citation_year=2021;,citation_fulltext_html_url=https://www.sentencingproject.org/wp-content/uploads/2021/02/No-End-in-Sight-Americas-Enduring-Reliance-on-Life-Imprisonment.pdf.;">
-<meta name="citation_reference" content="citation_title=New futures network;,citation_fulltext_html_url=https://newfuturesnetwork.gov.uk/resources/.;,citation_journal_title=New Futures Network;">
-<meta name="citation_reference" content="citation_title=Comentários à lei de execução penal;,citation_author=A. Nunes;,citation_publication_date=2016;,citation_cover_date=2016;,citation_year=2016;">
-<meta name="citation_reference" content="citation_title=Women’s post‐release experiences in the u.s: Recidivism and re‐entry’;,citation_author=Patricia O’Brien;,citation_author=Robin Bates;,citation_publication_date=2005;,citation_cover_date=2005;,citation_year=2005;,citation_fulltext_html_url=https://doi.org/10.1080/17449200600554579.;,citation_issue=2/3/4;,citation_doi=10.1080/17449200600554579.;,citation_volume=1;,citation_journal_title=International Journal of Prisoner Health;">
-<meta name="citation_reference" content="citation_title=Standard interpretation: OSHA does not have jurisdiction over state employees or inmates’;,citation_author=Occupational Safety;,citation_author=Health Administration;,citation_publication_date=1992;,citation_cover_date=1992;,citation_year=1992;,citation_fulltext_html_url=https://www.osha.gov/laws-regs/standardinterpretations/1992-12-16-1.;,citation_journal_title=United States Department of Labor | Occupational Safety and Health Administration;">
-<meta name="citation_reference" content="citation_title=“I am a person who works”: The stigmatised prisoner identity and the work self as redeemer’;,citation_author=Jenna Pandeli;,citation_publication_date=2018;,citation_cover_date=2018;,citation_year=2018;,citation_fulltext_html_url=https://uwe-repository.worktribe.com/output/861145.;">
-<meta name="citation_reference" content="citation_title=The nurturing of “good” capitalists: Prisoners and private prison labour’;,citation_author=Jenna Pandeli;,citation_publication_date=2018;,citation_cover_date=2018;,citation_year=2018;,citation_fulltext_html_url=https://doi.org/10.5465/ambpp.2018.14696abstract.;,citation_doi=10.5465/ambpp.2018.14696abstract.;,citation_conference_title=Academy of management proceedings;">
-<meta name="citation_reference" content="citation_title=Between the market and the state: The problem of prison labor in the new deal’;,citation_author=Matthew Pehl;,citation_publication_date=2019;,citation_cover_date=2019;,citation_year=2019;,citation_fulltext_html_url=https://doi.org/10.1215/15476715-7323746.;,citation_doi=10.1215/15476715-7323746.;,citation_journal_title=Labor;">
-<meta name="citation_reference" content="citation_author=Política Nacional Trabalho No Âmbito Do Sistema Prisional;,citation_fulltext_html_url=https://www.planalto.gov.br/ccivil_03/_Ato2015-2018/2018/Decreto/D9630.htm.;">
-<meta name="citation_reference" content="citation_title=Down before they go in: A study on pre-prison labour market attachment’;,citation_author=Anke Ramakers;,citation_author=Johan Wilsem;,citation_author=Paul Nieuwbeerta;,citation_author=Anja Dirkzwager;,citation_publication_date=2015;,citation_cover_date=2015;,citation_year=2015;,citation_fulltext_html_url=https://doi.org/10.1007/s10610-014-9234-x.;,citation_doi=10.1007/s10610-014-9234-x.;,citation_journal_title=European Journal on Criminal Policy and Research;">
-<meta name="citation_reference" content="citation_title=From hard labor to market discipline: The political economy of prison work, 1974 to 2022’;,citation_author=Adam Reich;,citation_publication_date=2024;,citation_cover_date=2024;,citation_year=2024;,citation_fulltext_html_url=https://doi.org/10.1177/00031224231221741.;,citation_doi=10.1177/00031224231221741.;,citation_journal_title=American Sociological Review;">
-<meta name="citation_reference" content="citation_title=How private equity is turning public prisons into big profits’;,citation_author=Tim Requarth;,citation_publication_date=2019;,citation_cover_date=2019;,citation_year=2019;,citation_fulltext_html_url=https://www.thenation.com/article/archive/prison-privatization-private-equity-hig/.;">
-<meta name="citation_reference" content="citation_title=The impact of federal prison industries employment on the recidivism outcomes of female inmates’;,citation_author=Kerry M. Richmond;,citation_publication_date=2014;,citation_cover_date=2014;,citation_year=2014;,citation_fulltext_html_url=https://doi.org/10.1080/07418825.2012.668924.;,citation_issue=4;,citation_doi=10.1080/07418825.2012.668924.;,citation_volume=31;,citation_journal_title=Justice Quarterly;">
-<meta name="citation_reference" content="citation_title=Training inmates through industrial work participation and vocational and apprenticeship instruction’;,citation_author=William G. Saylor;,citation_author=Gerald G. Gaes;,citation_publication_date=1997;,citation_cover_date=1997;,citation_year=1997;,citation_fulltext_html_url=https://www.bop.gov/resources/research_projects/published_reports/recidivism/oreprprep_cmq.pdf.;,citation_issue=2;,citation_volume=1;,citation_journal_title=Corrections Management Quarterly;">
-<meta name="citation_reference" content="citation_title=The prisons and young offenders institutions (scotland) rules;,citation_author=Scottish Parliament;,citation_publication_date=2011;,citation_cover_date=2011;,citation_year=2011;,citation_fulltext_html_url=https://www.legislation.gov.uk/ssi/2011/331/contents.;">
-<meta name="citation_reference" content="citation_title=Principles and purposes of sentencing: Sentencing guideline’;,citation_author=Scottish Sentencing Council;,citation_publication_date=2018;,citation_cover_date=2018;,citation_year=2018;,citation_fulltext_html_url=https://www.scottishsentencingcouncil.org.uk/media/1964/guideline-principles-and-purposes-of-sentencing.pdf.;">
-<meta name="citation_reference" content="citation_title=Relatório de informações penais (RELIPEN) - 1o semestre 2023’. Sistema nacional de informações penais;,citation_author=S. E. C. R. E. T. A. R. I. A. N. A. C. I. O. N. A. L. D. E. I. N. F. O. R. M. A. Ç. Õ. E. S. PENAIS;,citation_publication_date=2023;,citation_cover_date=2023;,citation_year=2023;,citation_fulltext_html_url=https://www.gov.br/senappen/pt-br/servicos/sisdepen/relatorios/relipen/relipen-1-semestre-de-2023.pdf.;">
-<meta name="citation_reference" content="citation_title=Bifurcation nation: American penal policy in late mass incarceration’;,citation_author=Christopher Seeds;,citation_publication_date=2017;,citation_cover_date=2017;,citation_year=2017;,citation_fulltext_html_url=https://doi.org/10.1177/1462474516673822.;,citation_issue=5;,citation_doi=10.1177/1462474516673822.;,citation_volume=19;,citation_journal_title=Punishment &amp;amp;amp; Society;">
-<meta name="citation_reference" content="citation_title=In the shadows: A review of the research on plea bargaining’;,citation_author=Ram Subramanian;,citation_author=Leon Digard;,citation_author=Melvin Washington;,citation_author=Stephanie Sorage;,citation_publication_date=2020;,citation_cover_date=2020;,citation_year=2020;,citation_fulltext_html_url=https://safetyandjusticechallenge.org/resources/in-the-shadows-a-review-of-the-research-on-plea-bargaining/.;">
-<meta name="citation_reference" content="citation_title=Employer aversion to criminal records: An experimental study of mechanisms’;,citation_author=Naomi F. Sugie;,citation_author=Noah D. Zatz;,citation_author=Dallas Augustine;,citation_publication_date=2020;,citation_cover_date=2020;,citation_year=2020;,citation_fulltext_html_url=https://doi.org/10.1111/1745-9125.12228.;,citation_issue=1;,citation_doi=10.1111/1745-9125.12228.;,citation_volume=58;,citation_journal_title=Criminology;">
-<meta name="citation_reference" content="citation_author=Supremo Tribunal Federal;,citation_issue=107.701;,citation_journal_title=Habeas Corpus;">
-<meta name="citation_reference" content="citation_title=Barred: Labor market dynamics and human capital development among people on probation and parole’;,citation_author=Bryan L. Sykes;,citation_author=Meghan Ballard;,citation_author=Daniela Kaiser;,citation_author=J.Amanda Sharry Vicente Celestino Mata;,citation_author=Justin Sola;,citation_publication_date=2022;,citation_cover_date=2022;,citation_year=2022;,citation_fulltext_html_url=https://doi.org/10.1177/00027162221099291.;,citation_issue=1;,citation_doi=10.1177/00027162221099291.;,citation_volume=701;,citation_journal_title=The Annals of the American Academy of Political and Social Science;">
-<meta name="citation_reference" content="citation_title=Long sentences by the numbers’;,citation_author=Task Force Long Sentences;,citation_publication_date=2022;,citation_cover_date=2022;,citation_year=2022;,citation_fulltext_html_url=https://counciloncj.foleon.com/tfls/long-sentences-by-the-numbers/.;">
-<meta name="citation_reference" content="citation_title=Manufacturing, agribusiness and logistics division | facilities and operations’;,citation_fulltext_html_url=https://www.tdcj.texas.gov/divisions/mal/fac_oper.html#tci.;,citation_publisher=Texas Department of Criminal Justice;">
-<meta name="citation_reference" content="citation_title=Tex. Gov’t code § 497.099 – participation in work program required’;,citation_fulltext_html_url=https://texas.public.law/statutes/tex._gov&amp;amp;amp;#039;t_code_section_497.099.;">
-<meta name="citation_reference" content="citation_title=Tex. Gov’t code § 498.003 – accrual of good conduct time’;,citation_fulltext_html_url=https://texas.public.law/statutes/tex._gov&amp;amp;amp;#039;t_code_section_498.003.;">
-<meta name="citation_reference" content="citation_title=Tex. Labor code § 501.024 – exclusions from coverage’;,citation_fulltext_html_url=https://texas.public.law/statutes/tex._labor_code_section_501.024.;">
-<meta name="citation_reference" content="citation_title=Texas penal code § 1.02 – objectives of code’;,citation_fulltext_html_url=https://texas.public.law/statutes/tex._penal_code_section_1.02.;">
-<meta name="citation_reference" content="citation_title=The clink charity announces the launch of clink kitchens’;,citation_author=The Clink Charity;,citation_publication_date=2021;,citation_cover_date=2021;,citation_year=2021;,citation_fulltext_html_url=https://theclinkcharity.org/news/the-clink-charity-announces-the-launch-of-clink-kitchens.;,citation_inbook_title=The clink charity;">
-<meta name="citation_reference" content="citation_title=Prison act (1952 c;,citation_author=U. K. Parliament;,citation_publication_date=1952;,citation_cover_date=1952;,citation_year=1952;,citation_fulltext_html_url=https://www.legislation.gov.uk/ukpga/Geo6and1Eliz2/15-16/52/contents.;">
-<meta name="citation_reference" content="citation_title=Prison act (northern ireland;,citation_author=U. K. Parliament;,citation_publication_date=1953;,citation_cover_date=1953;,citation_year=1953;,citation_fulltext_html_url=https://www.legislation.gov.uk/apni/1953/18/contents.;">
-<meta name="citation_reference" content="citation_title=Prisons (scotland) act (1989 c.45;,citation_author=U. K. Parliament;,citation_publication_date=1989;,citation_cover_date=1989;,citation_year=1989;,citation_fulltext_html_url=https://www.legislation.gov.uk/ukpga/1989/45/contents.;">
-<meta name="citation_reference" content="citation_title=The prison and young offenders centre (amendment) rules (northern ireland;,citation_author=U. K. Parliament;,citation_publication_date=1995;,citation_cover_date=1995;,citation_year=1995;,citation_fulltext_html_url=https://www.legislation.gov.uk/nisr/1995/264/made.;">
-<meta name="citation_reference" content="citation_title=Prisoners’ earnings act;,citation_author=U. K. Parliament;,citation_publication_date=1996;,citation_cover_date=1996;,citation_year=1996;,citation_fulltext_html_url=https://www.legislation.gov.uk/ukpga/1996/33/contents.;">
-<meta name="citation_reference" content="citation_title=The prison rules;,citation_author=U. K. Parliament;,citation_publication_date=1999;,citation_cover_date=1999;,citation_year=1999;,citation_fulltext_html_url=https://www.legislation.gov.uk/uksi/1999/728/contents/made.;">
-<meta name="citation_reference" content="citation_title=Sentencing act (2020 c.17;,citation_author=U. K. Parliament;,citation_publication_date=2020;,citation_cover_date=2020;,citation_year=2020;,citation_fulltext_html_url=https://www.legislation.gov.uk/ukpga/2020/17.;">
-<meta name="citation_reference" content="citation_title=The united nations standard minimum rules for the treatment of prisoners (’the nelson mandela rules’;,citation_author=United Nations General Assembly;,citation_publication_date=2015;,citation_cover_date=2015;,citation_year=2015;,citation_fulltext_html_url=http://www.unodc.org/documents/justice-and-prison-reform/GA-RESOLUTION/E_ebook.pdf.;">
-<meta name="citation_reference" content="citation_title=Issue analysis: U.s. Ratification of ILO core labor standards’;,citation_author=U. S.Council International Business;,citation_publication_date=2007;,citation_cover_date=2007;,citation_year=2007;,citation_fulltext_html_url=https://www.uscib.org/docs/US_Ratification_of_ILO_Core_Conventions.pdf.;">
-<meta name="citation_reference" content="citation_title=Wages and the fair labor standards act’;,citation_author=U. S.Department date;,citation_fulltext_html_url=https://www.dol.gov/agencies/whd/flsa.;,citation_publisher=U.S. Department of Labor;">
-<meta name="citation_reference" content="citation_title=England and wales’;,citation_author=Jon Vagg;,citation_author=Ursula Smartt;,citation_editor=Dirk Zyl Smit;,citation_editor=Frieder Dünkel;,citation_publication_date=2018;,citation_cover_date=2018;,citation_year=2018;,citation_fulltext_html_url=https://doi.org/10.4324/9780429426872.;,citation_issue=ued);,citation_doi=10.4324/9780429426872.;,citation_journal_title=Prison Labour: Salvation or Slavery? International Perspectives;,citation_publisher=Routledge;">
-<meta name="citation_reference" content="citation_title=How US prison labour pads corporate profits at taxpayers’ expense’;,citation_author=Sadhbh Walshe;,citation_publication_date=2012;,citation_cover_date=2012;,citation_year=2012;,citation_fulltext_html_url=https://www.theguardian.com/commentisfree/2012/jul/06/prison-labor-pads-corporate-profits-taxpayers-expense.;,citation_journal_title=The Guardian;">
-<meta name="citation_reference" content="citation_title=Citizenship on probation: Understanding the labour market exclusion of criminalized people in scotland’;,citation_author=Beth Weaver;,citation_author=Cara Jardine;,citation_publication_date=2022;,citation_cover_date=2022;,citation_year=2022;,citation_fulltext_html_url=https://doi.org/10.1177/02645505221105400.;,citation_issue=3;,citation_doi=10.1177/02645505221105400.;,citation_volume=69;,citation_journal_title=Probation Journal;">
-<meta name="citation_reference" content="citation_title=Review of review of from black power to prison power: The making of jones v;,citation_author=Tryon P. Woods;,citation_publication_date=2013;,citation_cover_date=2013;,citation_year=2013;,citation_fulltext_html_url=https://doi.org/10.1111/lasr.12026.;,citation_doi=10.1111/lasr.12026.;,citation_journal_title=North Carolina Prisoners’ Labor Union;">
-<meta name="citation_reference" content="citation_title=Workers’ right to refuse dangerous work | occupational safety and health administration’;,citation_fulltext_html_url=https://www.osha.gov/workers/right-to-refuse.;">
-<meta name="citation_reference" content="citation_title=Working at the boundaries of markets: Prison labor and the economic dimension of employment relationships’;,citation_author=Noah D. Zatz;,citation_publication_date=2008;,citation_cover_date=2008;,citation_year=2008;,citation_fulltext_html_url=https://heinonline.org/HOL/P?h=hein.journals/vanlr61&amp;amp;amp;i=869.;,citation_journal_title=Vanderbilt Law Review;">
-<meta name="citation_reference" content="citation_title=Get to work or go to jail: State violence and the racialized production of precarious work’;,citation_author=Noah D. Zatz;,citation_publication_date=2020;,citation_cover_date=2020;,citation_year=2020;,citation_fulltext_html_url=https://doi.org/10.1017/lsi.2019.56.;,citation_doi=10.1017/lsi.2019.56.;,citation_journal_title=Law &amp;amp;amp; Social Inquiry;">
-<meta name="citation_reference" content="citation_title=The carceral state at work: Exclusion, coercion, and subordinated inclusion’;,citation_author=Noah D. Zatz;,citation_editor=Alan Bogg;,citation_editor=Jennifer Collins;,citation_editor=Mark Freedland;,citation_editor=Jonathan Herring;,citation_publication_date=2020;,citation_cover_date=2020;,citation_year=2020;,citation_fulltext_html_url=https://doi.org/10.1093/oso/9780198836995.003.0025.;,citation_doi=10.1093/oso/9780198836995.003.0025.;,citation_inbook_title=Criminality at work;">
-<meta name="citation_reference" content="citation_title=Conclusion: Prison labour - salvation or slavery?;,citation_author=Zyl Smit;,citation_author=Dirk van;,citation_author=Frieder Dünkel;,citation_editor=Dirk Zyl Smit;,citation_editor=Frieder Dünkel;,citation_publication_date=2018;,citation_cover_date=2018;,citation_year=2018;,citation_fulltext_html_url=https://doi.org/10.4324/9780429426872.;,citation_issue=ued);,citation_doi=10.4324/9780429426872.;,citation_journal_title=Prison Labour: Salvation or Slavery? International Perspectives;,citation_publisher=Routledge;">
-<meta name="citation_reference" content="citation_title=The paradox of scottish life imprisonment’;,citation_author=Zyl Smit;,citation_author=Dirk van;,citation_author=Katrina Morrison;,citation_publication_date=2020;,citation_cover_date=2020;,citation_year=2020;,citation_fulltext_html_url=https://doi.org/10.1163/15718174-02801004.;,citation_issue=1;,citation_doi=10.1163/15718174-02801004.;,citation_volume=28;,citation_journal_title=European Journal of Crime, Criminal Law and Criminal Justice;">
 </head>
 
-<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -280,6 +165,7 @@ cookieconsent.run({
       for (let i=0; i < toggles.length; i++) {
         const toggle = toggles[i];
         if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
           if (alternate) {
             toggle.classList.add("alternate");
           } else {
@@ -309,13 +195,19 @@ cookieconsent.run({
       manageTransitions('#quarto-margin-sidebar .nav-link', true);
       // Switch the toggles
       setColorSchemeToggle(alternate)
-      // Hack to workaround the fact that safari doesn't
-      // properly recolor the scrollbar when toggling (#1455)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
       if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
         manageTransitions("body", false);
-        window.scrollTo(0, 1);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
         setTimeout(() => {
-          window.scrollTo(0, 0);
+          window.scrollTo(0, scrollY);
           manageTransitions("body", true);
         }, 40);
       }
@@ -409,6 +301,7 @@ cookieconsent.run({
       // Read the current dark / light value
       let toAlternate = !hasAlternateSentinel();
       toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
       setStyleSentinel(toAlternate);
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
@@ -423,15 +316,18 @@ cookieconsent.run({
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../_brand/favicon.svg" alt="BJ" class="navbar-logo light-content">
+    <img src="../_brand/favicon.svg" alt="BJ" class="navbar-logo dark-content">
+    </a>
     <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">Ben Jarman</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -470,8 +366,9 @@ cookieconsent.run({
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -494,10 +391,10 @@ cookieconsent.run({
     
   <div class="quarto-title-meta-author">
     <div class="quarto-title-meta-heading">Authors</div>
-    <div class="quarto-title-meta-heading">Affiliation</div>
+    <div class="quarto-title-meta-heading">Affiliations</div>
     
       <div class="quarto-title-meta-contents">
-      <p class="author">Ben Jarman <a href="mailto:b.jarman@bbk.ac.uk" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> <a href="https://orcid.org/0000-0003-3527-5437" class="quarto-title-author-orcid"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
+      <p class="author">Ben Jarman <a href="mailto:b.jarman@bbk.ac.uk" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> <a href="https://orcid.org/0000-0003-3527-5437" class="quarto-title-author-orcid" aria-label="ORCID profile for Ben Jarman"> <img alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
     </div>
     <div class="quarto-title-meta-contents">
           <p class="affiliation">
@@ -507,7 +404,7 @@ cookieconsent.run({
             </p>
         </div>
       <div class="quarto-title-meta-contents">
-      <p class="author">Catherine Heard <a href="mailto:c.heard@bbk.ac.uk" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> <a href="https://orcid.org/0000-0002-1736-5730" class="quarto-title-author-orcid"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
+      <p class="author">Catherine Heard <a href="mailto:c.heard@bbk.ac.uk" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> <a href="https://orcid.org/0000-0002-1736-5730" class="quarto-title-author-orcid" aria-label="ORCID profile for Catherine Heard"> <img alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
     </div>
     <div class="quarto-title-meta-contents">
           <p class="affiliation">
@@ -559,7 +456,7 @@ cookieconsent.run({
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
     <div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="jarmanPrisonWorkLaw2024.pdf"><i class="bi bi-file-pdf"></i>Typst</a></li></ul></div></div>
 <!-- main -->
-<main class="content quarto-banner-title-block" id="quarto-document-content">
+<main class="content quarto-banner-title-block" id="quarto-document-content" tabindex="-1">
 
 
 
@@ -573,7 +470,7 @@ cookieconsent.run({
 
 </section>
 
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/deed.en_gb">CC BY 4.0</a></div></div></section><section class="quarto-appendix-contents" id="quarto-copyright"><h2 class="anchored quarto-appendix-heading">Copyright</h2><div class="quarto-appendix-contents"><div>© The authors, 2024</div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@article{jarmanPrisonWorkLaw2024,
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/deed.en_gb">CC BY 4.0</a></div></div></section><section class="quarto-appendix-contents" id="quarto-copyright"><h2 class="anchored quarto-appendix-heading">Copyright</h2><div class="quarto-appendix-contents"><div>© The authors, 2024</div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@article{jarmanPrisonWorkLaw2024,
   author = {Jarman, Ben and Heard, Catherine},
   publisher = {SAGE Publications},
   title = {Prison Work in Law and Reality: Comparative Perspectives from
@@ -605,7 +502,7 @@ cookieconsent.run({
     be sensitive to local variation, and suggests clarifying questions
     which could be used in such a reform process.}
 }
-</code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-jarmanPrisonWorkLaw2024" class="csl-entry quarto-appendix-citeas" role="listitem">
+</code></pre><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-jarmanPrisonWorkLaw2024" class="csl-entry quarto-appendix-citeas" role="listitem">
 Jarman, B., &amp; Heard, C. (2024). <a href="https://doi.org/10.1177/20319525241263179">Prison work in law and
 reality: comparative perspectives from Brazil, the UK, and the US</a>.
 <em>European Labour Law Journal</em>, <strong>15</strong>(3), 541–562.
@@ -614,15 +511,50 @@ reality: comparative perspectives from Brazil, the UK, and the US</a>.
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
     if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-      const a = window.document.createElement('a');
-      a.classList.add('top-right');
-      a.classList.add('quarto-color-scheme-toggle');
-      a.href = "";
-      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
       const i = window.document.createElement("i");
       i.classList.add('bi');
-      a.appendChild(i);
-      window.document.body.appendChild(a);
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
@@ -701,7 +633,8 @@ reality: comparative perspectives from Brazil, the UK, and the US</a>.
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -710,8 +643,69 @@ reality: comparative perspectives from Brazil, the UK, and the US</a>.
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -725,6 +719,7 @@ reality: comparative perspectives from Brazil, the UK, and the US</a>.
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -887,44 +882,54 @@ reality: comparative perspectives from Brazil, the UK, and the US</a>.
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1022,6 +1027,9 @@ reality: comparative perspectives from Brazil, the UK, and the US</a>.
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">

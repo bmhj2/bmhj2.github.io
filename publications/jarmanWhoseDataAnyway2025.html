@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -16,10 +16,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -57,23 +60,24 @@ div.csl-indent {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../logo.png" rel="icon" type="image/png">
+<link href="../_brand/favicon.png" rel="icon" type="image/png">
 <script src="../site_libs/cookie-consent/cookie-consent.js"></script>
 <link href="../site_libs/cookie-consent/cookie-consent.css" rel="stylesheet">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-5a8ea6506bd74de719dafad1d662b7b4.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-31f71cfee8fb6cb433a9ce015cec3520.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-5a8ea6506bd74de719dafad1d662b7b4.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6b423f165eeea3787de40cb4f8e821c3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-fd696e037b083c4ef7f91900b63d0ef0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6b423f165eeea3787de40cb4f8e821c3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-87185400eb66b24265d77df13de72fee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-2a08879757db88b8c7eb4df967c17029.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-87185400eb66b24265d77df13de72fee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": true,
@@ -130,11 +134,12 @@ cookieconsent.run({
 <link rel="stylesheet" href="../styles.css">
 <meta property="og:title" content="Whose data is it, anyway? – Ben Jarman">
 <meta property="og:description" content="This talk uses prison research to explore how qualitative researchers can respond to calls for open data sharing while also protecting research participants and maintaining methodological integrity.">
-<meta property="og:image" content="https://benjarman.uk/publications/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg==">
+<meta property="og:image" content="https://benjarman.uk/profile.jpg">
 <meta property="og:site_name" content="Ben Jarman">
 <meta property="og:locale" content="en_GB">
-<meta name="citation_title" content="Whose data is it, anyway? Qualitative criminology, prisons, and the Open Research agenda
-">
+<meta property="og:image:height" content="1438">
+<meta property="og:image:width" content="1438">
+<meta name="citation_title" content="Whose data is it, anyway? Qualitative criminology, prisons, and the Open Research agenda">
 <meta name="citation_abstract" content="Recent years have seen increasing calls from funders and publishers for researchers to share their data openly. While the underlying aims of reproducibility and transparency are laudable, they create particular challenges for qualitative researchers, whose work emerges from relationships of trust and contains sensitive personal information. This talk examines these tensions through the lens of prison research, where issues of confidentiality, consent, and institutional power are especially sharply drawn. Drawing on examples, the talk develops broader insights about the nature of qualitative data and its relationship to research openness. It describes an alternative framework for conceptualising qualitative data as Dialogic, Emergent, Abundant and Relational (DEAR, see Westbury et al. 2022), and suggests that this offers a more productive angle on the underlying question (transparency) than alternatives. A recent debate in US criminology is referenced to illustrate how academic disciplines might engage constructively with this underlying issue. The talk concludes by reflecting on how qualitative researchers might engage with the open research agenda while maintaining their methodological and ethical commitments.">
 <meta name="citation_keywords" content="research ethics,research transparency,prison research,research methods,qualitative social science,open research,open data">
 <meta name="citation_author" content="Ben Jarman">
@@ -144,9 +149,25 @@ cookieconsent.run({
 <meta name="citation_online_date" content="2025-02-12">
 <meta name="citation_fulltext_html_url" content="https://benjarman.uk/publications/jarmanWhoseDataAnyway2025.html">
 <meta name="citation_language" content="en-GB">
+<meta name="citation_reference" content="citation_title=Doing ESRC data better: a study for the Economic and Social Research Council (ESRC); citation_abstract=Ensuring open data and open science in changing times remains a priority for publicly funded social science research in the UK. Understanding the changing landscape is key to achieving this and implementing it through appropriate policies and practices.; citation_author=Paul Allanson; citation_author=Angela Daly; citation_author=Awais Elahi; citation_author=Alistair Geddes; citation_author=Maeve Malone; citation_author=Niamh Nic Daeid; citation_author=Lucille Tetley-Brown; citation_publication_date=2024-05-14; citation_cover_date=2024-05-14; citation_year=2024; citation_doi=10.20933/100001312; citation_language=en; citation_series_title=Science, Policy and Law Series;">
+<meta name="citation_reference" content="citation_title=The Open-Access Availability of Criminological Research to Practitioners and Policy Makers; citation_abstract=Criminology produces policy-relevant research and criminologists often seek to influence practice, but most criminological research is confined to expensive subscription journals. This disadvantages researchers in the global south, policy makers and practitioners who have the skills to use research findings but do not have journal subscriptions. Open access seeks to increase availability of research, but take-up among criminologists has been low. This study used a sample of 12,541 articles published in criminology journals between 2017 and 2019 to estimate the proportion of articles available via different types of open access. Overall 22% of research was available to non-subscribers, about half that found in other disciplines, even though authors had the right to make articles open without payment in at least 95% of cases. Open access was even less common in many leading journals and among researchers in the United States. Open access has the potential to increase access to research for those outside academia, but few scholars exercise their existing rights to distribute freely the submitted or accepted versions of their articles online. Policies to incentivise authors to make research open access where possible are needed unlock the benefits of greater access to criminological research.; citation_author=Matthew P. J. Ashby; citation_publication_date=2020-10-25; citation_cover_date=2020-10-25; citation_year=2020; citation_fulltext_html_url=https://doi.org/10.1080/10511253.2020.1838588; citation_issue=0; citation_doi=10.1080/10511253.2020.1838588; citation_issn=1051-1253; citation_volume=0; citation_firstpage=1; citation_lastpage=21; citation_journal_title=Journal of Criminal Justice Education; citation_publisher=Routledge;">
+<meta name="citation_reference" content="citation_title=Transparency trade-off: the risks of criminology’s new data sharing policy; citation_author=Sandra Bucerius; citation_author=Heith Copes; citation_publication_date=2024-03-01; citation_cover_date=2024-03-01; citation_year=2024; citation_fulltext_html_url=https://asc41.org/wp-content/uploads/ASC-Criminologist-2024-03.pdf; citation_issue=2; citation_volume=50; citation_language=en; citation_firstpage=6; citation_lastpage=9; citation_journal_title=The Criminologist;">
+<meta name="citation_reference" content="citation_title=The CARE principles for indigenous data governance; citation_abstract=The CODATA&nbsp;Data Science Journal&nbsp;is a peer-reviewed, open access, electronic journal, publishing papers on the management, dissemination, use and reuse of research data and databases across all research domains, including science, technology, the humanities and the arts. The scope of the journal includes descriptions of data systems, their implementations and their publication, applications, infrastructures, software, legal, reproducibility and transparency issues, the availability and usability of complex datasets, and with a particular focus on the principles, policies and practices for open data. All data is in scope, whether born digital or converted from other sources.; citation_author=Stephanie Russo Carroll; citation_author=Ibrahim Garba; citation_author=Oscar L. Figueroa-Rodríguez; citation_author=Jarita Holbrook; citation_author=Raymond Lovett; citation_author=Simeon Materechera; citation_author=Mark Parsons; citation_author=Kay Raseroka; citation_author=Desi Rodriguez-Lonebear; citation_author=Robyn Rowe; citation_author=Rodrigo Sara; citation_author=Jennifer D. Walker; citation_author=Jane Anderson; citation_author=Maui Hudson; citation_publication_date=2020-11-04; citation_cover_date=2020-11-04; citation_year=2020; citation_fulltext_html_url=https://datascience.codata.org/articles/10.5334/dsj-2020-043; citation_issue=1; citation_doi=10.5334/dsj-2020-043; citation_issn=1683-1470; citation_volume=19; citation_language=en; citation_journal_title=Data Science Journal; citation_journal_abbrev=Data Sci. J.;">
+<meta name="citation_reference" content="citation_title=Review of “A plea for open access to qualitative criminology”; citation_author=Timothy Dickinson; citation_publication_date=2024-12-18; citation_cover_date=2024-12-18; citation_year=2024; citation_fulltext_html_url=https://www.crimrxiv.com/pub/8qb8nsfj; citation_doi=10.21428/cb6ab371.e42226cb; citation_language=en; citation_publisher=crimRxiv;">
+<meta name="citation_reference" content="citation_title=Open research and the arts and humanities: opportunities and challenges; citation_author=Emma Gilby; citation_author=Matthias Ammon; citation_author=Rachel Leow; citation_author=Sam Moore; citation_language=en; citation_publisher=Cambridge University Working Group on Open Research in the Humanities;">
+<meta name="citation_reference" content="citation_title=The importance of transparency in open-source criminological research; citation_author=Emily Greene-Colozzi; citation_author=Joshua D. Freilich; citation_publication_date=2024-11-01; citation_cover_date=2024-11-01; citation_year=2024; citation_fulltext_html_url=https://asc41.org/wp-content/uploads/ASC-Criminologist-2024-11.pdf; citation_issue=6; citation_volume=50; citation_language=en; citation_firstpage=1; citation_lastpage=5; citation_journal_title=The Criminologist; citation_journal_abbrev=Criminologist;">
+<meta name="citation_reference" content="citation_title=Fostering open qualitative research - final project report; citation_abstract=Fostering cultures of open qualitative research: Final Project Report This report was created and deposited onto the University of Sheffield Online Research Data repository (ORDA) on 14-Dec-2023 by Dr.&nbsp;Matthew S. Hanchard, Research Associate at the University of Sheffield iHuman Institute. The report presents findings and recommendations from a project titled ‘Fostering cultures of open qualitative research’ which ran from January 2023 to June 2023. The project was funded with £13,913.85 of Research England monies held internally by the University of Sheffield - as part of their ‘Enhancing Research Cultures’ scheme 2022-2023. Research within the report aligns with ethical approval granted by the University of Sheffield School of Sociological Studies Research Ethics Committee (ref: 051118) on 23-Jan-2021.This includes due concern for participant anonymity and data management. ORDA has full permission to store and make available datasets and reports from the project for public viewing and reuse on the basis that no commercial gain will be made from reuse. It has been deposited under a CC-BY-NC licence. Overall, the report relies on the below datasets: Survey Responses: Hanchard M and San Roman Pineda I (2023) Fostering cultures of open qualitative research: Dataset 1 – Survey Responses. The University of Sheffield. DOI: 10.15131/shef.data.23567250.v1. Interviews: Hanchard M and San Roman Pineda I (2023) Fostering cultures of open qualitative research: Dataset 2 – Interview Transcripts. The University of Sheffield. DOI: 10.15131/shef.data.23567223.v2. Workshop: Hanchard M and San Roman Pineda I (2023) Fostering cultures of open qualitative research: Dataset 3 – Workshop Transcript. The University of Sheffield. DOI: 10.15131/shef.data.24807753.v1. The project report covers research undertaken by two staff: Co-investigator: Dr.&nbsp;Itzel San Roman Pineda ORCiD ID: 0000-0002-3785-8057 i.sanromanpineda@sheffield.ac.uk Postdoctoral Research Assistant Labelled as ‘Researcher 1’ throughout all project datasets. Principal Investigator (corresponding dataset author): Dr.&nbsp;Matthew Hanchard ORCiD ID: 0000-0003-2460-8638 m.s.hanchard@sheffield.ac.uk Research Associate iHuman Institute, Social Research Institutes, Faculty of Social Science Labelled as ‘Researcher 2’ throughout all project datasets.; citation_author=Matthew Hanchard; citation_author=Itzel San Roman Pineda; citation_publication_date=2023-12-19; citation_cover_date=2023-12-19; citation_year=2023; citation_fulltext_html_url=https://orda.shef.ac.uk/articles/report/Fostering_Open_Qualitative_Research_-_Final_Project_Report/24807987/1; citation_doi=10.15131/shef.data.24807987.v1; citation_language=en; citation_technical_report_institution=The University of Sheffield;">
+<meta name="citation_reference" content="citation_title=A plea for open access to qualitative criminology: with a python script for anonymizing data and illustrative analysis of error rates; citation_abstract=Qualitative researchers are expected, sometimes required, to publish their data open access (OA). This is for the sake of science, impact, and social justice. Yet, understandably, qualitative criminologists are worried about what this means for their workload and their ability to protect subjects’ confidentiality. To be solutions-oriented, we developed an open-source Python script for anonymizing qualitative data. It uses named-entity recognition and fuzzy-rule based merging to identify and replace personally identifiable information (PII) with unique pseudonyms. This tool doesn’t eliminate the need for manual work, but it reduces the cost and associated risk. In this article, we describe and explain how our script works and how to use it. We conclude by discussing the implications for open (qualitative) criminology.; citation_author=Scott Jacques; citation_author=Andrew Wheeler; citation_publication_date=2024-10-31; citation_cover_date=2024-10-31; citation_year=2024; citation_fulltext_html_url=https://www.crimrxiv.com/pub/4rupql9o/release/4; citation_doi=10.21428/cb6ab371.15d7c59e; citation_language=en;">
+<meta name="citation_reference" content="citation_title=Redefining rigor: embracing mixed methods research in criminology; citation_author=Nancy La Vigne; citation_publication_date=2025-01-01; citation_cover_date=2025-01-01; citation_year=2025; citation_fulltext_html_url=https://asc41.org/wp-content/uploads/ASC-Criminologist-2025-01.pdf; citation_issue=1; citation_volume=51; citation_language=en; citation_firstpage=1; citation_lastpage=6; citation_journal_title=The Criminologist; citation_journal_abbrev=Criminologist;">
+<meta name="citation_reference" content="citation_title=Michael Nielsen: open science now! | TED talk; citation_abstract=What if every scientist could share their data as easily as they tweet about their lunch? Michael Nielsen calls for scientists to embrace new tools for collaboration that will enable discoveries to happen at the speed of Twitter.; citation_author=Michael Nielsen; citation_fulltext_html_url=https://www.ted.com/talks/michael_nielsen_open_science_now; citation_language=en;">
+<meta name="citation_reference" content="citation_title=UKRI developing new research data policy framework; citation_abstract=New pan-UKRI research data policy framework will maximise the value of data arising from UKRI funding and support an open research and innovation culture.; citation_publication_date=2024-12-13; citation_cover_date=2024-12-13; citation_year=2024; citation_fulltext_html_url=https://www.ukri.org/news/ukri-developing-new-research-data-policy-framework/; citation_language=en;">
+<meta name="citation_reference" content="citation_title=Voice, Representation, Relationships: Report of the Open Qualitative Research Working Group; citation_abstract=There is strong support for the open research agenda among qualitative researchers. This report broadly defines qualitative research as the exploration of communities’ and individuals’ perspectives and lived experiences and how people meaningfully construct and negotiate social worlds in specific contexts. Such research typically involves natural-language descriptions, rather than numerical measurements. However, University advocates of open research and funders’ open research policies tend to frame key tenets and desired outcomes in terms of the priorities, methodological approaches and quality markers of STEMM fields and the quantitative social sciences. Qualitative research is heterogeneous, and STEMM-oriented open-data policies can be at odds with qualitative researchers’ values. Instead of building trust and transparency into the research process, such policies can undermine or inhibit collaboration and engagement that are crucial for ongoing qualitative work. Nevertheless, many qualitative researchers – and we as a working group – feel that open research presents huge opportunities for innovation in our fields and, therefore, hope to make discussions about open research at Cambridge University more inclusive of qualitative researchers’ viewpoints. This report includes a number of concrete recommendations that respond to the dialogic, emergent, abundant and relational aspects of qualitative research by proposing context-specific guidelines, infrastructures and training resources.; citation_author=Margaret Westbury; citation_author=Mathieu Candea; citation_author=Jennifer Gabrys; citation_author=Sara Hennessy; citation_author=Ben Jarman; citation_author=Kiera McNeice; citation_author=Curtis Sharma; citation_publication_date=2022-12-20; citation_cover_date=2022-12-20; citation_year=2022; citation_fulltext_html_url=https://www.repository.cam.ac.uk/handle/1810/344820; citation_doi=10.17863/CAM.91979; citation_language=en-GB; citation_firstpage=13; citation_technical_report_institution=Apollo - University of Cambridge Repository;">
+<meta name="citation_reference" content="citation_title=Ensuring Free, Immediate, and Equitable Access to Federally Funded Research (“The Nelson Memo”); citation_abstract=This document is a work of the United States Government and is in the public domain (see 17 U.S.C. §105). Subject to the stipulations below, it may be distributed and copied with acknowledgment to OSTP. Copyrights to graphics included in this document are reserved by the original copyright holders or their assignees and are used here under the Government’s license and by permission. Requests to use any images must be made to the provider identified in the image credits or to OSTP if no provider is identified. Published in the United States of America, 2021.; citation_author=White House Office of Science and Technology Policy (OSTP); citation_publication_date=2022-08-25; citation_cover_date=2022-08-25; citation_year=2022; citation_fulltext_html_url=https://bidenwhitehouse.archives.gov/wp-content/uploads/2022/08/08-2022-OSTP-Public-Access-Memo.pdf; citation_language=en; citation_publisher=Executive Office of the President of the United States;">
+<meta name="citation_reference" content="citation_title=The FAIR guiding principles for scientific data management and stewardship; citation_abstract=There is an urgent need to improve the infrastructure supporting the reuse of scholarly data. A diverse set of stakeholders—representing academia, industry, funding agencies, and scholarly publishers—have come together to design and jointly endorse a concise and measureable set of principles that we refer to as the FAIR Data Principles. The intent is that these may act as a guideline for those wishing to enhance the reusability of their data holdings. Distinct from peer initiatives that focus on the human scholar, the FAIR Principles put specific emphasis on enhancing the ability of machines to automatically find and use the data, in addition to supporting its reuse by individuals. This Comment is the first formal publication of the FAIR Principles, and includes the rationale behind them, and some exemplar implementations in the community.; citation_author=Mark D. Wilkinson; citation_author=Michel Dumontier; citation_author=IJsbrand Jan Aalbersberg; citation_author=Gabrielle Appleton; citation_author=Myles Axton; citation_author=Arie Baak; citation_author=Niklas Blomberg; citation_author=Jan-Willem Boiten; citation_author=Luiz Bonino Silva Santos; citation_author=Philip E. Bourne; citation_author=Jildau Bouwman; citation_author=Anthony J. Brookes; citation_author=Tim Clark; citation_author=Mercè Crosas; citation_author=Ingrid Dillo; citation_author=Olivier Dumon; citation_author=Scott Edmunds; citation_author=Chris T. Evelo; citation_author=Richard Finkers; citation_author=Alejandra Gonzalez-Beltran; citation_author=Alasdair J. G. Gray; citation_author=Paul Groth; citation_author=Carole Goble; citation_author=Jeffrey S. Grethe; citation_author=Jaap Heringa; citation_author=Peter A. C. Hoen; citation_author=Rob Hooft; citation_author=Tobias Kuhn; citation_author=Ruben Kok; citation_author=Joost Kok; citation_author=Scott J. Lusher; citation_author=Maryann E. Martone; citation_author=Albert Mons; citation_author=Abel L. Packer; citation_author=Bengt Persson; citation_author=Philippe Rocca-Serra; citation_author=Marco Roos; citation_author=Rene Schaik; citation_author=Susanna-Assunta Sansone; citation_author=Erik Schultes; citation_author=Thierry Sengstag; citation_author=Ted Slater; citation_author=George Strawn; citation_author=Morris A. Swertz; citation_author=Mark Thompson; citation_author=Johan Lei; citation_author=Erik Mulligen; citation_author=Jan Velterop; citation_author=Andra Waagmeester; citation_author=Peter Wittenburg; citation_author=Katherine Wolstencroft; citation_author=Jun Zhao; citation_author=Barend Mons; citation_publication_date=2016-03-15; citation_cover_date=2016-03-15; citation_year=2016; citation_fulltext_html_url=https://www.nature.com/articles/sdata201618; citation_issue=1; citation_doi=10.1038/sdata.2016.18; citation_issn=2052-4463; citation_volume=3; citation_language=en; citation_firstpage=160018; citation_journal_title=Scientific Data; citation_journal_abbrev=Sci. Data; citation_publisher=Nature Publishing Group;">
+<meta name="citation_reference" content="citation_title=Expanding the scope of transparency in criminology; citation_author=Jacob T. N. Young; citation_publication_date=2024-11-01; citation_cover_date=2024-11-01; citation_year=2024; citation_fulltext_html_url=https://asc41.org/wp-content/uploads/ASC-Criminologist-2024-11.pdf; citation_issue=6; citation_volume=50; citation_language=en; citation_firstpage=7; citation_lastpage=9; citation_journal_title=The Criminologist; citation_journal_abbrev=Criminologist;">
 </head>
 
-<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -169,6 +190,7 @@ cookieconsent.run({
       for (let i=0; i < toggles.length; i++) {
         const toggle = toggles[i];
         if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
           if (alternate) {
             toggle.classList.add("alternate");
           } else {
@@ -198,13 +220,19 @@ cookieconsent.run({
       manageTransitions('#quarto-margin-sidebar .nav-link', true);
       // Switch the toggles
       setColorSchemeToggle(alternate)
-      // Hack to workaround the fact that safari doesn't
-      // properly recolor the scrollbar when toggling (#1455)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
       if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
         manageTransitions("body", false);
-        window.scrollTo(0, 1);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
         setTimeout(() => {
-          window.scrollTo(0, 0);
+          window.scrollTo(0, scrollY);
           manageTransitions("body", true);
         }, 40);
       }
@@ -298,6 +326,7 @@ cookieconsent.run({
       // Read the current dark / light value
       let toAlternate = !hasAlternateSentinel();
       toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
       setStyleSentinel(toAlternate);
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
@@ -312,15 +341,18 @@ cookieconsent.run({
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../_brand/favicon.svg" alt="BJ" class="navbar-logo light-content">
+    <img src="../_brand/favicon.svg" alt="BJ" class="navbar-logo dark-content">
+    </a>
     <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">Ben Jarman</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -359,8 +391,9 @@ cookieconsent.run({
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -383,15 +416,15 @@ cookieconsent.run({
     
   <div class="quarto-title-meta-author">
     <div class="quarto-title-meta-heading">Author</div>
-    <div class="quarto-title-meta-heading">Affiliation</div>
+    <div class="quarto-title-meta-heading">Affiliations</div>
     
       <div class="quarto-title-meta-contents">
-      <p class="author"><a href="https://benjarman.uk">Ben Jarman</a> <a href="mailto:b.jarman@soton.ac.uk" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> <a href="https://orcid.org/0000-0003-3527-5437" class="quarto-title-author-orcid"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
+      <p class="author"><a href="https://benjarman.uk">Ben Jarman</a> <a href="mailto:b.jarman@soton.ac.uk" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> <a href="https://orcid.org/0000-0003-3527-5437" class="quarto-title-author-orcid" aria-label="ORCID profile for Ben Jarman"> <img alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
     </div>
     <div class="quarto-title-meta-contents">
           <p class="affiliation">
               <a href="https://www.southampton.ac.uk">
-              University of Southampton Law School
+              University of Southampton
               </a>
             </p>
         </div>
@@ -428,36 +461,36 @@ cookieconsent.run({
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#setting-the-scene" id="toc-setting-the-scene" class="nav-link active" data-scroll-target="#setting-the-scene">Setting the scene </a>
+  <li><a href="#setting-the-scene" id="toc-setting-the-scene" class="nav-link active" data-scroll-target="#setting-the-scene">Setting the scene</a>
   <ul class="collapse">
-  <li><a href="#a-dilemma" id="toc-a-dilemma" class="nav-link" data-scroll-target="#a-dilemma">A dilemma </a></li>
-  <li><a href="#what-is-openness" id="toc-what-is-openness" class="nav-link" data-scroll-target="#what-is-openness">What is ‘openness’? </a></li>
-  <li><a href="#prison-research-as-an-analytical-lens" id="toc-prison-research-as-an-analytical-lens" class="nav-link" data-scroll-target="#prison-research-as-an-analytical-lens">Prison research as an analytical lens </a></li>
+  <li><a href="#a-dilemma" id="toc-a-dilemma" class="nav-link" data-scroll-target="#a-dilemma">A dilemma</a></li>
+  <li><a href="#what-is-openness" id="toc-what-is-openness" class="nav-link" data-scroll-target="#what-is-openness">What is ‘openness’?</a></li>
+  <li><a href="#prison-research-as-an-analytical-lens" id="toc-prison-research-as-an-analytical-lens" class="nav-link" data-scroll-target="#prison-research-as-an-analytical-lens">Prison research as an analytical lens</a></li>
   </ul></li>
-  <li><a href="#understanding-openness-and-qualitative-data" id="toc-understanding-openness-and-qualitative-data" class="nav-link" data-scroll-target="#understanding-openness-and-qualitative-data">Understanding ‘openness’ and qualitative data </a>
+  <li><a href="#understanding-openness-and-qualitative-data" id="toc-understanding-openness-and-qualitative-data" class="nav-link" data-scroll-target="#understanding-openness-and-qualitative-data">Understanding ‘openness’ and qualitative data</a>
   <ul class="collapse">
-  <li><a href="#theoretical-frameworks-and-their-limitations" id="toc-theoretical-frameworks-and-their-limitations" class="nav-link" data-scroll-target="#theoretical-frameworks-and-their-limitations">Theoretical frameworks and their limitations </a>
+  <li><a href="#theoretical-frameworks-and-their-limitations" id="toc-theoretical-frameworks-and-their-limitations" class="nav-link" data-scroll-target="#theoretical-frameworks-and-their-limitations">Theoretical frameworks and their limitations</a>
   <ul class="collapse">
   <li><a href="#fair" id="toc-fair" class="nav-link" data-scroll-target="#fair">FAIR</a></li>
   <li><a href="#dear" id="toc-dear" class="nav-link" data-scroll-target="#dear">DEAR</a></li>
   </ul></li>
-  <li><a href="#a-current-debate" id="toc-a-current-debate" class="nav-link" data-scroll-target="#a-current-debate">A current debate </a></li>
+  <li><a href="#a-current-debate" id="toc-a-current-debate" class="nav-link" data-scroll-target="#a-current-debate">A current debate</a></li>
   </ul></li>
-  <li><a href="#ways-forward" id="toc-ways-forward" class="nav-link" data-scroll-target="#ways-forward">Ways forward? </a>
+  <li><a href="#ways-forward" id="toc-ways-forward" class="nav-link" data-scroll-target="#ways-forward">Ways forward?</a>
   <ul class="collapse">
-  <li><a href="#moving-from-principles-to-practice" id="toc-moving-from-principles-to-practice" class="nav-link" data-scroll-target="#moving-from-principles-to-practice">Moving from principles to practice </a></li>
-  <li><a href="#key-messages" id="toc-key-messages" class="nav-link" data-scroll-target="#key-messages">Key messages </a></li>
+  <li><a href="#moving-from-principles-to-practice" id="toc-moving-from-principles-to-practice" class="nav-link" data-scroll-target="#moving-from-principles-to-practice">Moving from principles to practice</a></li>
+  <li><a href="#key-messages" id="toc-key-messages" class="nav-link" data-scroll-target="#key-messages">Key messages</a></li>
   </ul></li>
   <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
   </ul>
 <div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="jarmanWhoseDataAnyway2025.pdf"><i class="bi bi-file-pdf"></i>Typst</a></li></ul></div></nav>
     </div>
 <!-- main -->
-<main class="content quarto-banner-title-block" id="quarto-document-content">
+<main class="content quarto-banner-title-block" id="quarto-document-content" tabindex="-1">
 
 
 
@@ -478,9 +511,9 @@ Tip
 </div>
 </div>
 <section id="setting-the-scene" class="level1">
-<h1>Setting the scene </h1>
+<h1>Setting the scene</h1>
 <section id="a-dilemma" class="level2">
-<h2 class="anchored" data-anchor-id="a-dilemma">A dilemma </h2>
+<h2 class="anchored" data-anchor-id="a-dilemma">A dilemma</h2>
 <p>A few years ago, a colleague of mine was in a difficult position. They had been engaged in a fraught back-and-forth with a funder, about the publication of data from a proposed project which would involve detailed ethnographic interviews with people in prison. Of central interest to the project was how participants felt about the reasons for their imprisonment. In many cases, would involve them narrating the circumstances surrounding a serious violent offence.</p>
 <p>The funder, as is now standard, required the full anonymised dataset to be made available in a data repository. My colleague’s worry was that this requirement, imposed at the project’s inception, would entail the publication of highly personal and sensitive information about participants’ lives, something they might be ill-equipped to consent to. Some interviews would lead to quite deep and personal territory, and invite participants to describe deeply discrediting acts. All of this would put the researchers in a tricky position. Having secured participation on the basis that people’s stories would be handled and written up with respect, they would then publish an anonymised dataset online.</p>
 <p>My colleague had been unsuccessful in trying to push back on the funder’s publication requirement, and felt that their principled objections were being ignored. They were seriously considering arguably oppositional responses./ Was it possible, for instance, in publishing the data, to specify access restrictions so stringent that the data would effectively be impossible to obtain? Or could such broad redactions be applied in de-identifying the interviews, that they would effectively become unusable by others?</p>
@@ -490,7 +523,7 @@ Tip
 <p>I ultimately decided <em>against</em> making my interview data openly available. I’ll describe a few of the reasons for that decision later, but I was aware at the time I would not have this choice in the future, and so I’ve tried to keep thinking about how openness interacts with the qualitative traditions. This talk will package up some of that thinking, and situate it in some subsequent debates.</p>
 </section>
 <section id="what-is-openness" class="level2">
-<h2 class="anchored" data-anchor-id="what-is-openness">What is ‘openness’? </h2>
+<h2 class="anchored" data-anchor-id="what-is-openness">What is ‘openness’?</h2>
 <p>Before delving into all of that, I want to very briefly clarify a few terms I’m going to use repeatedly today.</p>
 <p>By Open Research, I mean what Michael <span class="citation" data-cites="nielsenMichaelNielsenOpen">Nielsen (<a href="#ref-nielsenMichaelNielsenOpen" role="doc-biblioref">n.d.</a>)</span> has called “the idea that scientific knowledge of all kinds should be openly shared as early as it is practical in the discovery process.” This is the broadest notion of openness, and from it flow some other ideas.</p>
 <p>Second, we have Open Access, which most of us will by now be familiar with. Simply put, it reflects a specific commitment that publicly-funded research should be publicly available, not hidden behind paywalls. In some sense, the research belongs to the public, and should be available to the public.</p>
@@ -501,7 +534,7 @@ Tip
 <p>So this is the wider context for my talk: something we might call an ‘Open Data agenda’, favouring data publication by default, and making the case in terms derived from the STEMM subjects and quantitative social sciences. How can we as qualitative researchers engage with this agenda?</p>
 </section>
 <section id="prison-research-as-an-analytical-lens" class="level2">
-<h2 class="anchored" data-anchor-id="prison-research-as-an-analytical-lens">Prison research as an analytical lens </h2>
+<h2 class="anchored" data-anchor-id="prison-research-as-an-analytical-lens">Prison research as an analytical lens</h2>
 <p>I want now to say a little more about my field, which is prison research. I claimed before that prisons are places of great public interest but very little public understanding.</p>
 <p>This is because, sociologically, they are highly distinctive, in several important ways. First, they are closed institutions, deliberately separated from public view. Given the costs and contested moral status of imprisonment, we should want an informed debate about what happens in them. Yet access by researchers and other outsiders is difficult, and thus so is holding prisons accountable for what they do. Those of us who do gain access occupy a privileged position, and we should try and use it to promote understanding. When I said before that my instincts favoured openness, I meant this, more than I meant a claim about research quality.</p>
 <p>A further complication arises from the governance of access. On paper, research is <em>highly</em> regulated. You write careful ethics applications saying how you will handle data, and you go through a highly demanding gatekeeping process which rejects many research applications, on grounds which include security, but also prisoners’ vulnerability. As a result, there are clear boundaries around matters such as confidentiality.</p>
@@ -519,9 +552,9 @@ Tip
 </section>
 </section>
 <section id="understanding-openness-and-qualitative-data" class="level1">
-<h1>Understanding ‘openness’ and qualitative data </h1>
+<h1>Understanding ‘openness’ and qualitative data</h1>
 <section id="theoretical-frameworks-and-their-limitations" class="level2">
-<h2 class="anchored" data-anchor-id="theoretical-frameworks-and-their-limitations">Theoretical frameworks and their limitations </h2>
+<h2 class="anchored" data-anchor-id="theoretical-frameworks-and-their-limitations">Theoretical frameworks and their limitations</h2>
 <section id="fair" class="level3">
 <h3 class="anchored" data-anchor-id="fair">FAIR</h3>
 <p>The dominant framework, as many of us know, bears the acronym FAIR <span class="citation" data-cites="wilkinsonFAIRGuidingPrinciples2016">(<a href="#ref-wilkinsonFAIRGuidingPrinciples2016" role="doc-biblioref">Wilkinson <em>et al.</em> 2016</a>)</span>. It posits that data should be prepared and published to be Findable, Accessible, Interoperable, and Reusable.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
@@ -551,7 +584,7 @@ Tip
 </section>
 </section>
 <section id="a-current-debate" class="level2">
-<h2 class="anchored" data-anchor-id="a-current-debate">A current debate </h2>
+<h2 class="anchored" data-anchor-id="a-current-debate">A current debate</h2>
 <p>In January 2024, the US journal <em>Criminology</em> announced that all authors it published must, barring truly exceptional circumstances, deposit their data and code in a repository. This policy mirrored a change in federal research funding rules <span class="citation" data-cites="whitehouseofficeofscienceandtechnologypolicyostpEnsuringFreeImmediate2022">(<a href="#ref-whitehouseofficeofscienceandtechnologypolicyostpEnsuringFreeImmediate2022" role="doc-biblioref">White House Office of Science and Technology Policy (OSTP) 2022</a>)</span>, and was presented with reference to terms like “reproducibility” and “generalizability”. It would require qualitative researchers to upload interview transcripts, fieldnotes, and coding trees, with minimal restrictions.</p>
 <p>Two members of the journal’s editorial advisory board, both qualitative researchers, published an article <span class="citation" data-cites="buceriusTransparencyTradeoffRisks2024">(<a href="#ref-buceriusTransparencyTradeoffRisks2024" role="doc-biblioref">Bucerius &amp; Copes 2024</a>)</span> in the American Society of Criminology’s newsletter <em>The Criminologist</em>, outlining their dissent from this policy. It was signed by a number of other international editors from the journal’s board, and argued that the policy change made a series of unacceptable trade-offs between its stated goals (transparency and quality), and several undesirable outcomes, some of which overlapped with those I’ve described today.</p>
 <p>What’s particularly interesting is how quickly the debate (which is ongoing— see <span class="citation" data-cites="lavigneRedefiningRigorEmbracing2025">La Vigne (<a href="#ref-lavigneRedefiningRigorEmbracing2025" role="doc-biblioref">2025</a>)</span>) moved beyond data publication, to address wider questions of about the relationship between transparency and quality, and whether Open Data, as conventionally understood, was an appropriate frame for this debate. Some contributions <span class="citation" data-cites="greene-colozziImportanceTransparencyOpensource2024 youngExpandingScopeTransparency2024 lavigneRedefiningRigorEmbracing2025">(e.g. <a href="#ref-greene-colozziImportanceTransparencyOpensource2024" role="doc-biblioref">Greene-Colozzi &amp; Freilich 2024</a>; <a href="#ref-lavigneRedefiningRigorEmbracing2025" role="doc-biblioref">La Vigne 2025</a>; <a href="#ref-youngExpandingScopeTransparency2024" role="doc-biblioref">Young 2024</a>)</span>addressed how the idea of ‘transparency’ should be operationalised by qualitative researchers. Some reaffirmed the value of qualitative and mixed methods, but also offered robust criticisms of how difficult it can be to evaluate qualitative research, because of poor documentation of how it was done.</p>
@@ -560,9 +593,9 @@ Tip
 </section>
 </section>
 <section id="ways-forward" class="level1">
-<h1>Ways forward? </h1>
+<h1>Ways forward?</h1>
 <section id="moving-from-principles-to-practice" class="level2">
-<h2 class="anchored" data-anchor-id="moving-from-principles-to-practice">Moving from principles to practice </h2>
+<h2 class="anchored" data-anchor-id="moving-from-principles-to-practice">Moving from principles to practice</h2>
 <p>One thing that’s important is to understand the landscape better. As I said before, qualitative research is heterogeneous. What do we, and our colleagues, think about open data?</p>
 <p>A recent report originating from the University of Sheffield offers some preliminary, non-representative clues. It found that while many qualitative researchers support openness in principle, they struggle with implementation—particularly around anonymisation and how to negotiate openness while respecting the relationality which goes with qualitative inquiry.</p>
 <p>The Sheffield team proposed ‘re-renderability’ as an alternative term, to use in place of the more familiar notion of ‘reproducibility’. Like some of the US criminologists, they suggested that transparent analytical processes, better documented interpretive approaches, and rich contextual documentation, could render findings more transparent. They considered these measures to be <em>compatible</em> with data publication, where that is appropriate, but they do not require the publication of data.</p>
@@ -576,7 +609,7 @@ Tip
 <p>All of these ideas have implications for how we behave as researchers, and hence there’s a basis for constructive engagement there.</p>
 </section>
 <section id="key-messages" class="level2">
-<h2 class="anchored" data-anchor-id="key-messages">Key messages </h2>
+<h2 class="anchored" data-anchor-id="key-messages">Key messages</h2>
 <p>I’d like to offer a few key messages, in closing.</p>
 <p>First, the underlying shifts driving the open data agenda are already underway. Data is normally digital first, and the idea that there is some relationship between transparency and quality isn’t going away.</p>
 <p>Second, then, our task is to engage constructively. This might still include declining to publish data.</p>
@@ -649,7 +682,7 @@ Young, J. T. N. (2024). <a href="https://asc41.org/wp-content/uploads/ASC-Crimin
 <li id="fn1"><p>This policy is under review <span class="citation" data-cites="UKRIDevelopingNew2024">(<a href="#ref-UKRIDevelopingNew2024" role="doc-biblioref"><span>‘UKRI developing new research data policy framework’</span> 2024</a>)</span>, and it appears that UKRI might follow the recommendations of an ESRC-commissioned review, which found that current policies underrecognised both the diversity of data used in the social sciences, and the fact that some forms of data <em>cannot</em> be made fully open <span class="citation" data-cites="allansonDoingESRCData2024">(<a href="#ref-allansonDoingESRCData2024" role="doc-biblioref">Allanson <em>et al.</em> 2024</a>)</span>.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 <li id="fn2"><p>Other frameworks are available: one that describes humanities data <span class="citation" data-cites="gilbyOpenResearchArts">(CORE—Collected, Organised, Recontextualised and Explained, see <a href="#ref-gilbyOpenResearchArts" role="doc-biblioref">Gilby <em>et al.</em> n.d.</a>)</span> and one relating to indigenous knowledge <span class="citation" data-cites="carrollCAREPrinciplesIndigenous2020">(CARE—Collective benefit, Authority to control, Responsibility and Ethics, see <a href="#ref-carrollCAREPrinciplesIndigenous2020" role="doc-biblioref">Carroll <em>et al.</em> 2020</a>)</span>.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 </ol>
-</section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en_gb">CC BY-NC-SA 4.0</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@unpublished{jarmanWhoseDataAnyway2025,
+</section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en_gb">CC BY-NC-SA 4.0</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@unpublished{jarmanWhoseDataAnyway2025,
   author = {Jarman, Ben},
   title = {Whose Data Is It, Anyway? {Qualitative} Criminology, Prisons,
     and the {Open} {Research} Agenda},
@@ -677,24 +710,59 @@ Young, J. T. N. (2024). <a href="https://asc41.org/wp-content/uploads/ASC-Crimin
     qualitative researchers might engage with the open research agenda
     while maintaining their methodological and ethical commitments.}
 }
-</code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-jarmanWhoseDataAnyway2025" class="csl-entry quarto-appendix-citeas" role="listitem">
+</code></pre><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-jarmanWhoseDataAnyway2025" class="csl-entry quarto-appendix-citeas" role="listitem">
 Jarman, B. (2025, February). <em>Whose data is it, anyway? Qualitative
-criminology, prisons, and the Open Research agenda </em>, Lecture,
+criminology, prisons, and the Open Research agenda</em>, Lecture,
 University of Southampton. Retrieved from <a href="https://benjarman.uk/publications/jarmanWhoseDataAnyway2025.html">https://benjarman.uk/publications/jarmanWhoseDataAnyway2025.html</a>
 </div></div></section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
     if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-      const a = window.document.createElement('a');
-      a.classList.add('top-right');
-      a.classList.add('quarto-color-scheme-toggle');
-      a.href = "";
-      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
       const i = window.document.createElement("i");
       i.classList.add('bi');
-      a.appendChild(i);
-      window.document.body.appendChild(a);
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
@@ -773,7 +841,8 @@ University of Southampton. Retrieved from <a href="https://benjarman.uk/publicat
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -782,8 +851,69 @@ University of Southampton. Retrieved from <a href="https://benjarman.uk/publicat
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -797,6 +927,7 @@ University of Southampton. Retrieved from <a href="https://benjarman.uk/publicat
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -959,44 +1090,54 @@ University of Southampton. Retrieved from <a href="https://benjarman.uk/publicat
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1094,6 +1235,9 @@ University of Southampton. Retrieved from <a href="https://benjarman.uk/publicat
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">

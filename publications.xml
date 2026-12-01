@@ -14,8 +14,10 @@
 <url>https://benjarman.uk/profile.jpg</url>
 <title>Ben Jarman</title>
 <link>https://benjarman.uk/publications.html</link>
+<height>144</height>
+<width>144</width>
 </image>
-<generator>quarto-1.9.38</generator>
+<generator>quarto-1.11.9</generator>
 <lastBuildDate>Thu, 09 Apr 2026 23:00:00 GMT</lastBuildDate>
 <item>
   <title>“What are you in for?”</title>
@@ -23,7 +25,7 @@
   <dc:creator>Alice Ievins</dc:creator>
   <dc:creator>Ben Crewe</dc:creator>
   <link>https://benjarman.uk/publications/jarmanWhatAreYou2026.html</link>
-  <description><![CDATA[ A journal article accepted for publication in Incarceration: An international journal of imprisonment, detention and coercive confinement ]]></description>
+  <description><![CDATA[ A journal article published in Incarceration: An international journal of imprisonment, detention and coercive confinement ]]></description>
   <category>journal article</category>
   <guid>https://benjarman.uk/publications/jarmanWhatAreYou2026.html</guid>
   <pubDate>Thu, 09 Apr 2026 23:00:00 GMT</pubDate>
@@ -136,11 +138,11 @@
 </item>
 <item>
   <title>Voice, Representation, Relationships</title>
-  <dc:creator>Ben Jarman</dc:creator>
   <dc:creator>Margaret Westbury</dc:creator>
   <dc:creator>Mathieu Candea</dc:creator>
   <dc:creator>Jennifer Gabrys</dc:creator>
   <dc:creator>Sara Hennessy</dc:creator>
+  <dc:creator>Ben Jarman</dc:creator>
   <dc:creator>Kiera McNeice</dc:creator>
   <dc:creator>Curtis Sharma</dc:creator>
   <link>https://benjarman.uk/publications/westburyVoiceRepresentationRelationships2022.html</link>
@@ -180,7 +182,6 @@
 </item>
 <item>
   <title>Making sense of sentencing</title>
-  <dc:creator>Ben Jarman</dc:creator>
   <dc:creator>Independent Commission into the Experience of Victims and Long-Term Prisoners</dc:creator>
   <link>https://benjarman.uk/publications/icevlpMakingSenseSentencing2022.html</link>
   <description><![CDATA[ Report by an independent commission for which I worked as a specialist advisor, contributing draft chapters and editing ]]></description>
@@ -191,8 +192,8 @@
 </item>
 <item>
   <title>False accounting</title>
-  <dc:creator>Ben Jarman</dc:creator>
   <dc:creator>Alice Ievins</dc:creator>
+  <dc:creator>Ben Jarman</dc:creator>
   <dc:creator>Thea Thomasin Reimer</dc:creator>
   <link>https://benjarman.uk/publications/ievinsFalseAccountingWhy2021.html</link>
   <description><![CDATA[ A journal article on the metaphor of ‘punishment as debt’, for the journal Working Notes ]]></description>
@@ -211,8 +212,8 @@
 </item>
 <item>
   <title>Research Data Management: An introduction</title>
-  <dc:creator>Ben Jarman</dc:creator>
   <dc:creator>Laura Kennedy</dc:creator>
+  <dc:creator>Ben Jarman</dc:creator>
   <link>https://benjarman.uk/publications/kennedyResearchDataManagement2021.html</link>
   <description><![CDATA[ Slides from a training seminar for postgraduate students ]]></description>
   <category>presentation</category>
