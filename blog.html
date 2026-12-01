@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -13,10 +13,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -34,25 +37,26 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./logo.png" rel="icon" type="image/png">
+<link href="./_brand/favicon.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-listing/list.min.js"></script>
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/cookie-consent/cookie-consent.js"></script>
 <link href="site_libs/cookie-consent/cookie-consent.css" rel="stylesheet">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-5a8ea6506bd74de719dafad1d662b7b4.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-31f71cfee8fb6cb433a9ce015cec3520.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-5a8ea6506bd74de719dafad1d662b7b4.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-c9522f6bdf6bf5c3a859bbfaeee6986f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-d87fad44c708a5b643398fa5d18abf45.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-c9522f6bdf6bf5c3a859bbfaeee6986f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-89e54bb17536939dc1bc9fc56da2000e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-1247d1dfcc0577607474cdf6c403437e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-89e54bb17536939dc1bc9fc56da2000e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": true,
@@ -100,12 +104,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-M798KNBF6D"></script>
 
@@ -136,7 +134,7 @@ cookieconsent.run({
   
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -171,9 +169,11 @@ window.Quarto = {
 <meta property="og:image" content="https://benjarman.uk/_assets/marek-mucha-MFiekVrRagM-unsplash.jpg">
 <meta property="og:site_name" content="Ben Jarman">
 <meta property="og:locale" content="en_GB">
+<meta property="og:image:height" content="1280">
+<meta property="og:image:width" content="1920">
 </head>
 
-<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -196,6 +196,7 @@ window.Quarto = {
       for (let i=0; i < toggles.length; i++) {
         const toggle = toggles[i];
         if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
           if (alternate) {
             toggle.classList.add("alternate");
           } else {
@@ -225,13 +226,19 @@ window.Quarto = {
       manageTransitions('#quarto-margin-sidebar .nav-link', true);
       // Switch the toggles
       setColorSchemeToggle(alternate)
-      // Hack to workaround the fact that safari doesn't
-      // properly recolor the scrollbar when toggling (#1455)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
       if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
         manageTransitions("body", false);
-        window.scrollTo(0, 1);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
         setTimeout(() => {
-          window.scrollTo(0, 0);
+          window.scrollTo(0, scrollY);
           manageTransitions("body", true);
         }, 40);
       }
@@ -325,6 +332,7 @@ window.Quarto = {
       // Read the current dark / light value
       let toAlternate = !hasAlternateSentinel();
       toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
       setStyleSentinel(toAlternate);
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
@@ -339,15 +347,18 @@ window.Quarto = {
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./_brand/favicon.svg" alt="BJ" class="navbar-logo light-content">
+    <img src="./_brand/favicon.svg" alt="BJ" class="navbar-logo dark-content">
+    </a>
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Ben Jarman</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -386,8 +397,9 @@ window.Quarto = {
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -399,7 +411,7 @@ window.Quarto = {
         
     <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(29)</span></div><div class="category" data-category="Y2hhbmdpbmclMjBpbnNpZGU=">changing inside <span class="quarto-category-count">(20)</span></div><div class="category" data-category="Y29uc3VsdGF0aW9uJTIwcmVzcG9uc2U=">consultation response <span class="quarto-category-count">(2)</span></div><div class="category" data-category="bmV3cw==">news <span class="quarto-category-count">(13)</span></div><div class="category" data-category="cG9zdHM=">posts <span class="quarto-category-count">(21)</span></div><div class="category" data-category="cHVibGljYXRpb24=">publication <span class="quarto-category-count">(5)</span></div><div class="category" data-category="cmVhZGluZyUyMG5vdGU=">reading note <span class="quarto-category-count">(6)</span></div><div class="category" data-category="cmVzZWFyY2glMjBsb2c=">research log <span class="quarto-category-count">(9)</span></div></div></div>
 <!-- main -->
-<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"><h1 class="title display-7">Blog</h1></header>
+<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"><h1 class="title display-7">Blog</h1></header>
 
 
 <header id="title-block-header">
@@ -445,19 +457,16 @@ Note
   </div>
 </div>
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="bmV3cyUyQ3B1YmxpY2F0aW9u" data-listing-date-sort="1775775600000" data-listing-file-modified-sort="1781609784191" data-listing-date-modified-sort="1781609784000" data-listing-reading-time-sort="3" data-listing-word-count-sort="501">
-<div class="thumbnail"><a href="./news/what-are-you-in-for.html" class="no-external">
+<div class="quarto-post image-right" data-index="0" data-categories="bmV3cyUyQ3B1YmxpY2F0aW9u" data-listing-date-sort="1775775600000" data-listing-file-modified-sort="1795125060289" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="3" data-listing-word-count-sort="501">
+<div class="thumbnail"><a href="./news/what-are-you-in-for.html" class="no-external-icon">
 
 <img loading="lazy" src="./_assets/marek-mucha-MFiekVrRagM-unsplash.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./news/what-are-you-in-for.html" class="no-external">New publication: “What are you in for?”</a>
+<a href="./news/what-are-you-in-for.html" class="no-external-icon">New publication: “What are you in for?”</a>
 </h3>
-<div class="listing-subtitle">
-<a href="./news/what-are-you-in-for.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('bmV3cw=='); return false;">news</div>
@@ -465,12 +474,14 @@ Note
 <div class="listing-category" onclick="window.quartoListingCategory('cHVibGljYXRpb24='); return false;">publication</div>
 
 </div>
-<div class="delink listing-description"><a href="./news/what-are-you-in-for.html" class="no-external">
+<div class="listing-description">
+<a href="./news/what-are-you-in-for.html" class="no-external-icon">
 <p>Announcing publication of a new article examining why prison researchers have largely avoided discussing what people in prison think about their crimes</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./news/what-are-you-in-for.html" class="no-external">
+<a href="./news/what-are-you-in-for.html" class="no-external-icon">
 <div class="listing-date">
 2026-04-10
 </div>
@@ -480,18 +491,18 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-categories="bmV3cyUyQ2NvbnN1bHRhdGlvbiUyMHJlc3BvbnNl" data-listing-date-sort="1763424000000" data-listing-file-modified-sort="1781609784005" data-listing-date-modified-sort="1781609784000" data-listing-reading-time-sort="5" data-listing-word-count-sort="910">
-<div class="thumbnail"><a href="./news/law-commission-submission.html" class="no-external">
+<div class="quarto-post image-right" data-index="1" data-categories="bmV3cyUyQ2NvbnN1bHRhdGlvbiUyMHJlc3BvbnNl" data-listing-date-sort="1763424000000" data-listing-file-modified-sort="1795125060289" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="5" data-listing-word-count-sort="910">
+<div class="thumbnail"><a href="./news/law-commission-submission.html" class="no-external-icon">
 
 <img loading="lazy" src="./_assets/aleix-ventayol-yPoM-wmzKMM-unsplash.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./news/law-commission-submission.html" class="no-external">New submission: Law Commission homicide review</a>
+<a href="./news/law-commission-submission.html" class="no-external-icon">New submission: Law Commission homicide review</a>
 </h3>
 <div class="listing-subtitle">
-<a href="./news/law-commission-submission.html" class="no-external">How the law frustrates accountability</a>
+<a href="./news/law-commission-submission.html" class="no-external-icon">How the law frustrates accountability</a>
 </div>
 <div class="listing-categories">
 
@@ -500,12 +511,14 @@ Ben Jarman
 <div class="listing-category" onclick="window.quartoListingCategory('Y29uc3VsdGF0aW9uJTIwcmVzcG9uc2U='); return false;">consultation response</div>
 
 </div>
-<div class="delink listing-description"><a href="./news/law-commission-submission.html" class="no-external">
+<div class="listing-description">
+<a href="./news/law-commission-submission.html" class="no-external-icon">
 <p>Evidence submitted to the Law Commission’s review of homicide law</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./news/law-commission-submission.html" class="no-external">
+<a href="./news/law-commission-submission.html" class="no-external-icon">
 <div class="listing-date">
 2025-11-18
 </div>
@@ -515,18 +528,18 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="2" data-categories="bmV3cyUyQ2NvbnN1bHRhdGlvbiUyMHJlc3BvbnNl" data-listing-date-sort="1763424000000" data-listing-file-modified-sort="1781609784061" data-listing-date-modified-sort="1781609784000" data-listing-reading-time-sort="6" data-listing-word-count-sort="1118">
-<div class="thumbnail"><a href="./news/medomsley-submission.html" class="no-external">
+<div class="quarto-post image-right" data-index="2" data-categories="bmV3cyUyQ2NvbnN1bHRhdGlvbiUyMHJlc3BvbnNl" data-listing-date-sort="1763424000000" data-listing-file-modified-sort="1795125060289" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="6" data-listing-word-count-sort="1118">
+<div class="thumbnail"><a href="./news/medomsley-submission.html" class="no-external-icon">
 
 <img loading="lazy" src="./_assets/zetong-li-jiVBqdZNXcg-unsplash.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./news/medomsley-submission.html" class="no-external">Historical research and public accountability</a>
+<a href="./news/medomsley-submission.html" class="no-external-icon">Historical research and public accountability</a>
 </h3>
 <div class="listing-subtitle">
-<a href="./news/medomsley-submission.html" class="no-external">Supporting the PPO’s investigation into Medomsley Detention Centre</a>
+<a href="./news/medomsley-submission.html" class="no-external-icon">Supporting the PPO’s investigation into Medomsley Detention Centre</a>
 </div>
 <div class="listing-categories">
 
@@ -535,12 +548,14 @@ Ben Jarman
 <div class="listing-category" onclick="window.quartoListingCategory('Y29uc3VsdGF0aW9uJTIwcmVzcG9uc2U='); return false;">consultation response</div>
 
 </div>
-<div class="delink listing-description"><a href="./news/medomsley-submission.html" class="no-external">
+<div class="listing-description">
+<a href="./news/medomsley-submission.html" class="no-external-icon">
 <p>On archival research and historical abuses</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./news/medomsley-submission.html" class="no-external">
+<a href="./news/medomsley-submission.html" class="no-external-icon">
 <div class="listing-date">
 2025-11-18
 </div>
@@ -550,18 +565,18 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="3" data-categories="bmV3cyUyQ3B1YmxpY2F0aW9u" data-listing-date-sort="1751497200000" data-listing-file-modified-sort="1781609784084" data-listing-date-modified-sort="1781609784000" data-listing-reading-time-sort="3" data-listing-word-count-sort="482">
-<div class="thumbnail"><a href="./news/parole-process-talk.html" class="no-external">
+<div class="quarto-post image-right" data-index="3" data-categories="bmV3cyUyQ3B1YmxpY2F0aW9u" data-listing-date-sort="1751497200000" data-listing-file-modified-sort="1795125060289" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="3" data-listing-word-count-sort="482">
+<div class="thumbnail"><a href="./news/parole-process-talk.html" class="no-external-icon">
 
 <img loading="lazy" src="./_assets/srijan-mohan-V9D6ItZvhnM-unsplash.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./news/parole-process-talk.html" class="no-external">New talk</a>
+<a href="./news/parole-process-talk.html" class="no-external-icon">New talk</a>
 </h3>
 <div class="listing-subtitle">
-<a href="./news/parole-process-talk.html" class="no-external">Being assessed, being processed: Life-sentenced prisoners’ experiences of parole</a>
+<a href="./news/parole-process-talk.html" class="no-external-icon">Being assessed, being processed: Life-sentenced prisoners’ experiences of parole</a>
 </div>
 <div class="listing-categories">
 
@@ -570,12 +585,14 @@ Ben Jarman
 <div class="listing-category" onclick="window.quartoListingCategory('cHVibGljYXRpb24='); return false;">publication</div>
 
 </div>
-<div class="delink listing-description"><a href="./news/parole-process-talk.html" class="no-external">
+<div class="listing-description">
+<a href="./news/parole-process-talk.html" class="no-external-icon">
 <p>Exploring themes of time, moral evaluation, and performativity in parole processes</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./news/parole-process-talk.html" class="no-external">
+<a href="./news/parole-process-talk.html" class="no-external-icon">
 <div class="listing-date">
 2025-07-03
 </div>
@@ -585,19 +602,16 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="4" data-categories="bmV3cyUyQ3B1YmxpY2F0aW9u" data-listing-date-sort="1750287600000" data-listing-file-modified-sort="1781609784108" data-listing-date-modified-sort="1781609784000" data-listing-reading-time-sort="1" data-listing-word-count-sort="133">
-<div class="thumbnail"><a href="./news/phd-available.html" class="no-external">
+<div class="quarto-post image-right" data-index="4" data-categories="bmV3cyUyQ3B1YmxpY2F0aW9u" data-listing-date-sort="1750287600000" data-listing-file-modified-sort="1795125060289" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="1" data-listing-word-count-sort="133">
+<div class="thumbnail"><a href="./news/phd-available.html" class="no-external-icon">
 
 <img loading="lazy" src="./_assets/tim-alex-FC1uuekWoZc-unsplash.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./news/phd-available.html" class="no-external">New publication</a>
+<a href="./news/phd-available.html" class="no-external-icon">New publication</a>
 </h3>
-<div class="listing-subtitle">
-<a href="./news/phd-available.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('bmV3cw=='); return false;">news</div>
@@ -605,12 +619,14 @@ Ben Jarman
 <div class="listing-category" onclick="window.quartoListingCategory('cHVibGljYXRpb24='); return false;">publication</div>
 
 </div>
-<div class="delink listing-description"><a href="./news/phd-available.html" class="no-external">
+<div class="listing-description">
+<a href="./news/phd-available.html" class="no-external-icon">
 <p>PhD now available open access</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./news/phd-available.html" class="no-external">
+<a href="./news/phd-available.html" class="no-external-icon">
 <div class="listing-date">
 2025-06-19
 </div>
@@ -620,18 +636,18 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="5" data-categories="bmV3cyUyQ3B1YmxpY2F0aW9u" data-listing-date-sort="1739404800000" data-listing-file-modified-sort="1781609784031" data-listing-date-modified-sort="1781609784000" data-listing-reading-time-sort="2" data-listing-word-count-sort="351">
-<div class="thumbnail"><a href="./news/ldw-talk.html" class="no-external">
+<div class="quarto-post image-right" data-index="5" data-categories="bmV3cyUyQ3B1YmxpY2F0aW9u" data-listing-date-sort="1739404800000" data-listing-file-modified-sort="1795125060289" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="2" data-listing-word-count-sort="351">
+<div class="thumbnail"><a href="./news/ldw-talk.html" class="no-external-icon">
 
 <img loading="lazy" src="./_assets/viktor-forgacs-LNwIJHUtED4-unsplash.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./news/ldw-talk.html" class="no-external">New talk</a>
+<a href="./news/ldw-talk.html" class="no-external-icon">New talk</a>
 </h3>
 <div class="listing-subtitle">
-<a href="./news/ldw-talk.html" class="no-external">Whose data is it, anyway?</a>
+<a href="./news/ldw-talk.html" class="no-external-icon">Whose data is it, anyway?</a>
 </div>
 <div class="listing-categories">
 
@@ -640,12 +656,14 @@ Ben Jarman
 <div class="listing-category" onclick="window.quartoListingCategory('cHVibGljYXRpb24='); return false;">publication</div>
 
 </div>
-<div class="delink listing-description"><a href="./news/ldw-talk.html" class="no-external">
+<div class="listing-description">
+<a href="./news/ldw-talk.html" class="no-external-icon">
 <p>Exploring qualitative research data and transparency through the lens of prison research</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./news/ldw-talk.html" class="no-external">
+<a href="./news/ldw-talk.html" class="no-external-icon">
 <div class="listing-date">
 2025-02-13
 </div>
@@ -655,18 +673,18 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="6" data-categories="bmV3cyUyQ3B1YmxpY2F0aW9u" data-listing-date-sort="1736208000000" data-listing-file-modified-sort="1781609784131" data-listing-date-modified-sort="1736208000000" data-listing-reading-time-sort="1" data-listing-word-count-sort="161">
-<div class="thumbnail"><a href="./news/sentencing-review-response.html" class="no-external">
+<div class="quarto-post image-right" data-index="6" data-categories="bmV3cyUyQ3B1YmxpY2F0aW9u" data-listing-date-sort="1736208000000" data-listing-file-modified-sort="1795125060289" data-listing-date-modified-sort="1736208000000" data-listing-reading-time-sort="1" data-listing-word-count-sort="161">
+<div class="thumbnail"><a href="./news/sentencing-review-response.html" class="no-external-icon">
 
 <img loading="lazy" src="./_assets/wesley-tingey-9z9fxr_7Z-k-unsplash.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./news/sentencing-review-response.html" class="no-external">New publication</a>
+<a href="./news/sentencing-review-response.html" class="no-external-icon">New publication</a>
 </h3>
 <div class="listing-subtitle">
-<a href="./news/sentencing-review-response.html" class="no-external">Response to the Independent Sentencing Review</a>
+<a href="./news/sentencing-review-response.html" class="no-external-icon">Response to the Independent Sentencing Review</a>
 </div>
 <div class="listing-categories">
 
@@ -675,12 +693,14 @@ Ben Jarman
 <div class="listing-category" onclick="window.quartoListingCategory('cHVibGljYXRpb24='); return false;">publication</div>
 
 </div>
-<div class="delink listing-description"><a href="./news/sentencing-review-response.html" class="no-external">
+<div class="listing-description">
+<a href="./news/sentencing-review-response.html" class="no-external-icon">
 <p>Announcing publication of consultation response on sentencing</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./news/sentencing-review-response.html" class="no-external">
+<a href="./news/sentencing-review-response.html" class="no-external-icon">
 <div class="listing-date">
 2025-01-07
 </div>
@@ -690,30 +710,32 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="7" data-categories="cG9zdHM=" data-listing-date-sort="1732838400000" data-listing-file-modified-sort="1781609783007" data-listing-date-modified-sort="1781609783000" data-listing-reading-time-sort="6" data-listing-word-count-sort="1047">
-<div class="thumbnail"><a href="./blog/fishmongers-hall-five-years.html" class="no-external">
+<div class="quarto-post image-right" data-index="7" data-categories="cG9zdHM=" data-listing-date-sort="1732838400000" data-listing-file-modified-sort="1795125060287" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="6" data-listing-word-count-sort="1047">
+<div class="thumbnail"><a href="./blog/fishmongers-hall-five-years.html" class="no-external-icon">
 
 <img loading="lazy" src="./_assets/jack-and-friends.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./blog/fishmongers-hall-five-years.html" class="no-external">Remembering Fishmongers Hall</a>
+<a href="./blog/fishmongers-hall-five-years.html" class="no-external-icon">Remembering Fishmongers Hall</a>
 </h3>
 <div class="listing-subtitle">
-<a href="./blog/fishmongers-hall-five-years.html" class="no-external">Five years on</a>
+<a href="./blog/fishmongers-hall-five-years.html" class="no-external-icon">Five years on</a>
 </div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('cG9zdHM='); return false;">posts</div>
 
 </div>
-<div class="delink listing-description"><a href="./blog/fishmongers-hall-five-years.html" class="no-external">
+<div class="listing-description">
+<a href="./blog/fishmongers-hall-five-years.html" class="no-external-icon">
 <p>Reflections on and remembrance of the 2019 London Bridge attack</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./blog/fishmongers-hall-five-years.html" class="no-external">
+<a href="./blog/fishmongers-hall-five-years.html" class="no-external-icon">
 <div class="listing-date">
 2024-11-29
 </div>
@@ -723,30 +745,29 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="8" data-categories="bmV3cw==" data-listing-date-sort="1732665600000" data-listing-file-modified-sort="1781609784158" data-listing-date-modified-sort="1781609784000" data-listing-reading-time-sort="2" data-listing-word-count-sort="276">
-<div class="thumbnail"><a href="./news/welcome-new-homepage.html" class="no-external">
+<div class="quarto-post image-right" data-index="8" data-categories="bmV3cw==" data-listing-date-sort="1732665600000" data-listing-file-modified-sort="1795125060289" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="2" data-listing-word-count-sort="276">
+<div class="thumbnail"><a href="./news/welcome-new-homepage.html" class="no-external-icon">
 
 <img loading="lazy" src="./profile.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./news/welcome-new-homepage.html" class="no-external">Welcome to my new academic homepage</a>
+<a href="./news/welcome-new-homepage.html" class="no-external-icon">Welcome to my new academic homepage</a>
 </h3>
-<div class="listing-subtitle">
-<a href="./news/welcome-new-homepage.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('bmV3cw=='); return false;">news</div>
 
 </div>
-<div class="delink listing-description"><a href="./news/welcome-new-homepage.html" class="no-external">
+<div class="listing-description">
+<a href="./news/welcome-new-homepage.html" class="no-external-icon">
 <p>Announcing the launch of benjarman.uk</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./news/welcome-new-homepage.html" class="no-external">
+<a href="./news/welcome-new-homepage.html" class="no-external-icon">
 <div class="listing-date">
 2024-11-27
 </div>
@@ -756,19 +777,16 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="9" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3Jlc2VhcmNoJTIwbG9n" data-listing-date-sort="1608422400000" data-listing-file-modified-sort="1781609783211" data-listing-date-modified-sort="1781609783000" data-listing-reading-time-sort="7" data-listing-word-count-sort="1339">
-<div class="thumbnail"><a href="./changing-inside/even-roses-grow.html" class="no-external">
+<div class="quarto-post image-right" data-index="9" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3Jlc2VhcmNoJTIwbG9n" data-listing-date-sort="1608422400000" data-listing-file-modified-sort="1795125060288" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="7" data-listing-word-count-sort="1339">
+<div class="thumbnail"><a href="./changing-inside/even-roses-grow.html" class="no-external-icon">
 
 <img loading="lazy" src="./_assets/john-tecuceanu-w_EXlvIk2Vk-unsplash.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./changing-inside/even-roses-grow.html" class="no-external">“…even roses grow out of sh*t, don’t they?“</a>
+<a href="./changing-inside/even-roses-grow.html" class="no-external-icon">“…even roses grow out of sh*t, don’t they?“</a>
 </h3>
-<div class="listing-subtitle">
-<a href="./changing-inside/even-roses-grow.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('cG9zdHM='); return false;">posts</div>
@@ -778,12 +796,14 @@ Ben Jarman
 <div class="listing-category" onclick="window.quartoListingCategory('cmVzZWFyY2glMjBsb2c='); return false;">research log</div>
 
 </div>
-<div class="delink listing-description"><a href="./changing-inside/even-roses-grow.html" class="no-external">
+<div class="listing-description">
+<a href="./changing-inside/even-roses-grow.html" class="no-external-icon">
 <p>Reflections on an interview with ‘P’, who described what it was like to try and do good when you’re also labelled as bad</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./changing-inside/even-roses-grow.html" class="no-external">
+<a href="./changing-inside/even-roses-grow.html" class="no-external-icon">
 <div class="listing-date">
 2020-12-20
 </div>
@@ -793,19 +813,16 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="10" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3Jlc2VhcmNoJTIwbG9n" data-listing-date-sort="1606435200000" data-listing-file-modified-sort="1781609783483" data-listing-date-modified-sort="1781609783000" data-listing-reading-time-sort="7" data-listing-word-count-sort="1274">
-<div class="thumbnail"><a href="./changing-inside/perfectly-happy-in-prison.html" class="no-external">
+<div class="quarto-post image-right" data-index="10" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3Jlc2VhcmNoJTIwbG9n" data-listing-date-sort="1606435200000" data-listing-file-modified-sort="1795125060288" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="7" data-listing-word-count-sort="1274">
+<div class="thumbnail"><a href="./changing-inside/perfectly-happy-in-prison.html" class="no-external-icon">
 
 <img loading="lazy" src="./_assets/scott-webb-9u8mko3pgww-unsplash.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./changing-inside/perfectly-happy-in-prison.html" class="no-external">“I’ve been perfectly happy in prison”</a>
+<a href="./changing-inside/perfectly-happy-in-prison.html" class="no-external-icon">“I’ve been perfectly happy in prison”</a>
 </h3>
-<div class="listing-subtitle">
-<a href="./changing-inside/perfectly-happy-in-prison.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('cG9zdHM='); return false;">posts</div>
@@ -815,12 +832,14 @@ Ben Jarman
 <div class="listing-category" onclick="window.quartoListingCategory('cmVzZWFyY2glMjBsb2c='); return false;">research log</div>
 
 </div>
-<div class="delink listing-description"><a href="./changing-inside/perfectly-happy-in-prison.html" class="no-external">
+<div class="listing-description">
+<a href="./changing-inside/perfectly-happy-in-prison.html" class="no-external-icon">
 <p>Reflections on an interview with an elderly lifer who said he had enjoyed his prison sentence, and didn’t feel as though he had been punished at all</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./changing-inside/perfectly-happy-in-prison.html" class="no-external">
+<a href="./changing-inside/perfectly-happy-in-prison.html" class="no-external-icon">
 <div class="listing-date">
 2020-11-27
 </div>
@@ -830,19 +849,16 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="11" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ25ld3M=" data-listing-date-sort="1588633200000" data-listing-file-modified-sort="1781609783457" data-listing-date-modified-sort="1781609783000" data-listing-reading-time-sort="7" data-listing-word-count-sort="1207">
-<div class="thumbnail"><a href="./changing-inside/only-one-way-swim.html" class="no-external">
+<div class="quarto-post image-right" data-index="11" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ25ld3M=" data-listing-date-sort="1588633200000" data-listing-file-modified-sort="1795125060288" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="7" data-listing-word-count-sort="1207">
+<div class="thumbnail"><a href="./changing-inside/only-one-way-swim.html" class="no-external-icon">
 
 <img loading="lazy" src="./_assets/maria-sol-ponce-qHz5jg_8f04-unsplash.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./changing-inside/only-one-way-swim.html" class="no-external">New publication: Only one way to swim?</a>
+<a href="./changing-inside/only-one-way-swim.html" class="no-external-icon">New publication: Only one way to swim?</a>
 </h3>
-<div class="listing-subtitle">
-<a href="./changing-inside/only-one-way-swim.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('cG9zdHM='); return false;">posts</div>
@@ -852,12 +868,14 @@ Ben Jarman
 <div class="listing-category" onclick="window.quartoListingCategory('bmV3cw=='); return false;">news</div>
 
 </div>
-<div class="delink listing-description"><a href="./changing-inside/only-one-way-swim.html" class="no-external">
+<div class="listing-description">
+<a href="./changing-inside/only-one-way-swim.html" class="no-external-icon">
 <p>News item describing a new peer-reviewed publication</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./changing-inside/only-one-way-swim.html" class="no-external">
+<a href="./changing-inside/only-one-way-swim.html" class="no-external-icon">
 <div class="listing-date">
 2020-05-05
 </div>
@@ -867,19 +885,16 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="12" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3Jlc2VhcmNoJTIwbG9n" data-listing-date-sort="1580947200000" data-listing-file-modified-sort="1781609783650" data-listing-date-modified-sort="1781609783000" data-listing-reading-time-sort="9" data-listing-word-count-sort="1716">
-<div class="thumbnail"><a href="./changing-inside/three-stories.html" class="no-external">
+<div class="quarto-post image-right" data-index="12" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3Jlc2VhcmNoJTIwbG9n" data-listing-date-sort="1580947200000" data-listing-file-modified-sort="1795125060288" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="9" data-listing-word-count-sort="1716">
+<div class="thumbnail"><a href="./changing-inside/three-stories.html" class="no-external-icon">
 
 <img loading="lazy" src="./_assets/large-group-wallpaper-black-and-white-vector-illustration1.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./changing-inside/three-stories.html" class="no-external">Three stories</a>
+<a href="./changing-inside/three-stories.html" class="no-external-icon">Three stories</a>
 </h3>
-<div class="listing-subtitle">
-<a href="./changing-inside/three-stories.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('cG9zdHM='); return false;">posts</div>
@@ -889,12 +904,14 @@ Ben Jarman
 <div class="listing-category" onclick="window.quartoListingCategory('cmVzZWFyY2glMjBsb2c='); return false;">research log</div>
 
 </div>
-<div class="delink listing-description"><a href="./changing-inside/three-stories.html" class="no-external">
+<div class="listing-description">
+<a href="./changing-inside/three-stories.html" class="no-external-icon">
 <p>Three stories one interviewee told about briefly visiting the outside world during a very long prison sentence</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./changing-inside/three-stories.html" class="no-external">
+<a href="./changing-inside/three-stories.html" class="no-external-icon">
 <div class="listing-date">
 2020-02-06
 </div>
@@ -904,19 +921,16 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="13" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3Jlc2VhcmNoJTIwbG9n" data-listing-date-sort="1573430400000" data-listing-file-modified-sort="1781609783302" data-listing-date-modified-sort="1781609783000" data-listing-reading-time-sort="10" data-listing-word-count-sort="1905">
-<div class="thumbnail"><a href="./changing-inside/interviews-power-games.html" class="no-external">
+<div class="quarto-post image-right" data-index="13" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3Jlc2VhcmNoJTIwbG9n" data-listing-date-sort="1573430400000" data-listing-file-modified-sort="1795125060288" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="10" data-listing-word-count-sort="1905">
+<div class="thumbnail"><a href="./changing-inside/interviews-power-games.html" class="no-external-icon">
 
 <img loading="lazy" src="./_assets/d58df-interview.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./changing-inside/interviews-power-games.html" class="no-external">Interviews as power games</a>
+<a href="./changing-inside/interviews-power-games.html" class="no-external-icon">Interviews as power games</a>
 </h3>
-<div class="listing-subtitle">
-<a href="./changing-inside/interviews-power-games.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('cG9zdHM='); return false;">posts</div>
@@ -926,12 +940,14 @@ Ben Jarman
 <div class="listing-category" onclick="window.quartoListingCategory('cmVzZWFyY2glMjBsb2c='); return false;">research log</div>
 
 </div>
-<div class="delink listing-description"><a href="./changing-inside/interviews-power-games.html" class="no-external">
+<div class="listing-description">
+<a href="./changing-inside/interviews-power-games.html" class="no-external-icon">
 <p>How an interview left me feeling deeply uncomfortable, and what this told me that the interviewee might not have</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./changing-inside/interviews-power-games.html" class="no-external">
+<a href="./changing-inside/interviews-power-games.html" class="no-external-icon">
 <div class="listing-date">
 2019-11-11
 </div>
@@ -941,19 +957,16 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="14" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3Jlc2VhcmNoJTIwbG9n" data-listing-date-sort="1572480000000" data-listing-file-modified-sort="1781609783336" data-listing-date-modified-sort="1781609783000" data-listing-reading-time-sort="6" data-listing-word-count-sort="1007">
-<div class="thumbnail"><a href="./changing-inside/interviews-transactions.html" class="no-external">
+<div class="quarto-post image-right" data-index="14" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3Jlc2VhcmNoJTIwbG9n" data-listing-date-sort="1572480000000" data-listing-file-modified-sort="1795125060288" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="6" data-listing-word-count-sort="1007">
+<div class="thumbnail"><a href="./changing-inside/interviews-transactions.html" class="no-external-icon">
 
 <img loading="lazy" src="./_assets/Fish_bowl2.jpeg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./changing-inside/interviews-transactions.html" class="no-external">Interviews as transactions</a>
+<a href="./changing-inside/interviews-transactions.html" class="no-external-icon">Interviews as transactions</a>
 </h3>
-<div class="listing-subtitle">
-<a href="./changing-inside/interviews-transactions.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('cG9zdHM='); return false;">posts</div>
@@ -963,12 +976,14 @@ Ben Jarman
 <div class="listing-category" onclick="window.quartoListingCategory('cmVzZWFyY2glMjBsb2c='); return false;">research log</div>
 
 </div>
-<div class="delink listing-description"><a href="./changing-inside/interviews-transactions.html" class="no-external">
+<div class="listing-description">
+<a href="./changing-inside/interviews-transactions.html" class="no-external-icon">
 <p>How agreeing to do an interview became a negotiation, and what this says about the ‘rules of the game’ for prison research</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./changing-inside/interviews-transactions.html" class="no-external">
+<a href="./changing-inside/interviews-transactions.html" class="no-external-icon">
 <div class="listing-date">
 2019-10-31
 </div>
@@ -978,19 +993,16 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="15" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3Jlc2VhcmNoJTIwbG9n" data-listing-date-sort="1572220800000" data-listing-file-modified-sort="1781609783620" data-listing-date-modified-sort="1781609783000" data-listing-reading-time-sort="4" data-listing-word-count-sort="655">
-<div class="thumbnail"><a href="./changing-inside/rules-game-prison-research.html" class="no-external">
+<div class="quarto-post image-right" data-index="15" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3Jlc2VhcmNoJTIwbG9n" data-listing-date-sort="1572220800000" data-listing-file-modified-sort="1795125060288" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="4" data-listing-word-count-sort="655">
+<div class="thumbnail"><a href="./changing-inside/rules-game-prison-research.html" class="no-external-icon">
 
 <img loading="lazy" src="./_assets/78c21-tit-for-tat.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./changing-inside/rules-game-prison-research.html" class="no-external">The ‘rules of the game’ in prison research</a>
+<a href="./changing-inside/rules-game-prison-research.html" class="no-external-icon">The ‘rules of the game’ in prison research</a>
 </h3>
-<div class="listing-subtitle">
-<a href="./changing-inside/rules-game-prison-research.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('cG9zdHM='); return false;">posts</div>
@@ -1000,12 +1012,14 @@ Ben Jarman
 <div class="listing-category" onclick="window.quartoListingCategory('cmVzZWFyY2glMjBsb2c='); return false;">research log</div>
 
 </div>
-<div class="delink listing-description"><a href="./changing-inside/rules-game-prison-research.html" class="no-external">
+<div class="listing-description">
+<a href="./changing-inside/rules-game-prison-research.html" class="no-external-icon">
 <p>Reflections on ethical and other dilemmas associated with prison fieldwork</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./changing-inside/rules-game-prison-research.html" class="no-external">
+<a href="./changing-inside/rules-game-prison-research.html" class="no-external-icon">
 <div class="listing-date">
 2019-10-28
 </div>
@@ -1015,19 +1029,16 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="16" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3Jlc2VhcmNoJTIwbG9n" data-listing-date-sort="1568156400000" data-listing-file-modified-sort="1781609783178" data-listing-date-modified-sort="1781609783000" data-listing-reading-time-sort="8" data-listing-word-count-sort="1439">
-<div class="thumbnail"><a href="./changing-inside/comparing-sentences-2.html" class="no-external">
+<div class="quarto-post image-right" data-index="16" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3Jlc2VhcmNoJTIwbG9n" data-listing-date-sort="1568156400000" data-listing-file-modified-sort="1795125060288" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="8" data-listing-word-count-sort="1439">
+<div class="thumbnail"><a href="./changing-inside/comparing-sentences-2.html" class="no-external-icon">
 
 <img loading="lazy" src="./_assets/09668-apple-and-orange-e1567544536786.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./changing-inside/comparing-sentences-2.html" class="no-external">Comparing sentences, comparing offences: part 2</a>
+<a href="./changing-inside/comparing-sentences-2.html" class="no-external-icon">Comparing sentences, comparing offences: part 2</a>
 </h3>
-<div class="listing-subtitle">
-<a href="./changing-inside/comparing-sentences-2.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('cG9zdHM='); return false;">posts</div>
@@ -1037,12 +1048,14 @@ Ben Jarman
 <div class="listing-category" onclick="window.quartoListingCategory('cmVzZWFyY2glMjBsb2c='); return false;">research log</div>
 
 </div>
-<div class="delink listing-description"><a href="./changing-inside/comparing-sentences-2.html" class="no-external">
+<div class="listing-description">
+<a href="./changing-inside/comparing-sentences-2.html" class="no-external-icon">
 <p>Second of two posts on how lifers (and others) might compare what it means to be sent to prison for different lengths of time</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./changing-inside/comparing-sentences-2.html" class="no-external">
+<a href="./changing-inside/comparing-sentences-2.html" class="no-external-icon">
 <div class="listing-date">
 2019-09-11
 </div>
@@ -1052,19 +1065,16 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="17" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3Jlc2VhcmNoJTIwbG9n" data-listing-date-sort="1567551600000" data-listing-file-modified-sort="1781609783149" data-listing-date-modified-sort="1781609783000" data-listing-reading-time-sort="5" data-listing-word-count-sort="903">
-<div class="thumbnail"><a href="./changing-inside/comparing-sentences-1.html" class="no-external">
+<div class="quarto-post image-right" data-index="17" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3Jlc2VhcmNoJTIwbG9n" data-listing-date-sort="1567551600000" data-listing-file-modified-sort="1795125060288" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="5" data-listing-word-count-sort="903">
+<div class="thumbnail"><a href="./changing-inside/comparing-sentences-1.html" class="no-external-icon">
 
 <img loading="lazy" src="./_assets/09668-apple-and-orange-e1567544536786.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./changing-inside/comparing-sentences-1.html" class="no-external">Comparing sentences, comparing offences: part 1</a>
+<a href="./changing-inside/comparing-sentences-1.html" class="no-external-icon">Comparing sentences, comparing offences: part 1</a>
 </h3>
-<div class="listing-subtitle">
-<a href="./changing-inside/comparing-sentences-1.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('cG9zdHM='); return false;">posts</div>
@@ -1074,12 +1084,14 @@ Ben Jarman
 <div class="listing-category" onclick="window.quartoListingCategory('cmVzZWFyY2glMjBsb2c='); return false;">research log</div>
 
 </div>
-<div class="delink listing-description"><a href="./changing-inside/comparing-sentences-1.html" class="no-external">
+<div class="listing-description">
+<a href="./changing-inside/comparing-sentences-1.html" class="no-external-icon">
 <p>First of two posts on how lifers (and others) might compare what it means to be sent to prison for different lengths of time</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./changing-inside/comparing-sentences-1.html" class="no-external">
+<a href="./changing-inside/comparing-sentences-1.html" class="no-external-icon">
 <div class="listing-date">
 2019-09-04
 </div>
@@ -1089,19 +1101,16 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="18" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3Jlc2VhcmNoJTIwbG9n" data-listing-date-sort="1566169200000" data-listing-file-modified-sort="1781609783426" data-listing-date-modified-sort="1781609783000" data-listing-reading-time-sort="9" data-listing-word-count-sort="1641">
-<div class="thumbnail"><a href="./changing-inside/not-just-piece-cake.html" class="no-external">
+<div class="quarto-post image-right" data-index="18" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3Jlc2VhcmNoJTIwbG9n" data-listing-date-sort="1566169200000" data-listing-file-modified-sort="1795125060288" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="9" data-listing-word-count-sort="1641">
+<div class="thumbnail"><a href="./changing-inside/not-just-piece-cake.html" class="no-external-icon">
 
 <img loading="lazy" src="./_assets/3e8c8-cake.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./changing-inside/not-just-piece-cake.html" class="no-external">Not just a piece of cake</a>
+<a href="./changing-inside/not-just-piece-cake.html" class="no-external-icon">Not just a piece of cake</a>
 </h3>
-<div class="listing-subtitle">
-<a href="./changing-inside/not-just-piece-cake.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('cG9zdHM='); return false;">posts</div>
@@ -1111,12 +1120,14 @@ Ben Jarman
 <div class="listing-category" onclick="window.quartoListingCategory('cmVzZWFyY2glMjBsb2c='); return false;">research log</div>
 
 </div>
-<div class="delink listing-description"><a href="./changing-inside/not-just-piece-cake.html" class="no-external">
+<div class="listing-description">
+<a href="./changing-inside/not-just-piece-cake.html" class="no-external-icon">
 <p>On why hospitality in prison can mean rather more than it does elsewhere, and why a piece of cake isn’t just a piece of cake</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./changing-inside/not-just-piece-cake.html" class="no-external">
+<a href="./changing-inside/not-just-piece-cake.html" class="no-external-icon">
 <div class="listing-date">
 2019-08-19
 </div>
@@ -1126,19 +1137,16 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="19" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ25ld3M=" data-listing-date-sort="1555542000000" data-listing-file-modified-sort="1781609783510" data-listing-date-modified-sort="1781609783000" data-listing-reading-time-sort="2" data-listing-word-count-sort="305">
-<div class="thumbnail"><a href="./changing-inside/poor-prospect-indeed.html" class="no-external">
+<div class="quarto-post image-right" data-index="19" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ25ld3M=" data-listing-date-sort="1555542000000" data-listing-file-modified-sort="1795125060288" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="2" data-listing-word-count-sort="305">
+<div class="thumbnail"><a href="./changing-inside/poor-prospect-indeed.html" class="no-external-icon">
 
 <img loading="lazy" src="./_assets/maria-sol-ponce-qHz5jg_8f04-unsplash.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./changing-inside/poor-prospect-indeed.html" class="no-external">New publication: ‘A poor prospect indeed’</a>
+<a href="./changing-inside/poor-prospect-indeed.html" class="no-external-icon">New publication: ‘A poor prospect indeed’</a>
 </h3>
-<div class="listing-subtitle">
-<a href="./changing-inside/poor-prospect-indeed.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('cG9zdHM='); return false;">posts</div>
@@ -1148,12 +1156,14 @@ Ben Jarman
 <div class="listing-category" onclick="window.quartoListingCategory('bmV3cw=='); return false;">news</div>
 
 </div>
-<div class="delink listing-description"><a href="./changing-inside/poor-prospect-indeed.html" class="no-external">
+<div class="listing-description">
+<a href="./changing-inside/poor-prospect-indeed.html" class="no-external-icon">
 <p>News item listing a new peer-reviewed publication</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./changing-inside/poor-prospect-indeed.html" class="no-external">
+<a href="./changing-inside/poor-prospect-indeed.html" class="no-external-icon">
 <div class="listing-date">
 2019-04-18
 </div>
@@ -1163,19 +1173,16 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="20" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3JlYWRpbmclMjBub3Rl" data-listing-date-sort="1549670400000" data-listing-file-modified-sort="1781609783598" data-listing-date-modified-sort="1781609783000" data-listing-reading-time-sort="7" data-listing-word-count-sort="1294">
-<div class="thumbnail"><a href="./changing-inside/rehabilitation-aims-prisons-3.html" class="no-external">
+<div class="quarto-post image-right" data-index="20" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3JlYWRpbmclMjBub3Rl" data-listing-date-sort="1549670400000" data-listing-file-modified-sort="1795125060288" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="7" data-listing-word-count-sort="1294">
+<div class="thumbnail"><a href="./changing-inside/rehabilitation-aims-prisons-3.html" class="no-external-icon">
 
 <img loading="lazy" src="./_assets/Pentonvilleiso19.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./changing-inside/rehabilitation-aims-prisons-3.html" class="no-external">Rehabilitation and the aims of prisons (part 3)</a>
+<a href="./changing-inside/rehabilitation-aims-prisons-3.html" class="no-external-icon">Rehabilitation and the aims of prisons (part 3)</a>
 </h3>
-<div class="listing-subtitle">
-<a href="./changing-inside/rehabilitation-aims-prisons-3.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('cG9zdHM='); return false;">posts</div>
@@ -1185,12 +1192,14 @@ Ben Jarman
 <div class="listing-category" onclick="window.quartoListingCategory('cmVhZGluZyUyMG5vdGU='); return false;">reading note</div>
 
 </div>
-<div class="delink listing-description"><a href="./changing-inside/rehabilitation-aims-prisons-3.html" class="no-external">
+<div class="listing-description">
+<a href="./changing-inside/rehabilitation-aims-prisons-3.html" class="no-external-icon">
 <p>Last in a series of posts on how English prisons realise the aim of rehabilitation</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./changing-inside/rehabilitation-aims-prisons-3.html" class="no-external">
+<a href="./changing-inside/rehabilitation-aims-prisons-3.html" class="no-external-icon">
 <div class="listing-date">
 2019-02-09
 </div>
@@ -1200,19 +1209,16 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="21" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3JlYWRpbmclMjBub3Rl" data-listing-date-sort="1549497600000" data-listing-file-modified-sort="1781609783274" data-listing-date-modified-sort="1781609783000" data-listing-reading-time-sort="6" data-listing-word-count-sort="1099">
-<div class="thumbnail"><a href="./changing-inside/how-lifers-adapt-2.html" class="no-external">
+<div class="quarto-post image-right" data-index="21" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3JlYWRpbmclMjBub3Rl" data-listing-date-sort="1549497600000" data-listing-file-modified-sort="1795125060288" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="6" data-listing-word-count-sort="1099">
+<div class="thumbnail"><a href="./changing-inside/how-lifers-adapt-2.html" class="no-external-icon">
 
 <img loading="lazy" src="./_assets/a56b2-new-growth.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./changing-inside/how-lifers-adapt-2.html" class="no-external">Notes: how lifers adapt to imprisonment (part 2)</a>
+<a href="./changing-inside/how-lifers-adapt-2.html" class="no-external-icon">Notes: how lifers adapt to imprisonment (part 2)</a>
 </h3>
-<div class="listing-subtitle">
-<a href="./changing-inside/how-lifers-adapt-2.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('cG9zdHM='); return false;">posts</div>
@@ -1222,12 +1228,14 @@ Ben Jarman
 <div class="listing-category" onclick="window.quartoListingCategory('cmVhZGluZyUyMG5vdGU='); return false;">reading note</div>
 
 </div>
-<div class="delink listing-description"><a href="./changing-inside/how-lifers-adapt-2.html" class="no-external">
+<div class="listing-description">
+<a href="./changing-inside/how-lifers-adapt-2.html" class="no-external-icon">
 <p>Second of a series of posts prompted by reading on prison adaptation</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./changing-inside/how-lifers-adapt-2.html" class="no-external">
+<a href="./changing-inside/how-lifers-adapt-2.html" class="no-external-icon">
 <div class="listing-date">
 2019-02-07
 </div>
@@ -1237,19 +1245,16 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="22" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3JlYWRpbmclMjBub3Rl" data-listing-date-sort="1549324800000" data-listing-file-modified-sort="1781609783241" data-listing-date-modified-sort="1781609783000" data-listing-reading-time-sort="8" data-listing-word-count-sort="1546">
-<div class="thumbnail"><a href="./changing-inside/how-lifers-adapt-1.html" class="no-external">
+<div class="quarto-post image-right" data-index="22" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3JlYWRpbmclMjBub3Rl" data-listing-date-sort="1549324800000" data-listing-file-modified-sort="1795125060288" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="8" data-listing-word-count-sort="1546">
+<div class="thumbnail"><a href="./changing-inside/how-lifers-adapt-1.html" class="no-external-icon">
 
 <img loading="lazy" src="./_assets/a56b2-new-growth.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./changing-inside/how-lifers-adapt-1.html" class="no-external">Notes: how lifers adapt to imprisonment (part 1)</a>
+<a href="./changing-inside/how-lifers-adapt-1.html" class="no-external-icon">Notes: how lifers adapt to imprisonment (part 1)</a>
 </h3>
-<div class="listing-subtitle">
-<a href="./changing-inside/how-lifers-adapt-1.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('cG9zdHM='); return false;">posts</div>
@@ -1259,12 +1264,14 @@ Ben Jarman
 <div class="listing-category" onclick="window.quartoListingCategory('cmVhZGluZyUyMG5vdGU='); return false;">reading note</div>
 
 </div>
-<div class="delink listing-description"><a href="./changing-inside/how-lifers-adapt-1.html" class="no-external">
+<div class="listing-description">
+<a href="./changing-inside/how-lifers-adapt-1.html" class="no-external-icon">
 <p>First of a series of posts prompted by reading on prison adaptation</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./changing-inside/how-lifers-adapt-1.html" class="no-external">
+<a href="./changing-inside/how-lifers-adapt-1.html" class="no-external-icon">
 <div class="listing-date">
 2019-02-05
 </div>
@@ -1274,19 +1281,16 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="23" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3JlYWRpbmclMjBub3Rl" data-listing-date-sort="1549238400000" data-listing-file-modified-sort="1781609783565" data-listing-date-modified-sort="1781609783000" data-listing-reading-time-sort="7" data-listing-word-count-sort="1284">
-<div class="thumbnail"><a href="./changing-inside/rehabilitation-aims-prisons-2.html" class="no-external">
+<div class="quarto-post image-right" data-index="23" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3JlYWRpbmclMjBub3Rl" data-listing-date-sort="1549238400000" data-listing-file-modified-sort="1795125060288" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="7" data-listing-word-count-sort="1284">
+<div class="thumbnail"><a href="./changing-inside/rehabilitation-aims-prisons-2.html" class="no-external-icon">
 
 <img loading="lazy" src="./_assets/Pentonvilleiso19.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./changing-inside/rehabilitation-aims-prisons-2.html" class="no-external">Rehabilitation and the aims of prisons (part 2)</a>
+<a href="./changing-inside/rehabilitation-aims-prisons-2.html" class="no-external-icon">Rehabilitation and the aims of prisons (part 2)</a>
 </h3>
-<div class="listing-subtitle">
-<a href="./changing-inside/rehabilitation-aims-prisons-2.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('cG9zdHM='); return false;">posts</div>
@@ -1296,12 +1300,14 @@ Ben Jarman
 <div class="listing-category" onclick="window.quartoListingCategory('cmVhZGluZyUyMG5vdGU='); return false;">reading note</div>
 
 </div>
-<div class="delink listing-description"><a href="./changing-inside/rehabilitation-aims-prisons-2.html" class="no-external">
+<div class="listing-description">
+<a href="./changing-inside/rehabilitation-aims-prisons-2.html" class="no-external-icon">
 <p>Second in a series of posts on how English prisons realise the aim of rehabilitation</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./changing-inside/rehabilitation-aims-prisons-2.html" class="no-external">
+<a href="./changing-inside/rehabilitation-aims-prisons-2.html" class="no-external-icon">
 <div class="listing-date">
 2019-02-04
 </div>
@@ -1311,19 +1317,16 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="24" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3JlYWRpbmclMjBub3Rl" data-listing-date-sort="1549065600000" data-listing-file-modified-sort="1781609783537" data-listing-date-modified-sort="1781609783000" data-listing-reading-time-sort="7" data-listing-word-count-sort="1382">
-<div class="thumbnail"><a href="./changing-inside/rehabilitation-aims-prisons-1.html" class="no-external">
+<div class="quarto-post image-right" data-index="24" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3JlYWRpbmclMjBub3Rl" data-listing-date-sort="1549065600000" data-listing-file-modified-sort="1795125060288" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="7" data-listing-word-count-sort="1382">
+<div class="thumbnail"><a href="./changing-inside/rehabilitation-aims-prisons-1.html" class="no-external-icon">
 
 <img loading="lazy" src="./_assets/Pentonvilleiso19.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./changing-inside/rehabilitation-aims-prisons-1.html" class="no-external">Rehabilitation and the aims of prisons (part 1)</a>
+<a href="./changing-inside/rehabilitation-aims-prisons-1.html" class="no-external-icon">Rehabilitation and the aims of prisons (part 1)</a>
 </h3>
-<div class="listing-subtitle">
-<a href="./changing-inside/rehabilitation-aims-prisons-1.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('cG9zdHM='); return false;">posts</div>
@@ -1333,12 +1336,14 @@ Ben Jarman
 <div class="listing-category" onclick="window.quartoListingCategory('cmVhZGluZyUyMG5vdGU='); return false;">reading note</div>
 
 </div>
-<div class="delink listing-description"><a href="./changing-inside/rehabilitation-aims-prisons-1.html" class="no-external">
+<div class="listing-description">
+<a href="./changing-inside/rehabilitation-aims-prisons-1.html" class="no-external-icon">
 <p>First in a series of posts on how English prisons realise the aim of rehabilitation</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./changing-inside/rehabilitation-aims-prisons-1.html" class="no-external">
+<a href="./changing-inside/rehabilitation-aims-prisons-1.html" class="no-external-icon">
 <div class="listing-date">
 2019-02-02
 </div>
@@ -1348,19 +1353,16 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="25" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3JlYWRpbmclMjBub3Rl" data-listing-date-sort="1548633600000" data-listing-file-modified-sort="1781609783120" data-listing-date-modified-sort="1781609783000" data-listing-reading-time-sort="10" data-listing-word-count-sort="1847">
-<div class="thumbnail"><a href="./changing-inside/agenda-research-long-term-imprisonment.html" class="no-external">
+<div class="quarto-post image-right" data-index="25" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ3JlYWRpbmclMjBub3Rl" data-listing-date-sort="1548633600000" data-listing-file-modified-sort="1795125060288" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="10" data-listing-word-count-sort="1847">
+<div class="thumbnail"><a href="./changing-inside/agenda-research-long-term-imprisonment.html" class="no-external-icon">
 
 <img loading="lazy" data-src="./_assets/scott-graham-5fNmWej4tAA-unsplash.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./changing-inside/agenda-research-long-term-imprisonment.html" class="no-external">Notes: an agenda for research on long-term imprisonment</a>
+<a href="./changing-inside/agenda-research-long-term-imprisonment.html" class="no-external-icon">Notes: an agenda for research on long-term imprisonment</a>
 </h3>
-<div class="listing-subtitle">
-<a href="./changing-inside/agenda-research-long-term-imprisonment.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('cG9zdHM='); return false;">posts</div>
@@ -1370,12 +1372,14 @@ Ben Jarman
 <div class="listing-category" onclick="window.quartoListingCategory('cmVhZGluZyUyMG5vdGU='); return false;">reading note</div>
 
 </div>
-<div class="delink listing-description"><a href="./changing-inside/agenda-research-long-term-imprisonment.html" class="no-external">
+<div class="listing-description">
+<a href="./changing-inside/agenda-research-long-term-imprisonment.html" class="no-external-icon">
 <p>Reading notes on an article proposing a research agenda on long-term imprisonment</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./changing-inside/agenda-research-long-term-imprisonment.html" class="no-external">
+<a href="./changing-inside/agenda-research-long-term-imprisonment.html" class="no-external-icon">
 <div class="listing-date">
 2019-01-28
 </div>
@@ -1385,19 +1389,16 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="26" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ25ld3M=" data-listing-date-sort="1544745600000" data-listing-file-modified-sort="1781609783396" data-listing-date-modified-sort="1781609783000" data-listing-reading-time-sort="5" data-listing-word-count-sort="970">
-<div class="thumbnail"><a href="./changing-inside/lifers-right-hope.html" class="no-external">
+<div class="quarto-post image-right" data-index="26" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ25ld3M=" data-listing-date-sort="1544745600000" data-listing-file-modified-sort="1795125060288" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="5" data-listing-word-count-sort="970">
+<div class="thumbnail"><a href="./changing-inside/lifers-right-hope.html" class="no-external-icon">
 
 <img loading="lazy" data-src="./_assets/greg-rosenke-wlu3SeMLLSQ-unsplash.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./changing-inside/lifers-right-hope.html" class="no-external">Lifers and the right to hope: a new campaign</a>
+<a href="./changing-inside/lifers-right-hope.html" class="no-external-icon">Lifers and the right to hope: a new campaign</a>
 </h3>
-<div class="listing-subtitle">
-<a href="./changing-inside/lifers-right-hope.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('cG9zdHM='); return false;">posts</div>
@@ -1407,12 +1408,14 @@ Ben Jarman
 <div class="listing-category" onclick="window.quartoListingCategory('bmV3cw=='); return false;">news</div>
 
 </div>
-<div class="delink listing-description"><a href="./changing-inside/lifers-right-hope.html" class="no-external">
+<div class="listing-description">
+<a href="./changing-inside/lifers-right-hope.html" class="no-external-icon">
 <p>Link to a new campaign by Penal Reform International</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./changing-inside/lifers-right-hope.html" class="no-external">
+<a href="./changing-inside/lifers-right-hope.html" class="no-external-icon">
 <div class="listing-date">
 2018-12-14
 </div>
@@ -1422,19 +1425,16 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="27" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ25ld3M=" data-listing-date-sort="1544400000000" data-listing-file-modified-sort="1781609783362" data-listing-date-modified-sort="1781609783000" data-listing-reading-time-sort="1" data-listing-word-count-sort="166">
-<div class="thumbnail"><a href="./changing-inside/life-sentences-long-view.html" class="no-external">
+<div class="quarto-post image-right" data-index="27" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ25ld3M=" data-listing-date-sort="1544400000000" data-listing-file-modified-sort="1795125060288" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="1" data-listing-word-count-sort="166">
+<div class="thumbnail"><a href="./changing-inside/life-sentences-long-view.html" class="no-external-icon">
 
 <img loading="lazy" data-src="./_assets/maria-sol-ponce-qHz5jg_8f04-unsplash.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./changing-inside/life-sentences-long-view.html" class="no-external">Life sentences: the long view</a>
+<a href="./changing-inside/life-sentences-long-view.html" class="no-external-icon">Life sentences: the long view</a>
 </h3>
-<div class="listing-subtitle">
-<a href="./changing-inside/life-sentences-long-view.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('cG9zdHM='); return false;">posts</div>
@@ -1444,12 +1444,14 @@ Ben Jarman
 <div class="listing-category" onclick="window.quartoListingCategory('bmV3cw=='); return false;">news</div>
 
 </div>
-<div class="delink listing-description"><a href="./changing-inside/life-sentences-long-view.html" class="no-external">
+<div class="listing-description">
+<a href="./changing-inside/life-sentences-long-view.html" class="no-external-icon">
 <p>Link to a new publication by the Prison Reform Trust</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./changing-inside/life-sentences-long-view.html" class="no-external">
+<a href="./changing-inside/life-sentences-long-view.html" class="no-external-icon">
 <div class="listing-date">
 2018-12-10
 </div>
@@ -1459,19 +1461,16 @@ Ben Jarman
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="28" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ25ld3M=" data-listing-date-sort="1543881600000" data-listing-file-modified-sort="1781609783678" data-listing-date-modified-sort="1781609783000" data-listing-reading-time-sort="5" data-listing-word-count-sort="860">
-<div class="thumbnail"><a href="./changing-inside/welcome.html" class="no-external">
+<div class="quarto-post image-right" data-index="28" data-categories="cG9zdHMlMkNjaGFuZ2luZyUyMGluc2lkZSUyQ25ld3M=" data-listing-date-sort="1543881600000" data-listing-file-modified-sort="1795125060288" data-listing-date-modified-sort="1795125060000" data-listing-reading-time-sort="5" data-listing-word-count-sort="860">
+<div class="thumbnail"><a href="./changing-inside/welcome.html" class="no-external-icon">
 
 <img loading="lazy" data-src="./_assets/20131115_112633_DDF84CD5.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./changing-inside/welcome.html" class="no-external">Welcome</a>
+<a href="./changing-inside/welcome.html" class="no-external-icon">Welcome</a>
 </h3>
-<div class="listing-subtitle">
-<a href="./changing-inside/welcome.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('cG9zdHM='); return false;">posts</div>
@@ -1481,12 +1480,14 @@ Ben Jarman
 <div class="listing-category" onclick="window.quartoListingCategory('bmV3cw=='); return false;">news</div>
 
 </div>
-<div class="delink listing-description"><a href="./changing-inside/welcome.html" class="no-external">
+<div class="listing-description">
+<a href="./changing-inside/welcome.html" class="no-external-icon">
 <p>Welcome page and description of content on the site</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./changing-inside/welcome.html" class="no-external">
+<a href="./changing-inside/welcome.html" class="no-external-icon">
 <div class="listing-date">
 2018-12-04
 </div>
@@ -1506,15 +1507,50 @@ Ben Jarman
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
     if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-      const a = window.document.createElement('a');
-      a.classList.add('top-right');
-      a.classList.add('quarto-color-scheme-toggle');
-      a.href = "";
-      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
       const i = window.document.createElement("i");
       i.classList.add('bi');
-      a.appendChild(i);
-      window.document.body.appendChild(a);
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
@@ -1593,7 +1629,8 @@ Ben Jarman
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -1602,8 +1639,69 @@ Ben Jarman
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -1617,6 +1715,7 @@ Ben Jarman
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1779,44 +1878,54 @@ Ben Jarman
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1914,6 +2023,9 @@ Ben Jarman
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">

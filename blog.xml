@@ -14,8 +14,10 @@
 <url>https://benjarman.uk/profile.jpg</url>
 <title>Ben Jarman</title>
 <link>https://benjarman.uk/blog.html</link>
+<height>144</height>
+<width>144</width>
 </image>
-<generator>quarto-1.9.38</generator>
+<generator>quarto-1.11.9</generator>
 <lastBuildDate>Thu, 09 Apr 2026 23:00:00 GMT</lastBuildDate>
 <item>
   <title>New publication: “What are you in for?”</title>
@@ -26,7 +28,7 @@
   <category>publication</category>
   <guid>https://benjarman.uk/news/what-are-you-in-for.html</guid>
   <pubDate>Thu, 09 Apr 2026 23:00:00 GMT</pubDate>
-  <media:content url="https://benjarman.uk/_assets/marek-mucha-MFiekVrRagM-unsplash.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://benjarman.uk/_assets/marek-mucha-MFiekVrRagM-unsplash.jpg" medium="image" type="image/jpeg" height="96" width="144"/>
 </item>
 <item>
   <title>New submission: Law Commission homicide review</title>
@@ -37,7 +39,7 @@
   <category>consultation response</category>
   <guid>https://benjarman.uk/news/law-commission-submission.html</guid>
   <pubDate>Tue, 18 Nov 2025 00:00:00 GMT</pubDate>
-  <media:content url="https://benjarman.uk/_assets/aleix-ventayol-yPoM-wmzKMM-unsplash.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://benjarman.uk/_assets/aleix-ventayol-yPoM-wmzKMM-unsplash.jpg" medium="image" type="image/jpeg" height="96" width="144"/>
 </item>
 <item>
   <title>Historical research and public accountability</title>
@@ -48,7 +50,7 @@
   <category>consultation response</category>
   <guid>https://benjarman.uk/news/medomsley-submission.html</guid>
   <pubDate>Tue, 18 Nov 2025 00:00:00 GMT</pubDate>
-  <media:content url="https://benjarman.uk/_assets/zetong-li-jiVBqdZNXcg-unsplash.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://benjarman.uk/_assets/zetong-li-jiVBqdZNXcg-unsplash.jpg" medium="image" type="image/jpeg" height="96" width="144"/>
 </item>
 <item>
   <title>New talk</title>
@@ -59,7 +61,7 @@
   <category>publication</category>
   <guid>https://benjarman.uk/news/parole-process-talk.html</guid>
   <pubDate>Wed, 02 Jul 2025 23:00:00 GMT</pubDate>
-  <media:content url="https://benjarman.uk/_assets/srijan-mohan-V9D6ItZvhnM-unsplash.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://benjarman.uk/_assets/srijan-mohan-V9D6ItZvhnM-unsplash.jpg" medium="image" type="image/jpeg" height="180" width="144"/>
 </item>
 <item>
   <title>New publication</title>
@@ -70,7 +72,7 @@
   <category>publication</category>
   <guid>https://benjarman.uk/news/phd-available.html</guid>
   <pubDate>Wed, 18 Jun 2025 23:00:00 GMT</pubDate>
-  <media:content url="https://benjarman.uk/_assets/tim-alex-FC1uuekWoZc-unsplash.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://benjarman.uk/_assets/tim-alex-FC1uuekWoZc-unsplash.jpg" medium="image" type="image/jpeg" height="96" width="144"/>
 </item>
 <item>
   <title>New talk</title>
@@ -81,7 +83,7 @@
   <category>publication</category>
   <guid>https://benjarman.uk/news/ldw-talk.html</guid>
   <pubDate>Thu, 13 Feb 2025 00:00:00 GMT</pubDate>
-  <media:content url="https://benjarman.uk/_assets/viktor-forgacs-LNwIJHUtED4-unsplash.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://benjarman.uk/_assets/viktor-forgacs-LNwIJHUtED4-unsplash.jpg" medium="image" type="image/jpeg" height="89" width="144"/>
 </item>
 <item>
   <title>New publication</title>
@@ -92,7 +94,7 @@
   <category>publication</category>
   <guid>https://benjarman.uk/news/sentencing-review-response.html</guid>
   <pubDate>Tue, 07 Jan 2025 00:00:00 GMT</pubDate>
-  <media:content url="https://benjarman.uk/_assets/wesley-tingey-9z9fxr_7Z-k-unsplash.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://benjarman.uk/_assets/wesley-tingey-9z9fxr_7Z-k-unsplash.jpg" medium="image" type="image/jpeg" height="202" width="144"/>
 </item>
 <item>
   <title>Remembering Fishmongers Hall</title>
@@ -102,7 +104,7 @@
   <category>posts</category>
   <guid>https://benjarman.uk/blog/fishmongers-hall-five-years.html</guid>
   <pubDate>Fri, 29 Nov 2024 00:00:00 GMT</pubDate>
-  <media:content url="https://benjarman.uk/_assets/jack-and-friends.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://benjarman.uk/_assets/jack-and-friends.jpg" medium="image" type="image/jpeg" height="131" width="144"/>
 </item>
 <item>
   <title>Welcome to my new academic homepage</title>
@@ -112,7 +114,7 @@
   <category>news</category>
   <guid>https://benjarman.uk/news/welcome-new-homepage.html</guid>
   <pubDate>Wed, 27 Nov 2024 00:00:00 GMT</pubDate>
-  <media:content url="https://benjarman.uk/profile.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://benjarman.uk/profile.jpg" medium="image" type="image/jpeg" height="144" width="144"/>
 </item>
 <item>
   <title>“…even roses grow out of sh*t, don’t they?”</title>
@@ -124,7 +126,7 @@
   <category>research log</category>
   <guid>https://benjarman.uk/changing-inside/even-roses-grow.html</guid>
   <pubDate>Sun, 20 Dec 2020 00:00:00 GMT</pubDate>
-  <media:content url="https://benjarman.uk/_assets/john-tecuceanu-w_EXlvIk2Vk-unsplash.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://benjarman.uk/_assets/john-tecuceanu-w_EXlvIk2Vk-unsplash.jpg" medium="image" type="image/jpeg" height="216" width="144"/>
 </item>
 <item>
   <title>“I’ve been perfectly happy in prison”</title>
@@ -136,7 +138,7 @@
   <category>research log</category>
   <guid>https://benjarman.uk/changing-inside/perfectly-happy-in-prison.html</guid>
   <pubDate>Fri, 27 Nov 2020 00:00:00 GMT</pubDate>
-  <media:content url="https://benjarman.uk/_assets/scott-webb-9u8mko3pgww-unsplash.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://benjarman.uk/_assets/scott-webb-9u8mko3pgww-unsplash.jpg" medium="image" type="image/jpeg" height="96" width="144"/>
 </item>
 <item>
   <title>New publication: Only one way to swim?</title>
@@ -148,7 +150,7 @@
   <category>news</category>
   <guid>https://benjarman.uk/changing-inside/only-one-way-swim.html</guid>
   <pubDate>Mon, 04 May 2020 23:00:00 GMT</pubDate>
-  <media:content url="https://benjarman.uk/_assets/maria-sol-ponce-qHz5jg_8f04-unsplash.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://benjarman.uk/_assets/maria-sol-ponce-qHz5jg_8f04-unsplash.jpg" medium="image" type="image/jpeg" height="69" width="144"/>
 </item>
 <item>
   <title>Three stories</title>
@@ -160,7 +162,7 @@
   <category>research log</category>
   <guid>https://benjarman.uk/changing-inside/three-stories.html</guid>
   <pubDate>Thu, 06 Feb 2020 00:00:00 GMT</pubDate>
-  <media:content url="https://benjarman.uk/_assets/large-group-wallpaper-black-and-white-vector-illustration1.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://benjarman.uk/_assets/large-group-wallpaper-black-and-white-vector-illustration1.jpg" medium="image" type="image/jpeg" height="94" width="144"/>
 </item>
 <item>
   <title>Interviews as power games</title>
@@ -172,7 +174,7 @@
   <category>research log</category>
   <guid>https://benjarman.uk/changing-inside/interviews-power-games.html</guid>
   <pubDate>Mon, 11 Nov 2019 00:00:00 GMT</pubDate>
-  <media:content url="https://benjarman.uk/_assets/d58df-interview.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://benjarman.uk/_assets/d58df-interview.jpg" medium="image" type="image/jpeg" height="108" width="144"/>
 </item>
 <item>
   <title>Interviews as transactions</title>
@@ -184,7 +186,7 @@
   <category>research log</category>
   <guid>https://benjarman.uk/changing-inside/interviews-transactions.html</guid>
   <pubDate>Thu, 31 Oct 2019 00:00:00 GMT</pubDate>
-  <media:content url="https://benjarman.uk/_assets/Fish_bowl2.jpeg" medium="image" type="image/jpeg"/>
+  <media:content url="https://benjarman.uk/_assets/Fish_bowl2.jpeg" medium="image" type="image/jpeg" height="96" width="144"/>
 </item>
 <item>
   <title>The ‘rules of the game’ in prison research</title>
@@ -196,7 +198,7 @@
   <category>research log</category>
   <guid>https://benjarman.uk/changing-inside/rules-game-prison-research.html</guid>
   <pubDate>Mon, 28 Oct 2019 00:00:00 GMT</pubDate>
-  <media:content url="https://benjarman.uk/_assets/78c21-tit-for-tat.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://benjarman.uk/_assets/78c21-tit-for-tat.jpg" medium="image" type="image/jpeg" height="81" width="144"/>
 </item>
 <item>
   <title>Comparing sentences, comparing offences: part 2</title>
@@ -208,7 +210,7 @@
   <category>research log</category>
   <guid>https://benjarman.uk/changing-inside/comparing-sentences-2.html</guid>
   <pubDate>Tue, 10 Sep 2019 23:00:00 GMT</pubDate>
-  <media:content url="https://benjarman.uk/_assets/09668-apple-and-orange-e1567544536786.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://benjarman.uk/_assets/09668-apple-and-orange-e1567544536786.jpg" medium="image" type="image/jpeg" height="108" width="144"/>
 </item>
 <item>
   <title>Comparing sentences, comparing offences: part 1</title>
@@ -220,7 +222,7 @@
   <category>research log</category>
   <guid>https://benjarman.uk/changing-inside/comparing-sentences-1.html</guid>
   <pubDate>Tue, 03 Sep 2019 23:00:00 GMT</pubDate>
-  <media:content url="https://benjarman.uk/_assets/09668-apple-and-orange-e1567544536786.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://benjarman.uk/_assets/09668-apple-and-orange-e1567544536786.jpg" medium="image" type="image/jpeg" height="108" width="144"/>
 </item>
 <item>
   <title>Not just a piece of cake</title>
@@ -232,7 +234,7 @@
   <category>research log</category>
   <guid>https://benjarman.uk/changing-inside/not-just-piece-cake.html</guid>
   <pubDate>Sun, 18 Aug 2019 23:00:00 GMT</pubDate>
-  <media:content url="https://benjarman.uk/_assets/3e8c8-cake.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://benjarman.uk/_assets/3e8c8-cake.jpg" medium="image" type="image/jpeg" height="103" width="144"/>
 </item>
 <item>
   <title>New publication: ‘A poor prospect indeed’</title>
@@ -244,7 +246,7 @@
   <category>news</category>
   <guid>https://benjarman.uk/changing-inside/poor-prospect-indeed.html</guid>
   <pubDate>Wed, 17 Apr 2019 23:00:00 GMT</pubDate>
-  <media:content url="https://benjarman.uk/_assets/maria-sol-ponce-qHz5jg_8f04-unsplash.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://benjarman.uk/_assets/maria-sol-ponce-qHz5jg_8f04-unsplash.jpg" medium="image" type="image/jpeg" height="69" width="144"/>
 </item>
 </channel>
 </rss>

@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -16,10 +16,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -57,23 +60,24 @@ div.csl-indent {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../logo.png" rel="icon" type="image/png">
+<link href="../_brand/favicon.png" rel="icon" type="image/png">
 <script src="../site_libs/cookie-consent/cookie-consent.js"></script>
 <link href="../site_libs/cookie-consent/cookie-consent.css" rel="stylesheet">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-5a8ea6506bd74de719dafad1d662b7b4.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-31f71cfee8fb6cb433a9ce015cec3520.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-5a8ea6506bd74de719dafad1d662b7b4.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6b423f165eeea3787de40cb4f8e821c3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-fd696e037b083c4ef7f91900b63d0ef0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6b423f165eeea3787de40cb4f8e821c3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-87185400eb66b24265d77df13de72fee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-2a08879757db88b8c7eb4df967c17029.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-87185400eb66b24265d77df13de72fee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": true,
@@ -130,11 +134,13 @@ cookieconsent.run({
 <link rel="stylesheet" href="../styles.css">
 <meta property="og:title" content="Penal theory, personal ethics and the life sentence in empirical perspective – Ben Jarman">
 <meta property="og:description" content="Invited paper given online, in the University of Hull’s Criminology Rising Star series">
-<meta property="og:image" content="https://benjarman.uk/publications/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg==">
+<meta property="og:image" content="https://benjarman.uk/profile.jpg">
 <meta property="og:site_name" content="Ben Jarman">
 <meta property="og:locale" content="en_GB">
+<meta property="og:image:height" content="1438">
+<meta property="og:image:width" content="1438">
 <meta name="citation_title" content="Penal theory, personal ethics and the life sentence in empirical perspective">
-<meta name="citation_abstract" content="This paper examines ethical thinking and adaptation among men serving life sentences for murder in England and Wales, drawing on in-depth interviews with 66 prisoners across three institutions. Through the lens of anthropological approaches to ethics, it analyses how age at conviction and offense circumstances shape prisoners&amp;amp;#039; moral reasoning and adaptation to imprisonment. The study finds that adaptation patterns vary significantly by life stage: younger prisoners tend to frame their imprisonment as preparation for a different future, while those convicted in middle age focus on maintaining health and simple pleasures, and older prisoners derive meaning primarily from past experiences. The paper also explores how different offence circumstances affect prisoners' moral self-understanding, identifying a distinction between &amp;quot;washable&quot; and &quot;indelible&quot; moral stains. Finally, it critically examines how risk assessment frameworks can undermine the morally communicative function of punishment, particularly for prisoners who engage honestly with their offending behaviour. The findings suggest that current frameworks for understanding prison adaptation require greater nuance, especially regarding how risk management practices may impede genuine accountability and moral development. This research contributes to debates about the purpose and effectiveness of life sentences while highlighting the complex relationship between punishment, risk, and moral communication in long-term imprisonment.
+<meta name="citation_abstract" content="This paper examines ethical thinking and adaptation among men serving life sentences for murder in England and Wales, drawing on in-depth interviews with 66 prisoners across three institutions. Through the lens of anthropological approaches to ethics, it analyses how age at conviction and offense circumstances shape prisoners' moral reasoning and adaptation to imprisonment. The study finds that adaptation patterns vary significantly by life stage: younger prisoners tend to frame their imprisonment as preparation for a different future, while those convicted in middle age focus on maintaining health and simple pleasures, and older prisoners derive meaning primarily from past experiences. The paper also explores how different offence circumstances affect prisoners' moral self-understanding, identifying a distinction between &quot;washable&quot; and &quot;indelible&quot; moral stains. Finally, it critically examines how risk assessment frameworks can undermine the morally communicative function of punishment, particularly for prisoners who engage honestly with their offending behaviour. The findings suggest that current frameworks for understanding prison adaptation require greater nuance, especially regarding how risk management practices may impede genuine accountability and moral development. This research contributes to debates about the purpose and effectiveness of life sentences while highlighting the complex relationship between punishment, risk, and moral communication in long-term imprisonment.
 ">
 <meta name="citation_keywords" content="life imprisonment,england and wales,penal theory,moral communication,risk assessment,retributivism">
 <meta name="citation_author" content="Ben Jarman">
@@ -145,35 +151,34 @@ cookieconsent.run({
 <meta name="citation_fulltext_html_url" content="https://www.repository.cam.ac.uk/handle/1810/322528">
 <meta name="citation_doi" content="10.17863/CAM.69984">
 <meta name="citation_language" content="en-GB">
-<meta name="citation_reference" content="citation_title=Life Imprisonment: A Global Human Rights Analysis;,citation_author=Dirk Zyl Smit;,citation_author=Catherine Appleton;,citation_publication_date=2019;,citation_cover_date=2019;,citation_year=2019;,citation_isbn=978-0-674-98911-5;">
-<meta name="citation_reference" content="citation_title=Bromley Briefings Prison Factfile: Winter 2021;,citation_author=Prison Reform Trust;,citation_publication_date=2021-01;,citation_cover_date=2021-01;,citation_year=2021;,citation_fulltext_html_url=http://www.prisonreformtrust.org.uk/Portals/0/Documents/Bromley%20Briefings/Winter%202021%20Factfile%20final.pdf;,citation_technical_report_institution=Prison Reform Trust;,citation_series_title=Bromley Briefings;">
-<meta name="citation_reference" content="citation_title=Bromley Briefings Prison Factfile Autumn 2018;,citation_author=Prison Reform Trust;,citation_publication_date=2018-12;,citation_cover_date=2018-12;,citation_year=2018;,citation_fulltext_html_url=http://www.prisonreformtrust.org.uk/Portals/0/Documents/Bromley%20Briefings/Autumn%202018%20Factfile.pdf;,citation_technical_report_institution=Prison Reform Trust;,citation_series_title=Bromley Briefings;">
-<meta name="citation_reference" content="citation_title=Imperative for Inclusion of Long Termers and Lifers in Research and Policy: Forgotten Prisoners;,citation_author=Lila Kazemian;,citation_author=Jeremy Travis;,citation_publication_date=2015-05;,citation_cover_date=2015-05;,citation_year=2015;,citation_fulltext_html_url=http://doi.wiley.com/10.1111/1745-9133.12126;,citation_issue=2;,citation_doi=10/gfttxn;,citation_issn=15386473;,citation_volume=14;,citation_journal_title=Criminology &amp;amp;amp; Public Policy;,citation_publisher=http://doi.wiley.com/10.1111/1745-9133.12126;">
-<meta name="citation_reference" content="citation_title=Mature Coping Among Life-Sentenced Inmates: An Exploratory Study of Adjustment Dynamics;,citation_author=R. Johnson;,citation_author=A. Dobrzanska;,citation_publication_date=2005;,citation_cover_date=2005;,citation_year=2005;,citation_journal_title=Corrections Compendium;">
-<meta name="citation_reference" content="citation_title=Lifers: Seeking redemption in prison;,citation_author=John Irwin;,citation_publication_date=2009;,citation_cover_date=2009;,citation_year=2009;,citation_isbn=978-0-415-80168-3;,citation_series_title=Criminology and justice studies;">
-<meta name="citation_reference" content="citation_title=After life imprisonment: Reentry in the era of mass incarceration;,citation_author=Marieke Liem;,citation_publication_date=2016;,citation_cover_date=2016;,citation_year=2016;,citation_fulltext_html_url=https://www.degruyter.com/view/title/577783;,citation_isbn=978-1-4798-6074-6;,citation_series_title=New perspectives in crime, deviance, and law series;">
-<meta name="citation_reference" content="citation_title=Too easy to keep: Life-sentenced prisoners and the future of mass incarceration;,citation_author=Steven Kelly Herbert;,citation_publication_date=2019;,citation_cover_date=2019;,citation_year=2019;,citation_isbn=978-0-520-30050-7;">
-<meta name="citation_reference" content="citation_title=Positive Growth and Redemption in Prison : Finding Light Behind Bars and Beyond;,citation_author=Lila Kazemian;,citation_publication_date=2019;,citation_cover_date=2019;,citation_year=2019;,citation_fulltext_html_url=http://www.taylorfrancis.com/books/9780429458149;,citation_isbn=978-0-429-45814-9;">
-<meta name="citation_reference" content="citation_title=Swimming with the Tide: Adapting to Long-Term Imprisonment;,citation_author=Ben Crewe;,citation_author=Susie Hulley;,citation_author=Serena Wright;,citation_publication_date=2017;,citation_cover_date=2017;,citation_year=2017;,citation_fulltext_html_url=https://doi.org/10.1080/07418825.2016.1190394;,citation_issue=3;,citation_doi=10/gfkdpd;,citation_issn=0741-8825;,citation_volume=34;,citation_journal_title=Justice Quarterly;,citation_publisher=https://doi.org/10.1080/07418825.2016.1190394;">
-<meta name="citation_reference" content="citation_title=Life after Life Imprisonment;,citation_author=Catherine Appleton;,citation_publication_date=2010;,citation_cover_date=2010;,citation_year=2010;,citation_fulltext_html_url=http://www.oxfordscholarship.com/view/10.1093/acprof:oso/9780199582716.001.0001/acprof-9780199582716;,citation_isbn=978-0-19-958271-6;,citation_series_title=Clarendon studies in criminology;">
-<meta name="citation_reference" content="citation_title=Nothing to Lose? A Comparative Examination of Prison Misconduct Rates Among Life-Without-Parole and Other Long-Term High-Security Inmates;,citation_author=Mark D. Cunningham;,citation_author=Jon R. Sorensen;,citation_publication_date=2006-12;,citation_cover_date=2006-12;,citation_year=2006;,citation_fulltext_html_url=http://journals.sagepub.com/doi/10.1177/0093854806288273;,citation_issue=6;,citation_doi=10/b6hh9q;,citation_issn=0093-8548, 1552-3594;,citation_volume=33;,citation_journal_title=Criminal Justice and Behavior;,citation_publisher=http://journals.sagepub.com/doi/10.1177/0093854806288273;">
-<meta name="citation_reference" content="citation_title=Punishment as moral communication: The experiences of long-term prisoners;,citation_author=Marguerite Schinkel;,citation_publication_date=2014-12;,citation_cover_date=2014-12;,citation_year=2014;,citation_fulltext_html_url=http://journals.sagepub.com/doi/ 10.1177/1462474514548789;,citation_issue=5;,citation_doi=10/f6rzts;,citation_issn=1462-4745, 1741-3095;,citation_volume=16;,citation_journal_title=Punishment &amp;amp;amp; Society;,citation_publisher=http://journals.sagepub.com/doi/ 10.1177/1462474514548789;">
-<meta name="citation_reference" content="citation_title=Nothing to Lose? An Examination of Prison Misconduct Among Life-Without-Parole Inmates;,citation_author=Jonathan R. Sorensen;,citation_author=Thomas J. Reidy;,citation_publication_date=2019;,citation_cover_date=2019;,citation_year=2019;,citation_fulltext_html_url=https://doi.org/10.1177/0032885518814719;,citation_issue=1;,citation_doi=10/gfkzk3;,citation_issn=0032-8855;,citation_volume=99;,citation_journal_title=The Prison Journal;,citation_publisher=https://doi.org/10.1177/0032885518814719;">
-<meta name="citation_reference" content="citation_title=The prison as a reinventive institution;,citation_author=Ben Crewe;,citation_author=Alice Ievins;,citation_publication_date=2019;,citation_cover_date=2019;,citation_year=2019;,citation_fulltext_html_url=https://doi.org/10.1177/1362480619841900;,citation_doi=10/gfzr9s;,citation_issn=1362-4806;,citation_journal_title=Theoretical Criminology;,citation_publisher=https://doi.org/10.1177/1362480619841900;">
-<meta name="citation_reference" content="citation_title=Prisoners, solitude, and time;,citation_author=Ian O’Donnell;,citation_publication_date=2014;,citation_cover_date=2014;,citation_year=2014;,citation_isbn=978-0-19-968448-9;,citation_series_title=Clarendon studies in criminology;">
-<meta name="citation_reference" content="citation_title=Being imprisoned: Punishment, adaptation and desistance;,citation_author=Marguerite Schinkel;,citation_publication_date=2014;,citation_cover_date=2014;,citation_year=2014;,citation_isbn=978-1-137-44082-2;">
-<meta name="citation_reference" content="citation_title=Finding Freedom and Rethinking Power: Islamic Piety in English High Security Prisons;,citation_author=Ryan J. Williams;,citation_publication_date=2018;,citation_cover_date=2018;,citation_year=2018;,citation_fulltext_html_url=https://academic.oup.com/bjc/article-abstract/58/3/730/3862715;,citation_issue=3;,citation_doi=10/gf6jhg;,citation_issn=0007-0955;,citation_volume=58;,citation_journal_title=The British Journal of Criminology;,citation_publisher=https://academic.oup.com/bjc/article-abstract/58/3/730/3862715;">
-<meta name="citation_reference" content="citation_title=Only one way to swim? The offence and the life course in accounts of adaptation to life imprisonment;,citation_author=Ben Jarman;,citation_publication_date=2020;,citation_cover_date=2020;,citation_year=2020;,citation_fulltext_html_url=https://academic.oup.com/bjc/article/60/6/1460/5828494;,citation_issue=6;,citation_doi=10/ggs23w;,citation_issn=0007-0955;,citation_volume=60;,citation_journal_title=The British Journal of Criminology;,citation_publisher=https://academic.oup.com/bjc/article/60/6/1460/5828494;">
-<meta name="citation_reference" content="citation_title=Adaptation, moral community and power in a prison for men convicted of sex offences;,citation_author=Alice Ievins;,citation_publication_date=2017;,citation_cover_date=2017;,citation_year=2017;,citation_fulltext_html_url=https://www.repository.cam.ac.uk/handle/1810/275211;,citation_publisher=University of Cambridge;">
-<meta name="citation_reference" content="citation_title=Punishment, Communication, and Community;,citation_abstract=The question &amp;amp;amp;quot;What can justify criminal punishment ?&amp;quot; becomes especially insistent at times, like our own, of penal crisis, when serious doubts are raised not only about the justice or efficacy of particular modes of punishment, but about the very legitimacy of the whole penal system. Recent theorizing about punishment offers a variety of answers to that question-answers that try to make plausible sense of the idea that punishment is justified as being deserved for past crimes; answers that try to identify some beneficial consequences in terms of which punishment might be justified; as well as abolitionist answers telling us that we should seek to abolish, rather than to justify, criminal punishment. This book begins with a critical survey of recent trends in penal theory, but goes on to develop an original account (based on Duff’s earlier Trials and Punishments) of criminal punishment as a mode of moral communication, aimed at inducing repentance, reform, and reconciliation through reparation-an account that undercuts the traditional controversies between consequentialist and retributivist penal theories, and that shows how abolitionist concerns can properly be met by a system of communicative punishments. In developing this account, Duff articulates the &quot;liberal communitarian&quot; conception of political society (and of the role of the criminal law) on which it depends; he discusses the meaning and role of different modes of punishment, showing how they can constitute appropriate modes of moral communication between political community and its citizens; and he identifies the essential preconditions for the justice of punishment as thus conceived-preconditions whose non-satisfaction makes our own system of criminal punishment morally problematic. Punishment, Communication, and Community offers no easy answers, but provides a rich and ambitious ideal of what criminal punishment could be-an ideal of what criminal punishment cold be-and ideal that challenges existing penal theories as well as our existing penal theories as well as our existing penal practices.;,citation_author=Antony Duff;,citation_publication_date=2003;,citation_cover_date=2003;,citation_year=2003;,citation_fulltext_html_url=https://search.ebscohost.com/login.aspx?direct=true&amp;amp;scope=site&amp;db=nlebk&amp;db=nlabk&amp;AN=690240;,citation_isbn=978-0-19-802643-3 978-0-19-510429-5 978-0-19-516666-8;">
-<meta name="citation_reference" content="citation_title=“Perfectly individualized and constantly visible”? Lateral tightness in a prison holding men convicted of sex offences;,citation_abstract=Late-modern penal power has been described as “tight”. Through the increasing use of indeterminate sentences and psychological assessment, and the growing insistence that prisoners engage in self-government, the prison monitors and seeks to change those it holds. This tight and disciplinarian power is often described as contributing to the increasing fragmentation and atomisation of the prisoner community. However, this article, which is based on research conducted in a English medium-security prison for men convicted of sex offences, argues that tightness can operate through the prisoner community, in a process which it terms “lateral regulation”. It shows that prisoners spend a lot of time observing, categorising and policing their peers, in ways which replicate and often uphold the more formal systems of power. However, the relationship between these two systems of power is complex, and prisoners’ collective self-regulation can conflict with and challenge the demands of the penal institution, in a way which reveals some of the weaknesses in the institution’s disciplinary gaze, and indicates the normative motivations underlying this regulation.;,citation_author=Alice Ievins;,citation_publication_date=2020-07;,citation_cover_date=2020-07;,citation_year=2020;,citation_issue=1;,citation_doi=10.1177/2632666320936433;,citation_issn=2632-6663;,citation_volume=1;,citation_journal_title=Incarceration;">
-<meta name="citation_reference" content="citation_title=Positive growth and redemption in prison: Finding light behind bars and beyond;,citation_author=Lila Kazemian;,citation_publication_date=2019-10;,citation_cover_date=2019-10;,citation_year=2019;,citation_fulltext_html_url=https://www.taylorfrancis.com/books/9780429856853;,citation_doi=10.4324/9780429458149;,citation_isbn=978-0-429-45814-9;,citation_series_title=International series on desistance and rehabilitation;">
-<meta name="citation_reference" content="citation_title=The Subject of Virtue: An Anthropology of Ethics and Freedom;,citation_author=James Laidlaw;,citation_publication_date=2013;,citation_cover_date=2013;,citation_year=2013;,citation_fulltext_html_url=http://ebooks.cambridge.org/ref/id/CBO9781139236232;,citation_doi=10.1017/CBO9781139236232;,citation_isbn=978-1-139-23623-2;">
-<meta name="citation_reference" content="citation_title=Release of Prisoners (Alteration of Relevant Proportion of Sentence) Order 2019: Prison Reform Trust analysis of the Government’s Impact Assessment for the House of Lords debate on 22 January 2020;,citation_author=Prison Reform Trust;,citation_publication_date=2019-01;,citation_cover_date=2019-01;,citation_year=2019;,citation_fulltext_html_url=http://www.prisonreformtrust.org.uk/Portals/0/Documents/Parliament/Release%20of%20Prisoners%20Order%20PRT%20HOL%20briefing.pdf;,citation_publisher=Prison Reform Trust;">
-<meta name="citation_reference" content="citation_title=Theorizing the Performative Effects of Penal Risk Technologies: (Re)producing the Subject Who Must Be Dangerous;,citation_abstract=This article explores the ways in which practices of risk assessment exert material and semiotic effects that structure how penal subjects are constituted, imagined, and governed. In so doing, it proposes conceptual shifts in how we understand risk logics and practices. It contends that techniques of assessment and classification within parole operate performatively; that is, they do not so much describe reality as they constitute, structure and alter what they appear to report on. While this occurs through shaping the beliefs of penal actors – that is, through ideological mechanisms – this article focuses on the ways in which assessments exert institutional, bureaucratic and automatic effects independent of beliefs. I argue that, through exerting these effects, assessments make the risk of paroled subjects an institutional and practical certainty. While the dangerousness of individuals on parole is historically and ideologically contingent, contemporary practices of risk operate in a way that precludes the possibility of a non-dangerous individual.;,citation_author=Robert Werth;,citation_publication_date=2019-06;,citation_cover_date=2019-06;,citation_year=2019;,citation_fulltext_html_url=https://doi.org/10.1177/0964663918773542;,citation_issue=3;,citation_doi=10.1177/0964663918773542;,citation_issn=0964-6639;,citation_volume=28;,citation_journal_title=Social &amp;amp;amp; Legal Studies;">
+<meta name="citation_reference" content="citation_title=Life Imprisonment: A Global Human Rights Analysis; citation_author=Dirk Zyl Smit; citation_author=Catherine Appleton; citation_publication_date=2019; citation_cover_date=2019; citation_year=2019; citation_isbn=978-0-674-98911-5;">
+<meta name="citation_reference" content="citation_title=Bromley Briefings Prison Factfile: Winter 2021; citation_author=Prison Reform Trust; citation_publication_date=2021-01; citation_cover_date=2021-01; citation_year=2021; citation_fulltext_html_url=http://www.prisonreformtrust.org.uk/Portals/0/Documents/Bromley%20Briefings/Winter%202021%20Factfile%20final.pdf; citation_firstpage=66; citation_technical_report_institution=Prison Reform Trust; citation_series_title=Bromley Briefings;">
+<meta name="citation_reference" content="citation_title=Bromley Briefings Prison Factfile Autumn 2018; citation_author=Prison Reform Trust; citation_publication_date=2018-12; citation_cover_date=2018-12; citation_year=2018; citation_fulltext_html_url=http://www.prisonreformtrust.org.uk/Portals/0/Documents/Bromley%20Briefings/Autumn%202018%20Factfile.pdf; citation_technical_report_institution=Prison Reform Trust; citation_series_title=Bromley Briefings;">
+<meta name="citation_reference" content="citation_title=Imperative for Inclusion of Long Termers and Lifers in Research and Policy: Forgotten Prisoners; citation_author=Lila Kazemian; citation_author=Jeremy Travis; citation_publication_date=2015-05; citation_cover_date=2015-05; citation_year=2015; citation_fulltext_html_url=http://doi.wiley.com/10.1111/1745-9133.12126; citation_issue=2; citation_doi=10/gfttxn; citation_issn=15386473; citation_volume=14; citation_firstpage=355; citation_lastpage=395; citation_journal_title=Criminology &amp; Public Policy; citation_publisher=http://doi.wiley.com/10.1111/1745-9133.12126;">
+<meta name="citation_reference" content="citation_title=Mature Coping Among Life-Sentenced Inmates: An Exploratory Study of Adjustment Dynamics; citation_author=R. Johnson; citation_author=A. Dobrzanska; citation_publication_date=2005; citation_cover_date=2005; citation_year=2005; citation_firstpage=8; citation_lastpage=38; citation_journal_title=Corrections Compendium;">
+<meta name="citation_reference" content="citation_title=Lifers: Seeking redemption in prison; citation_author=John Irwin; citation_publication_date=2009; citation_cover_date=2009; citation_year=2009; citation_isbn=978-0-415-80168-3; citation_series_title=Criminology and justice studies;">
+<meta name="citation_reference" content="citation_title=After life imprisonment: Reentry in the era of mass incarceration; citation_author=Marieke Liem; citation_publication_date=2016; citation_cover_date=2016; citation_year=2016; citation_fulltext_html_url=https://www.degruyter.com/view/title/577783; citation_isbn=978-1-4798-6074-6; citation_series_title=New perspectives in crime, deviance, and law series;">
+<meta name="citation_reference" content="citation_title=Too easy to keep: Life-sentenced prisoners and the future of mass incarceration; citation_author=Steven Kelly Herbert; citation_publication_date=2019; citation_cover_date=2019; citation_year=2019; citation_isbn=978-0-520-30050-7;">
+<meta name="citation_reference" content="citation_title=Swimming with the Tide: Adapting to Long-Term Imprisonment; citation_author=Ben Crewe; citation_author=Susie Hulley; citation_author=Serena Wright; citation_publication_date=2017; citation_cover_date=2017; citation_year=2017; citation_fulltext_html_url=https://doi.org/10.1080/07418825.2016.1190394; citation_issue=3; citation_doi=10/gfkdpd; citation_issn=0741-8825; citation_volume=34; citation_firstpage=517; citation_lastpage=541; citation_journal_title=Justice Quarterly; citation_publisher=https://doi.org/10.1080/07418825.2016.1190394;">
+<meta name="citation_reference" content="citation_title=Life after Life Imprisonment; citation_author=Catherine Appleton; citation_publication_date=2010; citation_cover_date=2010; citation_year=2010; citation_fulltext_html_url=http://www.oxfordscholarship.com/view/10.1093/acprof:oso/9780199582716.001.0001/acprof-9780199582716; citation_isbn=978-0-19-958271-6; citation_series_title=Clarendon studies in criminology;">
+<meta name="citation_reference" content="citation_title=Nothing to Lose? A Comparative Examination of Prison Misconduct Rates Among Life-Without-Parole and Other Long-Term High-Security Inmates; citation_author=Mark D. Cunningham; citation_author=Jon R. Sorensen; citation_publication_date=2006-12; citation_cover_date=2006-12; citation_year=2006; citation_fulltext_html_url=http://journals.sagepub.com/doi/10.1177/0093854806288273; citation_issue=6; citation_doi=10/b6hh9q; citation_issn=0093-8548, 1552-3594; citation_volume=33; citation_firstpage=683; citation_lastpage=705; citation_journal_title=Criminal Justice and Behavior; citation_publisher=http://journals.sagepub.com/doi/10.1177/0093854806288273;">
+<meta name="citation_reference" content="citation_title=Punishment as moral communication: The experiences of long-term prisoners; citation_author=Marguerite Schinkel; citation_publication_date=2014-12; citation_cover_date=2014-12; citation_year=2014; citation_fulltext_html_url=http://journals.sagepub.com/doi/ 10.1177/1462474514548789; citation_issue=5; citation_doi=10/f6rzts; citation_issn=1462-4745, 1741-3095; citation_volume=16; citation_firstpage=578; citation_lastpage=597; citation_journal_title=Punishment &amp; Society; citation_publisher=http://journals.sagepub.com/doi/ 10.1177/1462474514548789;">
+<meta name="citation_reference" content="citation_title=Nothing to Lose? An Examination of Prison Misconduct Among Life-Without-Parole Inmates; citation_author=Jonathan R. Sorensen; citation_author=Thomas J. Reidy; citation_publication_date=2019; citation_cover_date=2019; citation_year=2019; citation_fulltext_html_url=https://doi.org/10.1177/0032885518814719; citation_issue=1; citation_doi=10/gfkzk3; citation_issn=0032-8855; citation_volume=99; citation_firstpage=46; citation_lastpage=65; citation_journal_title=The Prison Journal; citation_publisher=https://doi.org/10.1177/0032885518814719;">
+<meta name="citation_reference" content="citation_title=The prison as a reinventive institution; citation_author=Ben Crewe; citation_author=Alice Ievins; citation_publication_date=2019; citation_cover_date=2019; citation_year=2019; citation_fulltext_html_url=https://doi.org/10.1177/1362480619841900; citation_doi=10/gfzr9s; citation_issn=1362-4806; citation_firstpage=https://doi.org/10.1177/1362480619841900; citation_journal_title=Theoretical Criminology; citation_publisher=https://doi.org/10.1177/1362480619841900;">
+<meta name="citation_reference" content="citation_title=Prisoners, solitude, and time; citation_author=Ian O’Donnell; citation_publication_date=2014; citation_cover_date=2014; citation_year=2014; citation_isbn=978-0-19-968448-9; citation_series_title=Clarendon studies in criminology;">
+<meta name="citation_reference" content="citation_title=Being imprisoned: Punishment, adaptation and desistance; citation_author=Marguerite Schinkel; citation_publication_date=2014; citation_cover_date=2014; citation_year=2014; citation_isbn=978-1-137-44082-2;">
+<meta name="citation_reference" content="citation_title=Finding Freedom and Rethinking Power: Islamic Piety in English High Security Prisons; citation_author=Ryan J. Williams; citation_publication_date=2018; citation_cover_date=2018; citation_year=2018; citation_fulltext_html_url=https://academic.oup.com/bjc/article-abstract/58/3/730/3862715; citation_issue=3; citation_doi=10/gf6jhg; citation_issn=0007-0955; citation_volume=58; citation_firstpage=730; citation_lastpage=748; citation_journal_title=The British Journal of Criminology; citation_publisher=https://academic.oup.com/bjc/article-abstract/58/3/730/3862715;">
+<meta name="citation_reference" content="citation_title=Only one way to swim? The offence and the life course in accounts of adaptation to life imprisonment; citation_author=Ben Jarman; citation_publication_date=2020; citation_cover_date=2020; citation_year=2020; citation_fulltext_html_url=https://academic.oup.com/bjc/article/60/6/1460/5828494; citation_issue=6; citation_doi=10/ggs23w; citation_issn=0007-0955; citation_volume=60; citation_firstpage=1460; citation_lastpage=1479; citation_journal_title=The British Journal of Criminology; citation_publisher=https://academic.oup.com/bjc/article/60/6/1460/5828494;">
+<meta name="citation_reference" content="citation_title=Adaptation, moral community and power in a prison for men convicted of sex offences; citation_author=Alice Ievins; citation_publication_date=2017; citation_cover_date=2017; citation_year=2017; citation_fulltext_html_url=https://www.repository.cam.ac.uk/handle/1810/275211; citation_publisher=University of Cambridge;">
+<meta name="citation_reference" content="citation_title=Punishment, Communication, and Community; citation_abstract=The question &quot;What can justify criminal punishment ?&quot; becomes especially insistent at times, like our own, of penal crisis, when serious doubts are raised not only about the justice or efficacy of particular modes of punishment, but about the very legitimacy of the whole penal system. Recent theorizing about punishment offers a variety of answers to that question-answers that try to make plausible sense of the idea that punishment is justified as being deserved for past crimes; answers that try to identify some beneficial consequences in terms of which punishment might be justified; as well as abolitionist answers telling us that we should seek to abolish, rather than to justify, criminal punishment. This book begins with a critical survey of recent trends in penal theory, but goes on to develop an original account (based on Duff’s earlier Trials and Punishments) of criminal punishment as a mode of moral communication, aimed at inducing repentance, reform, and reconciliation through reparation-an account that undercuts the traditional controversies between consequentialist and retributivist penal theories, and that shows how abolitionist concerns can properly be met by a system of communicative punishments. In developing this account, Duff articulates the &quot;liberal communitarian&quot; conception of political society (and of the role of the criminal law) on which it depends; he discusses the meaning and role of different modes of punishment, showing how they can constitute appropriate modes of moral communication between political community and its citizens; and he identifies the essential preconditions for the justice of punishment as thus conceived-preconditions whose non-satisfaction makes our own system of criminal punishment morally problematic. Punishment, Communication, and Community offers no easy answers, but provides a rich and ambitious ideal of what criminal punishment could be-an ideal of what criminal punishment cold be-and ideal that challenges existing penal theories as well as our existing penal theories as well as our existing penal practices.; citation_author=Antony Duff; citation_publication_date=2003; citation_cover_date=2003; citation_year=2003; citation_fulltext_html_url=https://search.ebscohost.com/login.aspx?direct=true&amp;scope=site&amp;db=nlebk&amp;db=nlabk&amp;AN=690240; citation_isbn=978-0-19-802643-3 978-0-19-510429-5 978-0-19-516666-8;">
+<meta name="citation_reference" content="citation_title=“Perfectly individualized and constantly visible”? Lateral tightness in a prison holding men convicted of sex offences; citation_abstract=Late-modern penal power has been described as “tight”. Through the increasing use of indeterminate sentences and psychological assessment, and the growing insistence that prisoners engage in self-government, the prison monitors and seeks to change those it holds. This tight and disciplinarian power is often described as contributing to the increasing fragmentation and atomisation of the prisoner community. However, this article, which is based on research conducted in a English medium-security prison for men convicted of sex offences, argues that tightness can operate through the prisoner community, in a process which it terms “lateral regulation”. It shows that prisoners spend a lot of time observing, categorising and policing their peers, in ways which replicate and often uphold the more formal systems of power. However, the relationship between these two systems of power is complex, and prisoners’ collective self-regulation can conflict with and challenge the demands of the penal institution, in a way which reveals some of the weaknesses in the institution’s disciplinary gaze, and indicates the normative motivations underlying this regulation.; citation_author=Alice Ievins; citation_publication_date=2020-07; citation_cover_date=2020-07; citation_year=2020; citation_issue=1; citation_doi=10.1177/2632666320936433; citation_issn=2632-6663; citation_volume=1; citation_journal_title=Incarceration;">
+<meta name="citation_reference" content="citation_title=Positive growth and redemption in prison: Finding light behind bars and beyond; citation_author=Lila Kazemian; citation_publication_date=2019-10; citation_cover_date=2019-10; citation_year=2019; citation_fulltext_html_url=https://www.taylorfrancis.com/books/9780429856853; citation_doi=10.4324/9780429458149; citation_isbn=978-0-429-45814-9; citation_series_title=International series on desistance and rehabilitation;">
+<meta name="citation_reference" content="citation_title=The Subject of Virtue: An Anthropology of Ethics and Freedom; citation_author=James Laidlaw; citation_publication_date=2013; citation_cover_date=2013; citation_year=2013; citation_fulltext_html_url=http://ebooks.cambridge.org/ref/id/CBO9781139236232; citation_doi=10.1017/CBO9781139236232; citation_isbn=978-1-139-23623-2;">
+<meta name="citation_reference" content="citation_title=Release of Prisoners (Alteration of Relevant Proportion of Sentence) Order 2019: Prison Reform Trust analysis of the Government’s Impact Assessment for the House of Lords debate on 22 January 2020; citation_author=Prison Reform Trust; citation_publication_date=2019-01; citation_cover_date=2019-01; citation_year=2019; citation_fulltext_html_url=http://www.prisonreformtrust.org.uk/Portals/0/Documents/Parliament/Release%20of%20Prisoners%20Order%20PRT%20HOL%20briefing.pdf; citation_publisher=Prison Reform Trust;">
+<meta name="citation_reference" content="citation_title=Theorizing the Performative Effects of Penal Risk Technologies: (Re)producing the Subject Who Must Be Dangerous; citation_abstract=This article explores the ways in which practices of risk assessment exert material and semiotic effects that structure how penal subjects are constituted, imagined, and governed. In so doing, it proposes conceptual shifts in how we understand risk logics and practices. It contends that techniques of assessment and classification within parole operate performatively; that is, they do not so much describe reality as they constitute, structure and alter what they appear to report on. While this occurs through shaping the beliefs of penal actors – that is, through ideological mechanisms – this article focuses on the ways in which assessments exert institutional, bureaucratic and automatic effects independent of beliefs. I argue that, through exerting these effects, assessments make the risk of paroled subjects an institutional and practical certainty. While the dangerousness of individuals on parole is historically and ideologically contingent, contemporary practices of risk operate in a way that precludes the possibility of a non-dangerous individual.; citation_author=Robert Werth; citation_publication_date=2019-06; citation_cover_date=2019-06; citation_year=2019; citation_fulltext_html_url=https://doi.org/10.1177/0964663918773542; citation_issue=3; citation_doi=10.1177/0964663918773542; citation_issn=0964-6639; citation_volume=28; citation_firstpage=327; citation_lastpage=348; citation_journal_title=Social &amp; Legal Studies;">
 </head>
 
-<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -196,6 +201,7 @@ cookieconsent.run({
       for (let i=0; i < toggles.length; i++) {
         const toggle = toggles[i];
         if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
           if (alternate) {
             toggle.classList.add("alternate");
           } else {
@@ -225,13 +231,19 @@ cookieconsent.run({
       manageTransitions('#quarto-margin-sidebar .nav-link', true);
       // Switch the toggles
       setColorSchemeToggle(alternate)
-      // Hack to workaround the fact that safari doesn't
-      // properly recolor the scrollbar when toggling (#1455)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
       if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
         manageTransitions("body", false);
-        window.scrollTo(0, 1);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
         setTimeout(() => {
-          window.scrollTo(0, 0);
+          window.scrollTo(0, scrollY);
           manageTransitions("body", true);
         }, 40);
       }
@@ -325,6 +337,7 @@ cookieconsent.run({
       // Read the current dark / light value
       let toAlternate = !hasAlternateSentinel();
       toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
       setStyleSentinel(toAlternate);
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
@@ -339,15 +352,18 @@ cookieconsent.run({
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../_brand/favicon.svg" alt="BJ" class="navbar-logo light-content">
+    <img src="../_brand/favicon.svg" alt="BJ" class="navbar-logo dark-content">
+    </a>
     <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">Ben Jarman</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -386,8 +402,9 @@ cookieconsent.run({
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -409,10 +426,10 @@ cookieconsent.run({
     
   <div class="quarto-title-meta-author">
     <div class="quarto-title-meta-heading">Author</div>
-    <div class="quarto-title-meta-heading">Affiliation</div>
+    <div class="quarto-title-meta-heading">Affiliations</div>
     
       <div class="quarto-title-meta-contents">
-      <p class="author">Ben Jarman <a href="https://orcid.org/0000-0003-3527-5437" class="quarto-title-author-orcid"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
+      <p class="author">Ben Jarman <a href="https://orcid.org/0000-0003-3527-5437" class="quarto-title-author-orcid" aria-label="ORCID profile for Ben Jarman"> <img alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
     </div>
     <div class="quarto-title-meta-contents">
           <p class="affiliation">
@@ -462,7 +479,7 @@ cookieconsent.run({
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
@@ -480,7 +497,7 @@ cookieconsent.run({
 <div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="jarmanPenalTheoryPersonal2021.pdf"><i class="bi bi-file-pdf"></i>Typst</a></li></ul></div></nav>
     </div>
 <!-- main -->
-<main class="content quarto-banner-title-block" id="quarto-document-content">
+<main class="content quarto-banner-title-block" id="quarto-document-content" tabindex="-1">
 
 
 
@@ -538,7 +555,7 @@ Note
 <section id="findings" class="level1">
 <h1>Findings</h1>
 <p>In describing my findings, I’m going to cover three things: the sentence and the life course; the offence and the moral messages it communicates; and some concluding reflections.</p>
-<p>So I mentioned before the theoretical model we have of adaptation to a long sentence. This slide is intended to schematise that process as a series of questions someone might put to themselves. </p>
+<p>So I mentioned before the theoretical model we have of adaptation to a long sentence. This slide is intended to schematise that process as a series of questions someone might put to themselves.</p>
 <section id="the-life-course" class="level2">
 <h2 class="anchored" data-anchor-id="the-life-course">The life course</h2>
 <p>I want now to sketch out a few brief descriptions of individuals who were at different points in the life course. I invite you to think about how the answers to these questions might differ for each person I describe.</p>
@@ -667,7 +684,7 @@ Williams, R. J. (2018). <a href="https://doi.org/10/gf6jhg">Finding <span>Freedo
 <div id="ref-vanzylsmitLifeImprisonmentGlobal2019" class="csl-entry" role="listitem">
 Zyl Smit, D. van, &amp; Appleton, C. (2019). <em>Life <span>Imprisonment</span>: A <span>Global</span> <span>Human</span> <span>Rights</span> <span>Analysis</span></em>, Cambridge, MA: Harvard University Press.
 </div>
-</div></section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div>All rights reserved.</div></div></section><section class="quarto-appendix-contents" id="quarto-copyright"><h2 class="anchored quarto-appendix-heading">Copyright</h2><div class="quarto-appendix-contents"><div>© Ben Jarman, 2021</div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@unpublished{jarmanPenalTheoryPersonal2021,
+</div></section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div>All rights reserved.</div></div></section><section class="quarto-appendix-contents" id="quarto-copyright"><h2 class="anchored quarto-appendix-heading">Copyright</h2><div class="quarto-appendix-contents"><div>© Ben Jarman, 2021</div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@unpublished{jarmanPenalTheoryPersonal2021,
   author = {Jarman, Ben},
   title = {Penal Theory, Personal Ethics and the Life Sentence in
     Empirical Perspective},
@@ -701,7 +718,7 @@ Zyl Smit, D. van, &amp; Appleton, C. (2019). <em>Life <span>Imprisonment</span>:
     between punishment, risk, and moral communication in long-term
     imprisonment.}
 }
-</code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-jarmanPenalTheoryPersonal2021" class="csl-entry quarto-appendix-citeas" role="listitem">
+</code></pre><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-jarmanPenalTheoryPersonal2021" class="csl-entry quarto-appendix-citeas" role="listitem">
 Jarman, B. (2021, April). <em>Penal theory, personal ethics and the life
 sentence in empirical perspective</em>, Webinar, Online. doi:<a href="https://doi.org/10.17863/CAM.69984">10.17863/CAM.69984</a>
 </div></div></section></div></main> <!-- /main -->
@@ -709,15 +726,50 @@ sentence in empirical perspective</em>, Webinar, Online. doi:<a href="https://do
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
     if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-      const a = window.document.createElement('a');
-      a.classList.add('top-right');
-      a.classList.add('quarto-color-scheme-toggle');
-      a.href = "";
-      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
       const i = window.document.createElement("i");
       i.classList.add('bi');
-      a.appendChild(i);
-      window.document.body.appendChild(a);
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
@@ -796,7 +848,8 @@ sentence in empirical perspective</em>, Webinar, Online. doi:<a href="https://do
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -805,8 +858,69 @@ sentence in empirical perspective</em>, Webinar, Online. doi:<a href="https://do
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -820,6 +934,7 @@ sentence in empirical perspective</em>, Webinar, Online. doi:<a href="https://do
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -982,44 +1097,54 @@ sentence in empirical perspective</em>, Webinar, Online. doi:<a href="https://do
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1117,6 +1242,9 @@ sentence in empirical perspective</em>, Webinar, Online. doi:<a href="https://do
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">
