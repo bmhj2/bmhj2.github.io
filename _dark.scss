@@ -1,9 +1,14 @@
 /*-- scss:defaults --*/
+// Navbar: the brand makes it the dark-mode primary (oxblood-pale), which reads
+// as pink. Use a deep oxblood instead, keeping oxblood-pale for links.
+$navbar-bg: #4A1820;
+$navbar-fg: #EFE7E2;
+
 // Base document colors
 // $body-bg: #212529;
 // $body-color: #dddddd;
 // $link-color: #8d0000;
-// $navbar-bg: #071178;
 
 // Code blocks
 $code-block-bg-alpha: -.8;
+
