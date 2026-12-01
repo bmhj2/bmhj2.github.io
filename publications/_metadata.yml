@@ -58,7 +58,10 @@ format:
     toc-depth: 2
     toc-indent: 1.5em
     toc-title: Contents
-    font-paths: "~/.fonts"
-    mainfont: "minion pro"
+    # Plain Typst output: these partials drop the site brand (colours, fonts,
+    # logo), which Quarto applies to Typst even with brand: false
+    template-partials:
+      - _typst/page.typ
+      - _typst/typst-show.typ
 format-links:
   - typst
