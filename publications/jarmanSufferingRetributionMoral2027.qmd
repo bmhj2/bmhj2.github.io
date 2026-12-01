@@ -7,7 +7,7 @@ abstract: |
     Our findings question some of the assumptions made by communicative accounts of retribution. We offer empirical support for Zaibert's [-@zaibertRethinkingPunishment2018] critique of retributivist 'simple-mindedness', suggesting that legitimate punishment requires acknowledgement of irreducible moral conflicts. The contemporary life sentence, by necessitating emotional suppression and reducing ethical considerations to questions of risk management, mirrors the 'impoverished' theories of value Zaibert identifies in some philosophical justifications of punishment. Rather than facilitating dialogical moral communication [@duffPunishmentCommunicationCommunity2001] or symbolic vindication [@hamptonCorrectingHarmsRighting1991], these sentences obstruct meaningful moral engagement. We conclude that life imprisonment functions less as legitimate punishment than as institutionalised vengeance, failing even on retributivist grounds.
   
 authors:
-  - id: bmhj
+  - id: bj
     name:
       given: Ben
       family: Jarman
