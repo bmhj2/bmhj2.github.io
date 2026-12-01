@@ -1,6 +1,15 @@
 /*-- scss:defaults --*/
+// Callout colours, toned to the oxblood palette. Flatly's default "blue" is a
+// near-black navy, which is why note callouts looked black with a grey header.
+$callout-color-note: #2E5E80;
+$callout-color-tip: #3F6B4A;
+$callout-color-warning: #9A7440;
+$callout-color-caution: #A6693B;
+$callout-color-important: #6B1F2A;
+
 // Base document colors
 // $body-color: #dddddd;
 // $link-color: #8d0000;
 // $navbar-bg: #071178;
 // Code blocks
+
