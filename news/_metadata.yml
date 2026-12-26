@@ -1,5 +1,5 @@
 google-scholar: true
-csl: cambridge-university-press-author-date.csl
+csl: ../_assets/cambridge-university-press-author-date.csl
 title-block-banner: true
 title-block-style: default
 link-citations: true

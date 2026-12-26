@@ -5,10 +5,12 @@ project:
 brand: _brand/_brand.yml
 
 website:
-  # announcement: 
-  #   icon: info-circle
+  # Announcement bar, ready for a book's publication: uncomment, and complete
+  # the [bracketed] parts.
+  # announcement:
+  #   icon: book
   #   dismissable: true
-  #   content: ""
+  #   content: "**[Book title]** is out now with [publisher]. [Find out more](https://[link])"
   #   type: primary
   #   position: below-navbar
   image: profile.jpg
@@ -36,7 +38,7 @@ website:
       href: blog.xml
   google-analytics: "G-M798KNBF6D"
   cookie-consent:
-    type: implied
+    type: express
     style: simple
   open-graph:
     locale: en_GB
@@ -50,6 +52,8 @@ website:
       © 2003-2027 Ben Jarman. All rights reserved except where indicated per page.
     right: >
       Powered by [Quarto](https://quarto.org/)
+  # Plain-text copies of each page for AI tools
+  llms-txt: true
   search:
     keyboard-shortcut: [ "f" ]
     copy-button: true

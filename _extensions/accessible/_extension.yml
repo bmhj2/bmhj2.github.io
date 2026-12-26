@@ -1,0 +1,22 @@
+title: Accessible PDF
+author: Ben Jarman
+version: 1.0.0
+quarto-required: ">=1.9.0"
+contributes:
+  formats:
+    # PDFs for full-text publications, without the site's colours, fonts or logo
+    typst:
+      papersize: a4
+      columns: 1
+      number-sections: false
+      toc: true
+      toc-depth: 2
+      toc-indent: 1.5em
+      toc-title: Contents
+      # Accessible PDF. Typst stops with an error if the file can't meet it.
+      pdf-standard: ua-1
+      filters:
+        - no-brand-heading-font.lua
+      template-partials:
+        - page.typ
+        - typst-show.typ

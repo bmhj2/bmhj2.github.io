@@ -32,7 +32,8 @@ citeproc: true
 appendix-style: plain
 draft: false
 format:
-  typst:
+  html: default
+  accessible-typst:
     number-sections: true
 keywords:
   - life imprisonment
@@ -50,6 +51,7 @@ keywords:
 toc: true
 
 citation:
+  pdf-url: https://benjarman.uk/publications/jarmanLawCommissionHomicide2025.pdf
   id: jarmanSubmissionLawCommissions2025
   abstract: >-
     This submission to the Law Commission's review of the law of homicide draws on qualitative research with 66 men serving mandatory life sentences for murder across different sentence stages. Around four-fifths initially pleaded not guilty; only one-quarter denied guilt when interviewed years later—a shift revealing that capacity for accountability develops over time. The evidence identifies three structural problems with how current law treats accountability: Schedule 21's mechanistic severity creates conditions hostile to moral reflection; joint enterprise's attribution of equal culpability prevents secondary parties from engaging with their actual wrongdoing; and current partial defences recognise some vulnerability patterns while missing others. In each case, the law assumes at sentencing that nothing will change, contains no mechanism to respond when it does, and creates conditions impeding the moral work supposedly justifying punishment. The submission argues for 'second look' provisions and proposes reforms to joint enterprise doctrine and partial defences.

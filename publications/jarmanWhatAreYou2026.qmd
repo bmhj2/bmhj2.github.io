@@ -136,7 +136,11 @@ draft: false
 toc: true
 toc-depth: 2
 bibliography: jarmanWhatAreYou2026.yaml
+format:
+  html: default
+  accessible-typst: default
 citation:
+  pdf-url: https://benjarman.uk/publications/jarmanWhatAreYou2026.pdf
   author:
     - family: Jarman
       given: Ben
@@ -227,7 +231,7 @@ The second dimension examines *what prisons do*, in communicating with people an
 
 The third dimension examines what *prisons are for*. This is a question of purpose and aims, and situates moral communication within a wider context. It connects to how we theorise prison legitimacy, and to broader questions about whether imprisonment delivers something more salutary than mere pain, and how its harms can be justified. Such justifications are shaped by the aims of sentencing, and the extent to which these are realised. This is because different penal logics---whether retributive, rehabilitative, deterrent, or incapacitative---imply different messages about wrongdoing. Different penal logics also co-exist within the same institutional context, producing tensions and contradictions. Still, both the content of censure, and the efficacy of prisons in delivering it, are amenable to empirical investigation. This places the offence---how it is understood by both the individual and the institution---centre-stage.
 
-### Mick
+## Mick
 
 Mick,[^3] held in a medium-security prison for men convicted of sex offences, was heavily involved in the informal prisoner economy, and frequently got into bitter, public arguments with prison staff. When interviewed, however, it became clear that this defiant persona stemmed from his complicated relationship to his imprisonment. When Mick was a child, he was persistently abused by an adult family member, and said that this had involved coercing him (Mick) into his own acts of perpetration. Years later, he reported his abuser to the police, but was ultimately prosecuted for acts which he said he had committed under duress as a child. He was found guilty, and sentenced to a sentence of several years in prison.
 

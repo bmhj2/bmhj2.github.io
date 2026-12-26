@@ -53,7 +53,11 @@ toc: true # select - false per _metadata.yml default
 draft: false # select
 bibliography: jarmanWhoseDataAnyway2025.yaml
 citeproc: true
+format:
+  html: default
+  accessible-typst: default
 citation:
+  pdf-url: https://benjarman.uk/publications/jarmanWhoseDataAnyway2025.pdf
   id: jarmanWhoseDataAnyway2025
   author:
     - family: Jarman

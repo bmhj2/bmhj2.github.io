@@ -3,7 +3,16 @@ abstract: >
   [add]
   
 author:
-  - ref: bj # also consider roles additions as per https://quarto.org/docs/journals/authors.html
+  - name:
+      given: Ben
+      family: Jarman
+      literal: Ben Jarman
+    email: ben@benjarman.uk
+    orcid: 0000-0003-3527-5437
+    url: https://benjarman.uk
+    affiliation:
+      - ref: soton # or bbk, cam: addresses are in _metadata.yml
+    # also consider roles additions as per https://quarto.org/docs/journals/authors.html
 title: "[add]" # add
 subtitle: "[add]" # add if needed
 date: "YYYY-MM-DD"
@@ -17,8 +26,8 @@ funding:
   statement: "[add]" # see schema at https://quarto.org/docs/authoring/front-matter.html#funding
 keywords:  
   - [add]
-doi: 
-url: 
+# doi: "[add]"
+url: "[add]"
 copyright:
   holder: © Ben Jarman
   year: YYYY
@@ -30,6 +39,7 @@ citation: true
 
 format:
   revealjs:
+    output-file: "[citekey]-slides.html" # a separate name, as the page itself is [citekey].html
     incremental: true
     theme: dark
     menu: 

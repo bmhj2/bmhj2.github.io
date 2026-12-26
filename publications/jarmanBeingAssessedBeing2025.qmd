@@ -63,11 +63,13 @@ copyright:
   holder: © Ben Jarman
   year: 2025
 toc: false
-format-links:
-  - typst
 draft: false
 bibliography: jarmanBeingAssessedBeing2025.bib
+format:
+  html: default
+  accessible-typst: default
 citation:
+  pdf-url: https://benjarman.uk/publications/jarmanBeingAssessedBeing2025.pdf
   id: jarmanBeingAssessedBeing2025
   abstract: >-
     This paper draws on qualitative data from interviews with men serving life
@@ -107,7 +109,7 @@ citation:
 Slides for this talk are available on request: use the contact links [here](/index.qmd).
 :::
 
-## Introduction
+# Introduction
 
 This paper bridges past and future research. My PhD analysed how men serving life sentences for murder navigate moral questions and institutional demands for risk reduction. I used interviews and prison documents to explore these questions with 48 men held in two English prisons, in 2019 and early 2020.
 
@@ -119,7 +121,7 @@ Given these gaps in our understanding, today I'll describe three themes from re-
 
 After covering these themes, I’ll draw together some threads and relate them to the new research I’ve got in the pipeline; and in the discussion at the end, I’d love to hear what resonates with you.
 
-## Temporal disruption: the parole process and lived time
+# Temporal disruption: the parole process and lived time
 
 My first theme relates to time. Entering the parole process appeared to disrupt participants’ experience of time, reactivating past events and future possibilities in ways that were often disorienting.
 
@@ -138,7 +140,7 @@ As some of these quotes suggest, some participants were increasingly perceiving 
 This temporal disorientation gives past actions new significance whilst future possibilities feel simultaneously urgent and illusory. Having experienced years of ‘nothing time’ in which they felt they had been ignored, being up for review caused many of these men to reflect on what was under scrutiny. Those who were approaching their first few reviews, and did not yet feel trapped in the cycle, often expressed hopes for a particular kind of recognition.
 
 
-## Procedural expectations: risk assessment vs. moral evaluation
+# Procedural expectations: risk assessment vs. moral evaluation
 
 What they discovered in practice was a tension between expectation and reality. My second theme relates to expectations of the process. Administratively, a parole review is a risk assessment—nothing more, nothing less. It decides only whether continued incarceration is necessary to protect the public. But the Board’s ‘court-like’ functions mean that it also exercises sentencing powers [@padfieldTariffHumanRights2002]. Its decisions inevitably communicate something normative, raising questions—within prisons and among the wider public—about the moral justifications for punishment, and about who ‘deserves’ freedom. Many participants expected the parole process to engage in this kind of evaluation, and they mostly discovered that it did not.
 
@@ -159,7 +161,7 @@ It wasn't exactly that a risk focus was seen as illegitimate. Grant insisted tha
 While I’m not trying to downplay the importance of risk assessment, these examples reveal how it also fails to recognise that lifers have often experienced personal change in a language and a register which doesn’t resonate with the risk paradigm. Learning that this disconnect exists, and learning (like Grant and Nicholas) to accept its demands, represented a performative challenge, and it's performativity that's my third theme.
 
 
-## Performativity: self-presentation and psychological integrity
+# Performativity: self-presentation and psychological integrity
 
 Self-presentation emerged as a prominent theme, which I'll discuss as performativity—acknowledging that performance implies an audience.
 
@@ -178,7 +180,7 @@ Those repeatedly knocked back showed different patterns. Chris, facing the possi
 What I’m suggesting, again, is that for those who return to the process over and over again, performing a certain kind of selfhood and putting their hopes in the Board’s hands, there may be diminishing returns. Fred and Chris prioritised psychological and narrative integrity over continued engagement. As Derek, who at 35 years and counting was the longest-serving prisoner in my whole sample, remarked: “It’s the hope that kills you”.
 
 
-## Future directions: beyond prisoner testimony
+# Future directions: beyond prisoner testimony
 
 How do decision-makers perceive different presentational styles? Do *they* recognise performative compliance, and if so, how do they interpret it in making their assessments? How do prisoners fare who cannot find psychologically sustainable ways of engaging with risk frameworks?
 

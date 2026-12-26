@@ -30,7 +30,6 @@ author:
 
 bibliography: jarmanPartFurnitureNow2022.bib
 citeproc: true
-csl: cambridge-university-press-author-date.csl
 keywords: 
   - penal theory
   - moral communication
@@ -57,7 +56,11 @@ copyright: "© Ben Jarman, 2024"
 license: All rights reserved
 description: Conference paper, delivered at a workshop in Cambridge in 2022
 
+format:
+  html: default
+  accessible-typst: default
 citation:
+  pdf-url: https://benjarman.uk/publications/jarmanPartFurnitureNow2022.pdf
   id: jarmanPartFurnitureNow2022
   abstract: >
     People serving indeterminate prison sentences in England & Wales progress largely based on assessments by officials of how well they have performed against the expectation to ‘reduce their risk’ of harming others in future. Prison scholars have noted that this kind of assessment prompts pains of ‘tightness’. This paper draws on case studies of two life-sentenced men in an open prison, both contemplating the ‘tight’ conditions under which they might be released, and reflecting on their ethical lives in light of these. It describes the moral messages they received through punishment, and how they responded, ethically, to these. The paper argues that both men felt morally thwarted. For one, apparently impressive rehabilitative progress meant little because his licence conditions would make it impossible to fully pursue what he saw as as ‘good’ life; for the other, it felt impossible to mould himself to the complicated expectations risk management measures communicated. Both men were framing their ethical goals mainly in relation to the demands of their sentences rather than the lives they hoped to lead afterwards. This undermined one of the sentence’s supposed aims, to reform and rehabilitate them and restore them to a position of qualified freedom.

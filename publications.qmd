@@ -4,23 +4,91 @@ description: "A collection of publications by Ben"
 format:
   html: default
 title-block-style: none
+# One listing for each heading below. Pages are sorted into them by category, so
+# every publication needs exactly one of the categories listed here (it can have
+# others as well).
 listing:
-  type: table
-  contents:
-    - "publications/*.qmd"
-    - "publications/archived.yml"
-  sort: "date desc"
-  categories: true
-  feed:
-    type: partial
-    description: 'Ben Jarman | Latest publications'
-    language: en-gb
-  fields: [date, title, subtitle, keywords, author]
-  sort-ui: [date, title]
+  - id: articles
+    type: table
+    contents: &all
+      - "publications/*.qmd"
+      - "publications/archived.yml"
+    include:
+      categories: [journal article]
+    sort: "date desc"
+    categories: true
+    fields: [date, title, subtitle, keywords, author]
+    sort-ui: [date, title]
+    # One feed (publications.xml) covers all five listings
+    feed:
+      type: partial
+      description: 'Ben Jarman | Latest publications'
+      language: en-gb
+  - id: reports
+    type: table
+    contents: *all
+    include:
+      categories: [report, briefing paper, toolkit, case study]
+    sort: "date desc"
+    categories: true
+    fields: [date, title, subtitle, keywords, author]
+    sort-ui: [date, title]
+  - id: evidence
+    type: table
+    contents: *all
+    include:
+      categories: [consultation response]
+    sort: "date desc"
+    categories: true
+    fields: [date, title, subtitle, keywords, author]
+    sort-ui: [date, title]
+  - id: talks
+    type: table
+    contents: *all
+    include:
+      categories: [conference paper, lecture, presentation]
+    sort: "date desc"
+    categories: true
+    fields: [date, title, subtitle, keywords, author]
+    sort-ui: [date, title]
+  - id: theses
+    type: table
+    contents: *all
+    include:
+      categories: [thesis]
+    sort: "date desc"
+    categories: true
+    fields: [date, title, subtitle, keywords, author]
+    sort-ui: [date, title]
 appendix-style: none
 citation: false
 ---
 
 ::: {.callout-note}
 This page lists academic publications. Some fulltexts are available to read or download here. Others are available via external links to a non-paywalled site.
+:::
+
+## Journal articles
+
+::: {#articles}
+:::
+
+## Reports, briefings and toolkits
+
+::: {#reports}
+:::
+
+## Evidence and consultation responses
+
+::: {#evidence}
+:::
+
+## Talks and conference papers
+
+::: {#talks}
+:::
+
+## Theses
+
+::: {#theses}
 :::

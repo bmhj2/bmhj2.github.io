@@ -27,7 +27,7 @@ author:
 date: 2024-09-12
 
 bibliography: jarmanRiskSelfGovernance2024.bib
-csl: cambridge-university-press-author-date.csl
+csl: ../_assets/cambridge-university-press-author-date.csl
 funding:
   statement: "The author received funding for this research via an ESRC Knowledge Exchange PhD Studentship, reference 2405252, co-funded by a Quakers in Britain Adult Education Grant, reference AE-016 2018/19."
 keywords:

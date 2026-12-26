@@ -21,7 +21,11 @@ author:
 bibliography: jarmanIndependentSentencingReview2025.bib
 categories:
   - consultation response
+format:
+  html: default
+  accessible-typst: default
 citation:
+  pdf-url: https://benjarman.uk/publications/jarmanIndependentSentencingReview2025.pdf
   id: jarmanCallEvidenceIndependent2025
   abstract: >-
     This submission to the Independent Sentencing Review draws on empirical

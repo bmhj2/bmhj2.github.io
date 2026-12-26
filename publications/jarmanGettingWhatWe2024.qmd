@@ -45,7 +45,11 @@ description: Keynote lecture given in July 2024 to the annual meeting of British
 bibliography: jarmanGettingWhatWe2024.bib
 draft: false # remove after finishing.
 
+format:
+  html: default
+  accessible-typst: default
 citation:
+  pdf-url: https://benjarman.uk/publications/jarmanGettingWhatWe2024.pdf
   id: jarmanGettingWhatWe2024
   abstract: >
     In this lecture, Ben explores the myth and reality in how society responds to serious crimes, charting the uses and abuses of retributive punishment, rehabilitative intervention, public protection, and calls for incremental or radical reform. Drawing on personal and professional experiences, Ben will invite Friends to reflect on where current prison conditions belong in the longer flow of Quaker witness on penal reform, and to ask: who (if anyone) gets what they deserve from the institutions we have?
@@ -89,19 +93,19 @@ Let me introduce you to three friends of mine. They were all released from priso
 
 To protect their privacy, and that of others, I’ve changed many of the names I’ll use this evening. I’m going to call my friends Nelly, Lomana, and George.
 
-### Nelly
+## Nelly
 
 Nelly has thrived since his release. In prison, he confronted the trauma of growing up around a violent, authoritarian father. He speaks of the therapy he did in prison with relief, crediting it for freeing him from a destructive cycle of thinking, which was not working for him, but which he couldn’t escape on his own.
 
 After release, though his plans to set up a business faltered during the pandemic, Nelly still had secure accommodation, and he made the best possible use of contacts and services he’d engaged with in prison. He found a job, and now supports businesses to cast their nets wider and hire people he calls ‘diamonds in the rough’—people like him, who have been excluded in one way or another, but just need a break. He lives with his partner, is warmly integrated into a network of family and friends, and despite some health problems, he radiates gratitude and joy. I love catching up with him: he’s the kind of person who leaves you feeling warm inside.
 
-### Lomana
+## Lomana
 
 Another friend, I’ll call Lomana. For now, he is doing well, but things are complicated. The complications come back to the fact that he arrived in this country as a child refugee. When they fled a war in their home country, his family became separated. For some years, Lomana and an older sibling lived alone in refugee camps. Years later, they were reunited with their parents, who had reached the UK. But unaccompanied children fleeing war zones are incredibly vulnerable. Lomana and his siblings suffered some terrible experiences, and arrived traumatised and lost. Struggling in school, Lomana joined a gang as a teenager, in which violence—both suffered and inflicted—became a way of life. Shortly after becoming a father, he received a long sentence.
 
 In prison, therapy helped him come to terms with this trauma. But upon release, he faced a new challenge: citizenship. Nelly’s parents had been members of the Windrush generation; he was born here. However, Lomana, who’s much younger, wasn’t. He isn’t a UK citizen, and it’s long been our government’s policy to deport people who’ve done more than a year in prison back to their country of origin. ‘Foreign criminals’ is the language that they use to tidy away the human complexity behind this policy. Lomana’s leave to remain in the UK was revoked while he was in prison. Since his release, while his appeals play out, he has remained in a legal limbo. He can’t work. He can’t claim benefits. Somehow, he has found a kind of stability. He is a wonderful, dedicated dad, with a positivity I find inspirational. But he can’t yet rest easy. What he has worked towards might yet be snatched away.
 
-### George
+## George
 
 Finally, there’s George. George, too, suffered very deep-seated damage in childhood. His father maintained a violent, abusive reign of terror over George and his family. It only ended when George’s father went to prison for a very long time.
 
@@ -205,7 +209,7 @@ He is asking a question about moral repair. He is asking: what are we to do, whe
 
 These questions can be approached from two perspectives: that of people who survive serious violence, and that of people who are responsible for it. It is important to acknowledge that sometimes—often—these are in fact the same people. But I’m going to talk about them separately.
 
-### For survivors
+## For survivors
 
 I think we can learn a lot from people who survive violence without having been able to rely on the state (or others) to protect them or retaliate on their behalf. In her book, *The Apology* [-@vApology2019],[^9] the playwright and activist V sets out, in the form of an imagined letter from the afterlife, the apology she waited for all her life: from her long-dead father, who abused her sexually, physically, and emotionally in childhood.
 
@@ -219,7 +223,7 @@ The etymology of the word ‘revenge’ helps us to think about this. It suggest
 
 For V, these insights were a lifetime in the making. *The Apology* took many years to appear. To recover—to make new worlds, and come to terms with loss—takes time, work, safety, and belonging. For V, unable to rely on others’ protection, recovering first meant escaping: becoming estranged from her family, away where her father could not hurt her. But getting away wasn’t enough. Like Marian Partington and Lesley Moreland, she wanted answers. They all, in some sense, wanted the people who had wronged them to explain themselves, to show that they understood the gravity of what they had done.
 
-### For those responsible
+## For those responsible
 
 What about the perspective of people who are responsible for harm? We’re told by politicians that punishment and imprisonment hold them accountable. What does this look like, in practice?
 
@@ -227,7 +231,7 @@ This is a question I’ve tried to explore through my work as an academic resear
 
 I’ll try to answer this question with three more stories, drawn this time from my research interviews. I’ll describe three men who, like everyone I interviewed, were serving life sentences for murder.[^8] These three men all said they accepted their guilt. But this didn’t mean the same thing for them, not at all. And I’m going to suggest that accountability isn’t what the system is really interested in, nor what it rewards.
 
-#### Alf
+### Alf
 
 First, I’ll describe someone I’m calling Alf. Alf was convicted of murder when he was well into retirement. When I met him, he was in his eighties. Violence among people in their eighties is extremely rare. Risk assessors rated Alf’s risk of harming others in future as ‘low’, and as a result, he had a good chance of being released at a forthcoming parole hearing.
 
@@ -239,7 +243,7 @@ Alf liked and got on with prison officers, they seemed to like him, and he had h
 
 Being responsible for taking a life wasn’t really compatible with how Alf saw himself. So, I think, he sidelined and rationalised this aspect of his story. He suggested that his victim had been at least partly to blame for their death. He lowered his voice when he told me this, as if he was saying something he shouldn’t say. His attitudes hadn’t been challenged: Alf’s ‘low’ risk assessments, and the scarcity of places on rehabilitative courses meant that he hadn’t been offered a place.[^6] Put simply, he held himself accountable only in limited ways, and prison hadn’t pressured him to go deeper. Alf’s low risk seemed to be all that mattered.
 
-#### Leon
+### Leon
 
 Leon offered a very different example. Convicted in his mid-twenties, he would be well into his fifties by the earliest possible date of release. He became involved in a local street gang in his teens, and described living through the murder of a friend as a key moment in his development. From it, came an anger which propelled Leon deep into what he called “that life”. His offence was a street shooting, in which another young black man died.
 
@@ -253,7 +257,7 @@ Leon had gotten into education in a big way, gaining a degree in prison and sayi
 
 He wanted to make up for lost time, and take another chance to belong. But today—I met him in 2019—he’s *still* at least a decade away from his earliest release date. Being accountable isn’t getting him anywhere—not yet.
 
-#### Roy
+### Roy
 
 The last story is Roy’s. Roy had been in prison for well over thirty years when I met him; he was sent there when I was a little boy. Heavily intoxicated, he had broken into a house to burgle it, but was surprised by the woman who lived there. Instead of leaving, Roy beat her up, then raped her, then killed her. The next day, completely unable to accept what he had done, he handed himself in to the police. He knew he would go to prison for a long time, and he believed he deserved no better.
 
@@ -265,7 +269,7 @@ In other words, he was *highly* accountable: he didn’t deflect blame, and he t
 
 Roy desperately wanted other people—me, prison staff, anyone who would listen, really—to understand how sincerely he now understood himself to be an accountable person. He wanted it known that he had really ‘gone there’ with being responsible for his offence. And he wanted to be trusted again, to live his life without supervision and to make his own mistakes. He also disagreed openly, and even argumentatively, with prison staff, about what supervision measures were necessary. This seemed to have made them mistrust him, and he had been knocked back again and again for parole. Speaking about his openness, even his argumentativeness in putting his point across, he said, “A lot of people don’t like [it]. […] They resent your inner strength, for some reason.”
 
-### What do we learn?
+## What do we learn?
 
 Before I described these men, I described V. I suggested that for her, vengeance involved not retaliating, but escaping the sense of victimhood her father had bequeathed her. I suggested that to do this, she required (at a minimum) safety, distance, and time. V, Lesley Moreland, and Marian Partington also seemed to want the person who had harmed them to recognise the gravity of their actions. Only V received this satisfaction, and only by retelling her father’s story for herself, in line with *her* needs. Lesley Moreland and Marian Partington both had to do something else with their need to forgive, because the person who had harmed them proved unable or unwilling to respond to their demands for accountability.
 
@@ -305,7 +309,7 @@ But I am more interested in questions of belonging: who belongs? Where, when, an
 
 I prefer to think about belonging, because I think it’s a language that’s less technical, and there’s more we can do with it, as Quakers. Thinking about belonging helps us think about community.
 
-### Community and the gift of proximity
+## Community and the gift of proximity
 
 And Quakers *love* talking about community. The American Quaker, Parker Palmer, has written some beautiful things on the subject: about our need to be in relationship, and our need for relationships not to be too closely controlled. Palmer says, of community:
 
@@ -325,7 +329,7 @@ Like Miller, I think there aren’t easy answers to the question of how we shoul
 
 But (also like Miller) I think better answers require proximity. As Quakers, our best work in the past has come when we were close, maybe to the people and situations we least wanted to live with. Our biggest missteps, I suggested, came when we influenced and prescribed from a distance.
 
-### How close are Quakers, now?
+## How close are Quakers, now?
 
 So: as Quakers, how close are we, now, to the realities of violence and the aftermath of violence? How close are we *willing to be*? Are we willing to really look at what becomes apparent when we are up close?
 

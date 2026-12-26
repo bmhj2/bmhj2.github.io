@@ -47,7 +47,11 @@ description: Response prepared following a call for evidence by an independent c
 draft: false
 # bibliography: [citekey].bib
 
+format:
+  html: default
+  accessible-typst: default
 citation:
+  pdf-url: https://benjarman.uk/publications/jarmanIcevlpResponse2021.pdf
   id: jarmanResponseCommissionsCall2021
   author:
     - family: Jarman

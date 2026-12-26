@@ -49,7 +49,11 @@ description: Presentation at a day workshop at Oxford Brookes University
 draft: false
 bibliography: jarmanTracingHistoryChild2019.bib
 
+format:
+  html: default
+  accessible-typst: default
 citation:
+  pdf-url: https://benjarman.uk/publications/jarmanTracingHistoryChild2019.pdf
   id: jarmanTracingHistoryChild2019
   abstract: >
     This paper examines how archival silences shape our understanding of historical child abuse in youth custody settings from the 1960s onwards. Drawing on research commissioned by HM Prison and Probation Service, I identify three distinct types of archival silence: terminological gaps arising from shifting definitions of abuse and safeguarding; material absences of records; and institutional barriers to accessing sensitive files. Through detailed analysis of inspection reports from Medomsley Detention Centre and ethnographic research at Whatton, I demonstrate how these silences can be productively interrogated. I argue that contemporary policy approaches often presume that proper implementation of safeguarding measures can prevent abuse, yet historical evidence reveals how institutional power structures and staff cultures could normalise harmful practices even when formal protections existed. The paper concludes that effective safeguarding requires moving beyond policy compliance to engage with fundamental questions about power, voice and the limits of governance. The findings have important implications for current youth custody practices, as illustrated by recent cases of abuse at Medway Secure Training Centre.

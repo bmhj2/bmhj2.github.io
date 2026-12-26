@@ -48,7 +48,11 @@ description: Invited paper given online, in the University of Hull's Criminology
 draft: false
 bibliography: jarmanPenalTheoryPersonal2021.bib
 
+format:
+  html: default
+  accessible-typst: default
 citation:
+  pdf-url: https://benjarman.uk/publications/jarmanPenalTheoryPersonal2021.pdf
   id: jarmanPenalTheoryPersonal2021
   abstract: >
     This paper examines ethical thinking and adaptation among men serving life sentences for murder in England and Wales, drawing on in-depth interviews with 66 prisoners across three institutions. Through the lens of anthropological approaches to ethics, it analyses how age at conviction and offense circumstances shape prisoners' moral reasoning and adaptation to imprisonment. The study finds that adaptation patterns vary significantly by life stage: younger prisoners tend to frame their imprisonment as preparation for a different future, while those convicted in middle age focus on maintaining health and simple pleasures, and older prisoners derive meaning primarily from past experiences. The paper also explores how different offence circumstances affect prisoners' moral self-understanding, identifying a distinction between "washable" and "indelible" moral stains. Finally, it critically examines how risk assessment frameworks can undermine the morally communicative function of punishment, particularly for prisoners who engage honestly with their offending behaviour. The findings suggest that current frameworks for understanding prison adaptation require greater nuance, especially regarding how risk management practices may impede genuine accountability and moral development. This research contributes to debates about the purpose and effectiveness of life sentences while highlighting the complex relationship between punishment, risk, and moral communication in long-term imprisonment.

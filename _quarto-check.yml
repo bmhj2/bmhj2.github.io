@@ -1,0 +1,6 @@
+# Accessibility checks, for previewing only: quarto preview --profile check
+# Problems are listed on each page. Never publish with this profile.
+format:
+  html:
+    axe:
+      output: document

@@ -1,6 +1,5 @@
 ---
-author:
-  - ref: bj
+# author: you, from _metadata.yml
 title: "[add]" # add
 subtitle: "[add]" # [add if needed]
 date: "YYYY-MM-DD"

@@ -3,7 +3,16 @@ abstract: >
   [add]
   
 author:
-  - ref: bj # also consider roles additions as per https://quarto.org/docs/journals/authors.html
+  - name:
+      given: Ben
+      family: Jarman
+      literal: Ben Jarman
+    email: ben@benjarman.uk
+    orcid: 0000-0003-3527-5437
+    url: https://benjarman.uk
+    affiliation:
+      - ref: soton # or bbk, cam: addresses are in _metadata.yml
+    # also consider roles additions as per https://quarto.org/docs/journals/authors.html
 title: "[add]" # add
 subtitle: "[add]" # add if needed
 date: "YYYY-MM-DD"
@@ -21,24 +30,29 @@ categories: # select from the following
   # - thesis
   # - toolkit
   # - [add new]
-description:
-funding: # see [schema](https://quarto.org/docs/authoring/front-matter.html#funding)
-# keywords:  
+description: "[add]"
+# funding: "[add]" # see [schema](https://quarto.org/docs/authoring/front-matter.html#funding)
+# keywords:
 #   - one
 #   - two
 #   - three
 # lang: [add] # en-GB per _metadata.yml default
-doi: 
-url: 
+# doi: "[add]"
+url: "[add]"
 license: [add] # CC BY-NC-SA 4.0 per _metadata.yml default
 copyright:
-  holder: 
-  year: 
+  holder: © Ben Jarman
+  year: YYYY
 toc: [true|false] # select - false per _metadata.yml default
-format-links: # select - "typst" per _metadata.yml default
+# For a full text, add a PDF by uncommenting these lines (delete for a summary):
+# format:
+#   html: default
+#   accessible-typst: default
 draft: [true|false] # select
 bibliography: [citekey].bib # add once prepared, change to CSL json where possible
-citation: true
+citation:
+  type: # article-journal, chapter, report, document, thesis or speech
+  # pdf-url: https://benjarman.uk/publications/[citekey].pdf # full texts only
 ---
 
 <!-- ## Availability -->

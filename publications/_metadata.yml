@@ -1,6 +1,6 @@
 google-scholar: true
 citeproc: true
-csl: cambridge-university-press-author-date.csl
+csl: ../_assets/cambridge-university-press-author-date.csl
 title-block-banner: true
 title-block-style: default
 link-citations: true
@@ -45,23 +45,11 @@ lang: en-GB
 license: CC BY-NC-SA 4.0
 toc: false
 
+# Pages are HTML only. A full-text page asks for a PDF too: see README.md.
 format:
   html: default
-  docx:
-    reference-doc: ./phd-reference.docx
-  typst:
-    brand: false
-    number-sections: false
-    columns: 1
-    papersize: a4
-    toc: true
-    toc-depth: 2
-    toc-indent: 1.5em
-    toc-title: Contents
-    # Plain Typst output: these partials drop the site brand (colours, fonts,
-    # logo), which Quarto applies to Typst even with brand: false
-    template-partials:
-      - _typst/page.typ
-      - _typst/typst-show.typ
 format-links:
-  - typst
+  - html # needed only to stop Quarto adding a second link to the PDF
+  - format: accessible-typst
+    text: PDF # shown as "PDF (accessible)"
+    icon: file-pdf
