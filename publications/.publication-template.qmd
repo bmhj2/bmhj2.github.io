@@ -18,6 +18,8 @@ subtitle: "[add]" # add if needed
 date: "YYYY-MM-DD"
 categories: # select from the following
   # - archived
+  # - book
+  # - book chapter
   # - briefing paper
   # - case study
   # - conference paper

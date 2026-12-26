@@ -4,6 +4,8 @@
 # Nothing is committed or pushed until the checks pass and you confirm.
 set -euo pipefail
 cd "$(dirname "$0")/.."
+# Files that will be on GitHub, leaving out any you've just deleted or moved
+to_publish() { comm -23 <(git ls-files --cached --others --exclude-standard | sort) <(git ls-files --deleted | sort); }
 stop() { echo "STOP: $*" >&2; echo "Nothing has been pushed." >&2; exit 1; }
 
 [ $# -eq 1 ] && [ -n "$1" ] || stop 'give a commit message: scripts/publish.sh "Commit message"'
@@ -25,7 +27,7 @@ if [ -d _private ]; then
     name=$(basename "$file"); name=${name#.}; name=${name%.*}
     [ -n "$name" ] || continue
     ! find _site -iname "*$name*" | grep . || stop "$name is in _private/ but also in the built site"
-    ! git ls-files --cached --others --exclude-standard | grep -iF "$name" || stop "$name is in _private/ but would also be on GitHub"
+    ! to_publish | grep -iF "$name" || stop "$name is in _private/ but would also be on GitHub"
   done < <(find _private -type f)
 fi
 # 2. No PDF or Word version of a draft
@@ -33,7 +35,7 @@ while IFS= read -r file; do
   for ext in pdf docx; do
     [ ! -e "_site/${file%.qmd}.$ext" ] || stop "$file is a draft, but its $ext would be published"
   done
-done < <(git ls-files --cached --others --exclude-standard '*.qmd' | xargs -d '\n' grep -lE '^draft: *true' || true)
+done < <(to_publish | grep '\.qmd$' | xargs -d '\n' grep -lE '^draft: *true' || true)
 # 3. No links to the old blog's domain, which is now a casino site
 ! grep -rlF changinginside.co.uk _site || stop "the pages above link to changinginside.co.uk"
 

@@ -8,22 +8,31 @@ title-block-style: none
 # every publication needs exactly one of the categories listed here (it can have
 # others as well).
 listing:
-  - id: articles
+  - id: books
     type: table
     contents: &all
       - "publications/*.qmd"
       - "publications/archived.yml"
+    include:
+      categories: [book, book chapter]
+    sort: "date desc"
+    categories: true
+    fields: [date, title, subtitle, keywords, author]
+    sort-ui: [date, title]
+    # One feed (publications.xml) covers all six listings
+    feed:
+      type: partial
+      description: 'Ben Jarman | Latest publications'
+      language: en-gb
+  - id: articles
+    type: table
+    contents: *all
     include:
       categories: [journal article]
     sort: "date desc"
     categories: true
     fields: [date, title, subtitle, keywords, author]
     sort-ui: [date, title]
-    # One feed (publications.xml) covers all five listings
-    feed:
-      type: partial
-      description: 'Ben Jarman | Latest publications'
-      language: en-gb
   - id: reports
     type: table
     contents: *all
@@ -66,6 +75,11 @@ citation: false
 
 ::: {.callout-note}
 This page lists academic publications. Some fulltexts are available to read or download here. Others are available via external links to a non-paywalled site.
+:::
+
+## Books and chapters
+
+::: {#books}
 :::
 
 ## Journal articles

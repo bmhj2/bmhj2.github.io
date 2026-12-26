@@ -1,1 +1,6 @@
 /* css styles */
+
+/* On the publications page, hide "Books and chapters" while it has no entries */
+body:has(#listing-books):not(:has(#listing-books tbody tr)) :is(#books-and-chapters, li:has(> a[href="#books-and-chapters"])) {
+  display: none;
+}

@@ -1,6 +1,6 @@
 # benjarman.uk
 
-The source of [benjarman.uk](https://benjarman.uk), a website made with [Quarto](https://quarto.org) 1.11.9. It began from Matthew DeHaven's [Quarto Academic Website](https://github.com/matdehaven/quarto-academic-website) template. Site content is © 2003-2027 Ben Jarman, all rights reserved except where a page gives its own licence.
+The source of [benjarman.uk](https://benjarman.uk), a website made with [Quarto](https://quarto.org) 1.11. It began from Matthew DeHaven's [Quarto Academic Website](https://github.com/matdehaven/quarto-academic-website) template. Site content is © 2003-2027 Ben Jarman, all rights reserved except where a page gives its own licence.
 
 **This repository is public.** Anything committed here can be read by anyone, including drafts, comments and files whose names start with a dot. Keep unpublished texts in `_private/`, which git and Quarto both ignore.
 
@@ -29,6 +29,7 @@ Each content folder has a `_metadata.yml` with settings its pages share, such as
 
 | Heading on the publications page | Categories |
 |---|---|
+| Books and chapters (hidden until it has an entry) | `book`, `book chapter` |
 | Journal articles | `journal article` |
 | Reports, briefings and toolkits | `report`, `briefing paper`, `toolkit`, `case study` |
 | Evidence and consultation responses | `consultation response` |
