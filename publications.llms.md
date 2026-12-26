@@ -4,6 +4,11 @@
 >
 > This page lists academic publications. Some fulltexts are available to read or download here. Others are available via external links to a non-paywalled site.
 
+## Books and chapters
+
+| Date | Title | Subtitle | keywords | Author |
+|------|-------|----------|----------|--------|
+
 ## Journal articles
 
 | Date | Title | Subtitle | keywords | Author |
