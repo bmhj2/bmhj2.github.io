@@ -1,6 +1,5 @@
 ---
 title: 'Welcome'
-author: Ben Jarman
 date: 2018-12-04
 lang: en-GB
 categories:
@@ -41,7 +40,7 @@ There are resources available to help with the task. Particularly, a rich body o
 
 ## Who the site is for
 
-I am writing this blog to engage not only other academics, but also interested non-specialists. With that in mind I will be trying to keep my language relatively straightforward, and won't be writing in formal academic language and style. I will make clear the main texts I refer to, but generally won't post long lists of references. The research is [part-funded](https://changinginside.co.uk/about-the-funders/) by Quakers in Britain. This funding arrangement has not influenced the research questions or the methods, which were in place before the funding was secured. However, I am a Quaker, and the Quaker perspective on questions to do with imprisonment is therefore naturally interesting to me. There will be some posts on that topic, and this blog may be of particular interest to Quakers who are working in or around the criminal justice system.
+I am writing this blog to engage not only other academics, but also interested non-specialists. With that in mind I will be trying to keep my language relatively straightforward, and won't be writing in formal academic language and style. I will make clear the main texts I refer to, but generally won't post long lists of references. The research is part-funded by Quakers in Britain. This funding arrangement has not influenced the research questions or the methods, which were in place before the funding was secured. However, I am a Quaker, and the Quaker perspective on questions to do with imprisonment is therefore naturally interesting to me. There will be some posts on that topic, and this blog may be of particular interest to Quakers who are working in or around the criminal justice system.
 
 ## Summary
 

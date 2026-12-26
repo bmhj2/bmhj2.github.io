@@ -1,6 +1,5 @@
 ---
 title: 'Comparing sentences, comparing offences: part 1'
-author: Ben Jarman
 date: 2019-09-04
 lang: en-GB
 categories:
@@ -26,7 +25,7 @@ This is the first of two posts thinking about how lifers (and others) might comp
 
 One thing that has been on my mind lately is how to select a sample of people to interview. I'll be working in two different prisons, holding lifers early and late in the sentence. Analytical comparisons between people at different sentence stages are built into the research design.
 
-However, *within* each prison, I also want to compare people who have been given [bigger and smaller tariffs](https://changinginside.co.uk/what-is-a-life-sentence/), for murders the law sees as more and less blameworthy. Tariff length is at best only a very crude way of making moral distinctions between different offences, but I'm working on the basis that comparisons on this variable will be meaningful in shaping people's experience of the sentence.
+However, *within* each prison, I also want to compare people who have been given bigger and smaller tariffs, for murders the law sees as more and less blameworthy. Tariff length is at best only a very crude way of making moral distinctions between different offences, but I'm working on the basis that comparisons on this variable will be meaningful in shaping people's experience of the sentence.
 
 Crude or not, one reason to do so is that lifers themselves use the tariff as the basis for moral comparisons. As the quotation below from my pilot research in 2017 suggests, the fact that these comparisons can end up feeling quite futile doesn't mean it's easy to refrain from making them:
 
@@ -56,7 +55,7 @@ In a very small number of cases, the offence is deemed to be so serious that at 
 
 It can be summed up, and somewhat simplified, using the following diagram:
 
-![diagram showing the structure of a life sentence](https://changinginside.co.uk/wp-content/uploads/2023/03/0d8e3-190826-sentence-structure-diagram.jpg "Life sentence structure diagram")
+![diagram showing the structure of a life sentence](/_assets/0d8e3-190826-sentence-structure-diagram.jpg "Life sentence structure diagram")
 
 Though it looks neat and tidy in theory, in reality the picture is messier. There are many reasons why, with consequences for how people think about their sentences. I'll say more about them in the second part of this post.
 

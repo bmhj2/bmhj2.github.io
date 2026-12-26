@@ -1,6 +1,5 @@
 ---
 title: 'Notes: how lifers adapt to imprisonment (part 1)'
-author: Ben Jarman
 date: 2019-02-05
 lang: en-GB
 categories:
@@ -22,7 +21,7 @@ Another post on my reading, this time on a set of articles I've re-read recently
 
 The articles set out the findings of a recent study on life-sentenced prisoners in the UK, by Ben Crewe (my PhD supervisor), Susie Hulley and Serena Wright. My PhD work will build on their findings, while adding some different ideas into the research design and the analysis of the data.
 
-The study focused on people who had been young --- under 25 --- when sentenced, and who had been given life sentences with [tariffs](https://changinginside.co.uk/what-is-a-life-sentence/) of more than 15 years. It used mixed methods -- a survey and in-depth interviews -- and is therefore both a qualitative and a quantitative analysis. It was of significant size: 818 people in England and Wales --- 789 men and 29 women --- matched the research criteria, and a total of 310 men and 23 women participated in the study by survey and/or interview.
+The study focused on people who had been young --- under 25 --- when sentenced, and who had been given life sentences with tariffs of more than 15 years. It used mixed methods -- a survey and in-depth interviews -- and is therefore both a qualitative and a quantitative analysis. It was of significant size: 818 people in England and Wales --- 789 men and 29 women --- matched the research criteria, and a total of 310 men and 23 women participated in the study by survey and/or interview.
 
 There was one significant gap: 191 people from that total of 818 (24%) could not participate because they had been transferred from prisons into secure psychiatric hospitals. The size of this group really took me aback: it represents people who for one reason or another failed to cope in prison. The researchers point out that this means their findings on how people adapt to imprisonment are limited to those who did cope.
 

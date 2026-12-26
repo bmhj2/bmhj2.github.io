@@ -1,6 +1,5 @@
 ---
 title: 'Not just a piece of cake'
-author: Ben Jarman
 date: 2019-08-19
 lang: en-GB
 categories:

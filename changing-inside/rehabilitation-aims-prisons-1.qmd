@@ -1,6 +1,5 @@
 ---
 title: 'Rehabilitation and the aims of prisons (part 1)'
-author: Ben Jarman
 date: 2019-02-02
 lang: en-GB
 categories:
@@ -23,7 +22,7 @@ This might seem surprising today, in the context of a criminal justice system th
 
 ## Quaker reformers and the aims of punishment
 
-Why is this important? I am a Quaker, and Quakers in Britain are [part-funding](https://changinginside.co.uk/about-the-funders/) my research, so this is a matter of personal as well as academic interest. Quaker values are strongly egalitarian, and are often associated with a progressive, reformist, and occasionally a radical political agenda. Quaker reform efforts in criminal justice (especially prisons) have a long history, going back right to the very start of the Quaker movement.
+Why is this important? I am a Quaker, and Quakers in Britain are part-funding my research, so this is a matter of personal as well as academic interest. Quaker values are strongly egalitarian, and are often associated with a progressive, reformist, and occasionally a radical political agenda. Quaker reform efforts in criminal justice (especially prisons) have a long history, going back right to the very start of the Quaker movement.
 
 Quaker reform agendas have often grown out of the concern for what individual Quakers understood to be the welfare or betterment of prisoners and others subject to state punishment. It's fair to note (albeit with the benefit of hindsight) that these agendas have had mixed degrees of success, with some turning out unworkable, and others having unforeseen consequences.
 

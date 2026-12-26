@@ -1,6 +1,5 @@
 ---
 title: 'Notes: how lifers adapt to imprisonment (part 2)'
-author: Ben Jarman
 date: 2019-02-07
 lang: en-GB
 categories:
@@ -15,7 +14,7 @@ image: '/_assets/a56b2-new-growth.jpg'
 ---
 
 ::: {.callout-note}
-This is the second of two posts noting my thoughts about a recent study on life imprisonment. The first post can be found [here](https://changinginside.co.uk/?p=414).
+This is the second of two posts noting my thoughts about a recent study on life imprisonment. The first post can be found [here](how-lifers-adapt-1.qmd).
 :::
 
 <img src="{{< meta image >}}" class="img-fluid" alt="">
@@ -28,7 +27,7 @@ In my experience, one of the common-sense ideas people refer to when talking abo
 
 When I say that the idea is 'common-sense', I mean that it's used as though its implications are obvious, but like many common-sense ideas, I think it's also worth examining whether it's the case or not. It's clear from this study that being imprisoned for a long time shapes your subjectivity. This makes intuitive sense in the terms of life outside: going to a certain university or working in a certain company will present you with a set of cultural norms, which will shape your cultural mindset. You can react in different ways: by adapting; or seeking alliances and struggling to change the institution; or leaving to find a more amenable environment.
 
-In prisons, however, these options are fewer. Lifers cannot easily leave for pastures new. They have very limited control over the prison regime, the way in which they can spend their time, and so on. So if they wish to be released at the end of [the tariff](https://changinginside.co.uk/what-is-a-life-sentence/), only the first of these three options -- adaptation -- appears a safe and productive choice, and that in turn requires a turn inwards and a focus on the self. Therefore the adaptive pressures for long-term prisoners are particularly intense, to the extent that they seem eventually to 'flatten' (Crewe et al. 2017: 538) all imported distinctions among lifers, who as a result are shaped into a particular kind of person: inward-looking, reserved, self-controlled.
+In prisons, however, these options are fewer. Lifers cannot easily leave for pastures new. They have very limited control over the prison regime, the way in which they can spend their time, and so on. So if they wish to be released at the end of the tariff, only the first of these three options -- adaptation -- appears a safe and productive choice, and that in turn requires a turn inwards and a focus on the self. Therefore the adaptive pressures for long-term prisoners are particularly intense, to the extent that they seem eventually to 'flatten' (Crewe et al. 2017: 538) all imported distinctions among lifers, who as a result are shaped into a particular kind of person: inward-looking, reserved, self-controlled.
 
 We can see this as a form of 'institutionalisation', but I don't think it automatically follows that this is a change for the worst. It's not clear how well these adaptations serve lifers after their release from prison, nor whether other factors affect their ability to make something positive of their time outside prison. It also appears that many of those who were interviewed in the study see these adaptations as (at worst) a mixed blessing and (at best) a necessary evil.
 

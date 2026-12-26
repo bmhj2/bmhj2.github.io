@@ -1,6 +1,5 @@
 ---
 title: 'Rehabilitation and the aims of prisons (part 2)'
-author: Ben Jarman
 date: 2019-02-04
 lang: en-GB
 categories:
@@ -17,7 +16,7 @@ image: '/_assets/Pentonvilleiso19.jpg'
 
 <img src="{{< meta image >}}" class="img-fluid" alt="">
 
-This is the second of three posts in a series looking at rehabilitation as an aim of punishment. You can find the first post in the series [here](https://changinginside.co.uk/?p=369).
+This is the second of three posts in a series looking at rehabilitation as an aim of punishment. You can find the first post in the series [here](rehabilitation-aims-prisons-1.qmd).
 
 ## Arguing for an end to rehabilitation
 

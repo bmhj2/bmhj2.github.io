@@ -1,6 +1,5 @@
 ---
 title: 'Comparing sentences, comparing offences: part 2'
-author: Ben Jarman
 date: 2019-09-11
 lang: en-GB
 categories:

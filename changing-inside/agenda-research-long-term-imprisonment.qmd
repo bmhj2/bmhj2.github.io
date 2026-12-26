@@ -1,6 +1,5 @@
 ---
 title: 'Notes: an agenda for research on long-term imprisonment'
-author: Ben Jarman
 date: 2019-01-28
 lang: en-GB
 categories:

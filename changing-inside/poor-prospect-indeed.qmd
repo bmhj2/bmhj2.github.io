@@ -1,6 +1,5 @@
 ---
 title: 'New publication: ‘A poor prospect indeed’'
-author: Ben Jarman
 date: 2019-04-18
 lang: en-GB
 categories:

@@ -1,6 +1,5 @@
 ---
 title: 'New publication: Only one way to swim?'
-author: Ben Jarman
 date: 2020-05-05
 lang: en-GB
 categories:
@@ -17,7 +16,7 @@ image: '/_assets/maria-sol-ponce-qHz5jg_8f04-unsplash.jpg'
 
 <img src="{{< meta image >}}" class="img-fluid" alt="">
 
-I've had an article published in the *British Journal of Criminology*. The [published version](https://dx.doi.org/10.1093/bjc/azaa036) is behind a paywall, but those without access can download the accepted manuscript [here](https://changinginside.co.uk/200416-only-one-way-to-swim-accepted-manuscript/), or a pre-print (i.e. the version I originally submitted to the journal, before peer review) [here](https://doi.org/10.31235/osf.io/z4cwa) or [here](https://ssrn.com/abstract=3585421).
+I've had an article published in the *British Journal of Criminology*. The [published version](https://dx.doi.org/10.1093/bjc/azaa036) is behind a paywall, but those without access can download the accepted manuscript [here](https://www.repository.cam.ac.uk/handle/1810/304564), or a pre-print (i.e. the version I originally submitted to the journal, before peer review) [here](https://doi.org/10.31235/osf.io/z4cwa) or [here](https://ssrn.com/abstract=3585421).
 
 It is pitched at an academic readership, and it's long. So this post lays out, in shorter form, what it's about, before going on to something the article doesn't directly address: why this matters.
 
@@ -25,7 +24,7 @@ It is pitched at an academic readership, and it's long. So this post lays out, i
 
 The article sets out a broad line of argument I'm developing further with the PhD. Broadly, this is that recent research into long-term imprisonment may have oversimplified the process of 'adaptation': how people adjust to the shock and dislocation of a very long prison sentence.
 
-Past research has tended to find that [most long-term prisoners find ways of coping with the sentence, albeit that it is often painful and difficult](https://changinginside.co.uk/reading/notes-how-lifers-adapt-to-imprisonment-1/). Despite struggling to begin with, they find ways to move forwards, often coming to re-evaluate the lives they were leading before their conviction. By the later stages of the sentence, most become self-controlled, strategic, and reflective, and many embrace very different aims for the future after prison (though they still face formidable barriers after release). This is a clear finding, especially associated with those serving [indeterminate sentences](https://changinginside.co.uk/what-is-a-life-sentence/), for whom the choice is stark: comply with the expectation to demonstrate change, or face the probability of growing old and dying in prison.
+Past research has tended to find that [most long-term prisoners find ways of coping with the sentence, albeit that it is often painful and difficult](how-lifers-adapt-1.qmd). Despite struggling to begin with, they find ways to move forwards, often coming to re-evaluate the lives they were leading before their conviction. By the later stages of the sentence, most become self-controlled, strategic, and reflective, and many embrace very different aims for the future after prison (though they still face formidable barriers after release). This is a clear finding, especially associated with those serving indeterminate sentences, for whom the choice is stark: comply with the expectation to demonstrate change, or face the probability of growing old and dying in prison.
 
 However, the article argues that recent studies of life and long-term imprisonment have tended to miss some factors which might complicate the picture.
 
@@ -51,9 +50,9 @@ Such an untextured view can also be conflated with another fact that's very clea
 
 ## What does it mean for the sentence to 'work'?
 
-We are told that longer sentences assure the public that serious crimes are punished. Here, the aim is retribution, achieved by setting [a minimum length of time in prison](https://changinginside.co.uk/what-is-a-life-sentence/) for someone given a life sentence. These 'tariffs' are now as long as they have ever been, but there is no obvious way to set an upper limit: how many years in prison is enough, when a life has been taken? Unless life imprisonment is to mean life in all cases (and I'd suggest that it's a serious wrong to punish a mercy killing and a multiple murder the same), then it's probable that we will continue to impose minimum terms of some kind, after which release can be considered based on risk.
+We are told that longer sentences assure the public that serious crimes are punished. Here, the aim is retribution, achieved by setting a minimum length of time in prison for someone given a life sentence. These 'tariffs' are now as long as they have ever been, but there is no obvious way to set an upper limit: how many years in prison is enough, when a life has been taken? Unless life imprisonment is to mean life in all cases (and I'd suggest that it's a serious wrong to punish a mercy killing and a multiple murder the same), then it's probable that we will continue to impose minimum terms of some kind, after which release can be considered based on risk.
 
-This is why sentences also aim at public protection. One way they try to achieve this is by attempting to [rehabilitate](https://changinginside.co.uk/offender-management-rehabilitation/) people, so that they can 'reduce risk'. But risk does not *start* the same, or *change* in the same ways, in all cases. Risk assessment is also, at least to some degree, a question of subjective interpretation, meaning that people serving life sentences sometimes disagree with (or don't understand) official judgements about the ways in which they are 'risky'. This has the potential to lead to people who pose a genuine risk of harm being released having successfully put on a performance for risk assessors; it also has the potential to cause some people who pose no real risk of harm to become 'lost' in the system, stuck in prison long after the point where anyone is benefiting by their continued imprisonment.
+This is why sentences also aim at public protection. One way they try to achieve this is by attempting to rehabilitate people, so that they can 'reduce risk'. But risk does not *start* the same, or *change* in the same ways, in all cases. Risk assessment is also, at least to some degree, a question of subjective interpretation, meaning that people serving life sentences sometimes disagree with (or don't understand) official judgements about the ways in which they are 'risky'. This has the potential to lead to people who pose a genuine risk of harm being released having successfully put on a performance for risk assessors; it also has the potential to cause some people who pose no real risk of harm to become 'lost' in the system, stuck in prison long after the point where anyone is benefiting by their continued imprisonment.
 
 ## Summing up
 

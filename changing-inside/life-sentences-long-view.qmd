@@ -1,6 +1,5 @@
 ---
 title: 'Life sentences: the long view'
-author: Ben Jarman
 date: 2018-12-10
 lang: en-GB
 categories:

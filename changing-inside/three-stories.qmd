@@ -1,6 +1,5 @@
 ---
 title: 'Three stories'
-author: Ben Jarman
 date: 2020-02-06
 lang: en-GB
 categories:

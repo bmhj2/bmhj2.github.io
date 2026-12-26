@@ -12,7 +12,7 @@ author:
       corresponding: true
     email: ben@benjaman.uk
     orcid: 0000-0003-3527-5437
-    url: https://changinginside.co.uk
+    url: https://benjarman.uk
     affiliations:
       - id: bbk
         name: Birkbeck, University of London
@@ -33,7 +33,7 @@ funding:
 keywords:
   - long-term imprisonment
   - life imprisonment
-  - england & wales
+  - england and wales
   - anthropology of ethics
   - ethical reflection
   - prison sociology

@@ -1,6 +1,5 @@
 ---
 title: 'The ‘rules of the game’ in prison research'
-author: Ben Jarman
 date: 2019-10-28
 lang: en-GB
 categories:
