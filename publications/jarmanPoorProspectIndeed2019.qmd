@@ -87,7 +87,7 @@ citation:
   issue: '2'
   issued: 2019-04-18
   language: en-GB
-  license: CC BY 3.0
+  license: CC BY 4.0
   note: 1 citations (Crossref) [2022-06-27]
   page: '27'
   source: www.mdpi.com

@@ -54,7 +54,7 @@ citation:
   genre: MPhil
   issued: 2018-04-21
   language: en-GB
-  license: All rights reserved
+  license: CC BY-NC-SA 4.0
   publisher: Apollo - University of Cambridge repository
   title: >
     Turning points or dead ends? Identity, desistance and the experience of imprisonment

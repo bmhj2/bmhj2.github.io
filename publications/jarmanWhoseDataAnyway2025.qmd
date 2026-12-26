@@ -45,6 +45,7 @@ keywords:
   - open data
 # doi: 
 url: https://benjarman.uk/publications/jarmanWhoseDataAnyway2025.html
+license: CC BY 4.0
 copyright:
   holder: © Ben Jarman
   year: 2025
