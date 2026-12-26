@@ -77,9 +77,9 @@ citation:
   title: 'Labouring behind bars: assessing international law on working prisoners'
   title-short: 'Labouring behind bars'
   type: report
-  URL: https://eprints.bbk.ac.uk/id/eprint/53811
+  URL: https://eprints.bbk.ac.uk/id/eprint/53263
 ---
 
 # Availability
 
-Available at <https://eprints.bbk.ac.uk/id/eprint/53811>.
+Available at <https://eprints.bbk.ac.uk/id/eprint/53263>.

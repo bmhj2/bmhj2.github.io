@@ -3,7 +3,6 @@ title: "New submission: Law Commission homicide review"
 subtitle: "How the law frustrates accountability"
 description: "Evidence submitted to the Law Commission's review of homicide law"
 date: 2025-11-18
-date-modified: last-modified
 categories:
   - news
   - consultation response

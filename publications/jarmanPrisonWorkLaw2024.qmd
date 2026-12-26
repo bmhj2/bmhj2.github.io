@@ -40,7 +40,7 @@ keywords:
   - comparative legal research
   - human rights
   - prison labour
-  - prison work
+  - work in prison
   - united kingdom
   - united states of america
 lang: en-GB
@@ -51,7 +51,7 @@ copyright: "© The authors, 2024"
 draft: false # remove after finishing.
 format-links: false
 description: >
-  A journal article accepted for publication in the *European Journal of Labour Law*.
+  A journal article accepted for publication in the *European Labour Law Journal*.
 citation:
   id: jarmanPrisonWorkLaw2024
   abstract: >

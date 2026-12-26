@@ -60,7 +60,7 @@ funding:
 keywords:
   - long-term imprisonment
   - life imprisonment
-  - england & wales
+  - england and wales
   - moral anthropology
   - prisons
   - penology
@@ -74,7 +74,7 @@ keywords:
   - risk
 lang: en-GB
 copyright: "© Ben Jarman, 2024"
-license: CC BY, embargoed to 2025-06-06
+license: CC BY
 draft: false
 format-links: false
 description: PhD thesis, based on research on life-sentenced prisoners in England

@@ -26,7 +26,7 @@ subtitle: Imprisonment and the challenge of doing justice
 funding:
   statement: "The author received funding for this research via an UKRI PhD studentship, ESRC reference 2405252, co-funded by Quakers in Britain."
 keywords:  
-  - long-term-imprisonment
+  - long-term imprisonment
   - punishment
   - quakerism
   - 2019 london bridge attack

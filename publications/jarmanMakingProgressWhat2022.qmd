@@ -69,7 +69,7 @@ funding:
     This report was produced through a knowledge exchange partnership between the National Lottery funded Building Futures programme and the University of Cambridge ESRC Doctoral Training Partnership. Ben Jarman would also like to acknowledge the original funders of his PhD research on long-term imprisonment: the Economic & Social Research Council and Quakers in Britain.
 keywords:  
   - long-term imprisonment
-  - england & wales
+  - england and wales
   - sentence progression
 lang: en-GB
 isbn: 978-1-908504-61-6

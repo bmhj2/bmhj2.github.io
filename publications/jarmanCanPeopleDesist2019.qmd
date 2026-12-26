@@ -1,6 +1,6 @@
 ---
 abstract: >
-  Using empirical examples from pilot research on how men experience and think about life sentence, this paper reflects on whether and how insights from desistance theory can be brought to bear on the study of long-term imprisnment.
+  Using empirical examples from pilot research on how men experience and think about life sentence, this paper reflects on whether and how insights from desistance theory can be brought to bear on the study of long-term imprisonment.
 
 affiliations:
   - id: cam
@@ -29,7 +29,7 @@ subtitle: Reflections on the implications of desistance theory for long-term imp
 keywords:  
   - long-term imprisonment
   - life imprisonment
-  - england & wales
+  - england and wales
   - desistance theory
 lang: en-GB
 date: 2019-03-08
@@ -47,7 +47,7 @@ bibliography: jarmanCanPeopleDesist2019.bib
 citation:
   id: jarmanCanPeopleDesist2019
   abstract: >
-    Using empirical examples from pilot research on how men experience and think about life sentence, this paper reflects on whether and how insights from desistance theory can be brought to bear on the study of long-term imprisnment.
+    Using empirical examples from pilot research on how men experience and think about life sentence, this paper reflects on whether and how insights from desistance theory can be brought to bear on the study of long-term imprisonment.
   author:
     - family: Jarman
       given: Ben

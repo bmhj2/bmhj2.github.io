@@ -1,6 +1,6 @@
 ---
 title: "Publications"
-descriptions: "A collection of publications by Ben"
+description: "A collection of publications by Ben"
 format:
   html: default
 title-block-style: none

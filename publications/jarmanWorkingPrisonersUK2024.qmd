@@ -51,7 +51,7 @@ keywords:
   - labour rights
   - united kingdom
 lang: en-GB
-url: https://eprints.bbk.ac.uk/id/eprint/53813
+url: https://eprints.bbk.ac.uk/id/eprint/53811
 license: "All rights reserved."
 copyright: "© ICPR, 2024"
 draft: false # remove after finishing.
