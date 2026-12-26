@@ -38,3 +38,5 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.log
+# Unpublished work: never commit to this public repository
+_private/

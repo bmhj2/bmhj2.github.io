@@ -47,7 +47,7 @@ website:
   # issue-url: https://github.com/bmhj2/bmhj2.github.io/issues
   page-footer:
     left: >
-      © 2003-2026 Ben Jarman. All rights reserved except where indicated per page.
+      © 2003-2027 Ben Jarman. All rights reserved except where indicated per page.
     right: >
       Powered by [Quarto](https://quarto.org/)
   search:
@@ -58,6 +58,9 @@ execute:
   freeze: auto
 
 date-format: iso
+
+# Keep HTML comments (private notes) out of the published pages
+strip-comments: true
 
 format:
   html:
@@ -73,5 +76,5 @@ editor:
 
 copyright:
   holder: © Ben Jarman
-  year: 2003 - 2026
+  year: 2003 - 2027
   # statement: All rights reserved except where otherwise noted
